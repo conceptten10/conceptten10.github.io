@@ -29,7 +29,7 @@ assets/img/*.jpg      상품 썸네일 500×500
 | 블록 | 마커 | 내용 |
 | --- | --- | --- |
 | 무료 체험단 | `<!-- TRIALS_START -->` … `<!-- TRIALS_END -->` | 플랫폼별 `<div class="group" data-cat="…">` 묶음 |
-| 쿠팡 | `<div class="list" id="cpList">` … `</div>` | 평면 카드 목록(정렬: 할인율 내림차순) |
+| 쿠팡 | `<!-- DEALS_START -->` … `<!-- DEALS_END -->` | 평면 카드 목록(`<div class="list" id="cpList">`, 할인율 내림차순) |
 
 체험단의 `data-cat` 은 탭 버튼의 `data-filter` 값과 같아야 필터가 동작한다. (`11st` · `ssg` · `lotteon`, 전체는 `all`)
 쿠팡 카드는 `data-deal`(공백으로 여러 개: `hot` `trend`) · `data-group`(하나: `it` `food` `life` `beauty` `baby`)를 쓰고,
