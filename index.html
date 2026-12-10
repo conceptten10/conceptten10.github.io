@@ -163,6 +163,17 @@
   .cta:active{transform:translateY(1px)}
   .foot{margin:14px 2px 0;font-size:11px;color:var(--muted);line-height:1.6;letter-spacing:-.01em;text-align:center}
   .foot a{color:var(--sub);text-decoration:none;border-bottom:1px solid var(--line)}
+
+  /* coupang dual filter */
+  .filters{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 10px 6px;margin:0 0 14px;box-shadow:var(--shadow)}
+  .frow{display:flex;align-items:center;gap:7px;margin-bottom:7px}
+  .frow:last-child{margin-bottom:0}
+  .flabel{flex:0 0 32px;font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:0;padding-left:2px}
+  .frow .tabs{flex:1;min-width:0;margin:0;padding:0 0 4px;gap:5px}
+  .frow .tab{font-size:11.5px;padding:6px 10px;white-space:nowrap}
+  .frow .tab .n{font-size:10.5px;margin-left:3px}
+  .badge.cat{background:#f1f3f6;color:#525a63}
+  .empty{margin:18px 2px 0;text-align:center;font-size:12.5px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -335,165 +346,507 @@
       <!-- TRIALS_END -->
     </section>
 
-    <!-- ============ 섹션 2: 쿠팡 특가 & 트렌드 ============ -->
+    <!-- ============ 섹션 2: 쿠팡 특가 & 트렌드 (이중 필터) ============ -->
     <section id="coupang">
       <div class="sec-head">
         <h2>쿠팡 특가 &amp; 지금 뜨는 상품</h2>
-        <span class="count">13건</span>
+        <span class="count" id="cpCount">52건</span>
       </div>
-      <p class="sec-note">로켓배송 고할인 특가 7건 + 12월 트렌드 인기 6건 · 가격은 2026-12-10 기준</p>
+      <p class="sec-note">로켓배송 인기 상품 <b>52건</b> · 할인율 높은 순 · 가격은 2026-12-10 확인 기준</p>
 
-      <div class="tabs" role="tablist" aria-label="쿠팡 상품 구분">
-        <button class="tab on" data-filter="all" type="button">전체<span class="n">13</span></button>
-        <button class="tab" data-filter="deal" type="button">고할인 특가<span class="n">7</span></button>
-        <button class="tab" data-filter="trend" type="button">트렌드 인기<span class="n">6</span></button>
+      <div class="filters">
+        <div class="frow">
+          <span class="flabel">핫딜</span>
+          <div class="tabs" role="tablist" aria-label="핫딜 분류" data-filtergroup="deal">
+            <button class="tab on" data-filter="all" type="button">전체<span class="n">52</span></button>
+            <button class="tab" data-filter="hot" type="button">초특가 50%+<span class="n">44</span></button>
+            <button class="tab" data-filter="trend" type="button">인기 트렌드<span class="n">23</span></button>
+          </div>
+        </div>
+        <div class="frow">
+          <span class="flabel">제품군</span>
+          <div class="tabs" role="tablist" aria-label="제품군" data-filtergroup="group">
+            <button class="tab on" data-filter="all" type="button">전체<span class="n">52</span></button>
+            <button class="tab" data-filter="it" type="button">IT·가전<span class="n">17</span></button>
+            <button class="tab" data-filter="food" type="button">식품·음료<span class="n">8</span></button>
+            <button class="tab" data-filter="life" type="button">생활·주방<span class="n">14</span></button>
+            <button class="tab" data-filter="beauty" type="button">뷰티·케어<span class="n">9</span></button>
+            <button class="tab" data-filter="baby" type="button">육아·기타<span class="n">4</span></button>
+          </div>
+        </div>
       </div>
 
-      <!-- DEALS_START -->
-      <div class="group" data-cat="deal">
-        <div class="group-head"><span class="pdot pdeal"></span><span class="gname">고할인 특가</span><span class="gmeta">7건 · 할인율 높은 순</span></div>
-        <div class="list">
-
-          <a class="item" href="https://link.coupang.com/a/jkObOPRor0" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-mango.jpg" alt="테이크얼라이브 망고 멸균" loading="lazy" width="84" height="84">
+      <div class="list" id="cpList">
+          <a class="item" data-deal="hot" data-group="it" href="https://link.coupang.com/a/jmngDEw9oy" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i6.jpg" alt="DAICOO 귀걸이형 무선 블루투스 이어폰 오픈형 고음질, 블랙, S3" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">DAICOO 귀걸이형 무선 블루투스 이어폰 오픈형 고음질, 블랙, S3</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">88%</span><span class="price">18,900원</span><span class="was">169,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="it" href="https://link.coupang.com/a/jmnlN2gCLk" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i9.jpg" alt="Rotima 대용량 초음파 가습기 4L 무소음 무드등 간편 통세척, 화이트, J6" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">Rotima 대용량 초음파 가습기 4L 무소음 무드등 간편 통세척, 화이트, J6</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">86%</span><span class="price">26,900원</span><span class="was">198,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="it" href="https://link.coupang.com/a/jmnpwrgjgi" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i11.jpg" alt="SUNGOD 미니 가습기 듀얼미스트 500ml 무소음 무선 무드등, 화이트, J8" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">SUNGOD 미니 가습기 듀얼미스트 500ml 무소음 무선 무드등, 화이트, J8</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">84%</span><span class="price">18,800원</span><span class="was">119,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="it" href="https://link.coupang.com/a/jmm9SY25CK" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i1.jpg" alt="일체형 보조배터리 고속충전 30000mAh PD 22.5W QC3.0 잔량표시 + 4개 케이블 멀티단자, 블" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">일체형 보조배터리 고속충전 30000mAh PD 22.5W QC3.0 잔량표시 + 4개 케이블 멀티단자, 블랙, N6</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">84%</span><span class="price">23,900원</span><span class="was">159,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="it" href="https://link.coupang.com/a/jmnigphwUm" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i7.jpg" alt="KONLI 노이즈 캔슬링 커널형 무선 블루투스 이어폰 방수, 블랙, T12" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">KONLI 노이즈 캔슬링 커널형 무선 블루투스 이어폰 방수, 블랙, T12</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">82%</span><span class="price">15,900원</span><span class="was">91,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="it" href="https://link.coupang.com/a/jmnbH0libA" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i2.jpg" alt="YINTO 대용량 보조배터리 고속충전 30000mAh PD 22.5W QC3.0 잔량표시, 블랙, JM5" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">YINTO 대용량 보조배터리 고속충전 30000mAh PD 22.5W QC3.0 잔량표시, 블랙, JM5</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">82%</span><span class="price">20,900원</span><span class="was">119,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnwh4AoLc" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-l1.jpg" alt="클린드롭 딥 클린 초고농축 캡슐세제, 150개입" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">클린드롭 딥 클린 초고농축 캡슐세제, 150개입</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">81%</span><span class="price">7,400원</span><span class="was">40,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="it" href="https://link.coupang.com/a/jmnj8vZYjs" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i8.jpg" alt="필립스 무선 ENC 노이즈캔슬링 블루투스 이어폰, TAT1109, 화이트" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">필립스 무선 ENC 노이즈캔슬링 블루투스 이어폰, TAT1109, 화이트</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">80%</span><span class="price">19,800원</span><span class="was">99,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="it" href="https://link.coupang.com/a/jmmSfoEWmi" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i3.jpg" alt="고속충전 대용량 보조배터리 30000mAh PD 22.5W QC3.0 잔량표시 멀티단자 + 20W C타입 케" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">고속충전 대용량 보조배터리 30000mAh PD 22.5W QC3.0 잔량표시 멀티단자 + 20W C타입 케이블, black, P1</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">79%</span><span class="price">19,800원</span><span class="was">98,550원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="food" href="https://link.coupang.com/a/jkObOPRor0" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-mango.jpg" alt="테이크얼라이브 망고 멸균, 200ml, 24개" loading="lazy" width="84" height="84">
             <div class="body">
               <h3 class="title">테이크얼라이브 망고 멸균, 200ml, 24개</h3>
-              <div class="badges"><span class="badge deal">특가</span><span class="badge rocket">로켓배송</span><span class="badge count">식품</span></div>
+              <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">78%</span><span class="price">7,900원</span><span class="was">36,000원</span></div>
               <span class="go">쿠팡에서 보기</span>
             </div>
           </a>
-
-          <a class="item" href="https://link.coupang.com/a/jkOdGWWMnc" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-sparkling.jpg" alt="동원 미네마인 스파클링" loading="lazy" width="84" height="84">
+          <a class="item" data-deal="hot trend" data-group="beauty" href="https://link.coupang.com/a/jmnSaHqVzM" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-b5.jpg" alt="제이엠솔루션 마스크팩 4종 세트(골든캐비어·버드네스트·핑크스네일·젤리피쉬), 40개입" loading="lazy" width="84" height="84">
             <div class="body">
-              <h3 class="title">동원 미네마인 스파클링 고밀도 강탄산, 500ml, 20개</h3>
-              <div class="badges"><span class="badge deal">특가</span><span class="badge rocket">로켓배송</span><span class="badge count">식품</span></div>
-              <div class="price-row"><span class="discount">72%</span><span class="price">9,770원</span><span class="was">36,000원</span></div>
+              <h3 class="title">제이엠솔루션 마스크팩 4종 세트(골든캐비어·버드네스트·핑크스네일·젤리피쉬), 40개입</h3>
+              <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">75%</span><span class="price">19,710원</span><span class="was">80,000원</span></div>
               <span class="go">쿠팡에서 보기</span>
             </div>
           </a>
-
-          <a class="item" href="https://link.coupang.com/a/jkOfgDMIQS" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-charger.jpg" alt="스피디 15W 고속 무선충전 거치대" loading="lazy" width="84" height="84">
+          <a class="item" data-deal="hot" data-group="it" href="https://link.coupang.com/a/jmndjxRYei" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i4.jpg" alt="스피디 슬림 듀얼 10000 보조배터리 + C타입 케이블, BND-2PCPPB100A, 블랙" loading="lazy" width="84" height="84">
             <div class="body">
-              <h3 class="title">스피디 15W 고속 무선충전 거치대, 블랙, 1개</h3>
-              <div class="badges"><span class="badge deal">특가</span><span class="badge rocket">로켓배송</span><span class="badge count">가전</span></div>
-              <div class="price-row"><span class="discount">69%</span><span class="price">7,990원</span><span class="was">26,630원</span></div>
+              <h3 class="title">스피디 슬림 듀얼 10000 보조배터리 + C타입 케이블, BND-2PCPPB100A, 블랙</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">74%</span><span class="price">8,420원</span><span class="was">33,000원</span></div>
               <span class="go">쿠팡에서 보기</span>
             </div>
           </a>
-
-          <a class="item" href="https://link.coupang.com/a/jkNEXy34I8" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-ahc.jpg" alt="AHC 온리포맨 스킨케어 세트" loading="lazy" width="84" height="84">
-            <div class="body">
-              <h3 class="title">AHC 온리포맨 스킨케어 2종 + 쇼핑백 세트</h3>
-              <div class="badges"><span class="badge deal">특가</span><span class="badge rocket">로켓배송</span><span class="badge count">뷰티</span></div>
-              <div class="price-row"><span class="discount">69%</span><span class="price">15,120원</span><span class="was">49,000원</span></div>
-              <span class="go">쿠팡에서 보기</span>
-            </div>
-          </a>
-
-          <a class="item" href="https://link.coupang.com/a/jmbuU1QQcC" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-happybarss.jpg" alt="해피바스 오리지널 컬렉션 비누 체리블로섬향" loading="lazy" width="84" height="84">
-            <div class="body">
-              <h3 class="title">해피바스 오리지널 컬렉션 비누 체리블로섬향, 90g, 8개입</h3>
-              <div class="badges"><span class="badge deal">특가</span><span class="badge rocket">로켓배송</span><span class="badge count">생필품</span></div>
-              <div class="price-row"><span class="discount">68%</span><span class="price">7,500원</span><span class="was">23,800원</span></div>
-              <span class="go">쿠팡에서 보기</span>
-            </div>
-          </a>
-
-          <a class="item" href="https://link.coupang.com/a/jkNx18e39E" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-tissue.jpg" alt="코멧 3겹 롤화장지" loading="lazy" width="84" height="84">
-            <div class="body">
-              <h3 class="title">코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개</h3>
-              <div class="badges"><span class="badge deal">특가</span><span class="badge rocket">로켓배송</span><span class="badge count">생필품</span></div>
-              <div class="price-row"><span class="discount">44%</span><span class="price">21,990원</span><span class="was">39,900원</span></div>
-              <span class="go">쿠팡에서 보기</span>
-            </div>
-          </a>
-
-          <a class="item" href="https://link.coupang.com/a/jkNzACS3jw" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-downy.jpg" alt="피죤 섬유유연제" loading="lazy" width="84" height="84">
-            <div class="body">
-              <h3 class="title">피죤 강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개</h3>
-              <div class="badges"><span class="badge deal">특가</span><span class="badge rocket">로켓배송</span><span class="badge count">생필품</span></div>
-              <div class="price-row"><span class="discount">36%</span><span class="price">17,900원</span><span class="was">28,200원</span></div>
-              <span class="go">쿠팡에서 보기</span>
-            </div>
-          </a>
-
-        </div>
-      </div>
-
-      <div class="group" data-cat="trend">
-        <div class="group-head"><span class="pdot ptrend"></span><span class="gname">지금 뜨는 트렌드</span><span class="gmeta">6건 · 12월 겨울·연말 인기</span></div>
-        <div class="list">
-
-          <a class="item" href="https://link.coupang.com/a/jkQK8d156i" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-diffuser.jpg" alt="코코도르 시그니처 디퓨저" loading="lazy" width="84" height="84">
+          <a class="item" data-deal="hot trend" data-group="life" href="https://link.coupang.com/a/jkQK8d156i" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-diffuser.jpg" alt="코코도르 시그니처 디퓨저, 블랙체리, 200ml, 4개" loading="lazy" width="84" height="84">
             <div class="body">
               <h3 class="title">코코도르 시그니처 디퓨저, 블랙체리, 200ml, 4개</h3>
-              <div class="badges"><span class="badge trend">트렌드</span><span class="badge rocket">로켓배송</span><span class="badge count">생활</span></div>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">74%</span><span class="price">18,230원</span><span class="was">72,800원</span></div>
               <span class="go">쿠팡에서 보기</span>
             </div>
           </a>
-
-          <a class="item" href="https://link.coupang.com/a/jkQHKK28hp" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-electric-blanket.jpg" alt="한일 전기요" loading="lazy" width="84" height="84">
+          <a class="item" data-deal="hot" data-group="it" href="https://link.coupang.com/a/jmne3i1dVA" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i5.jpg" alt="삼성전자 0.3m 케이블 포함 C타입 PD PPS 유선 3포트 초고속 충전 보조배터리 45W, EB-P452" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">삼성전자 0.3m 케이블 포함 C타입 PD PPS 유선 3포트 초고속 충전 보조배터리 45W, EB-P4520XUEGKR</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">73%</span><span class="price">41,330원</span><span class="was">156,170원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="food" href="https://link.coupang.com/a/jkOdGWWMnc" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-sparkling.jpg" alt="동원 미네마인 스파클링 고밀도 강탄산, 500ml, 20개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">동원 미네마인 스파클링 고밀도 강탄산, 500ml, 20개</h3>
+              <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">72%</span><span class="price">9,770원</span><span class="was">36,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="beauty" href="https://link.coupang.com/a/jmnLmzqFQi" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-b1.jpg" alt="닥터지 더모이스처 배리어디 인텐스 크림, 100ml, 6개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">닥터지 더모이스처 배리어디 인텐스 크림, 100ml, 6개</h3>
+              <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">71%</span><span class="price">64,370원</span><span class="was">228,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnGCFu4OG" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-l7.jpg" alt="순샘 구연산 자몽향 주방세제 리필, 1.6L, 2개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">순샘 구연산 자몽향 주방세제 리필, 1.6L, 2개</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">70%</span><span class="price">7,600원</span><span class="was">26,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="it" href="https://link.coupang.com/a/jmnnuWGd0C" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i10.jpg" alt="뉴스타 가열식 가습기 대용량 10L 복합식 냉온습 듀얼 저소음 타이머 안전잠금, 화이트, RD802" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">뉴스타 가열식 가습기 대용량 10L 복합식 냉온습 듀얼 저소음 타이머 안전잠금, 화이트, RD802</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">70%</span><span class="price">59,900원</span><span class="was">199,900원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="it" href="https://link.coupang.com/a/jkOfgDMIQS" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-charger.jpg" alt="스피디 15W 고속 무선충전 거치대, 블랙, 1개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">스피디 15W 고속 무선충전 거치대, 블랙, 1개</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">69%</span><span class="price">7,990원</span><span class="was">26,630원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="beauty" href="https://link.coupang.com/a/jkNEXy34I8" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-ahc.jpg" alt="AHC 온리포맨 스킨케어 2종 + 쇼핑백 세트" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">AHC 온리포맨 스킨케어 2종 + 쇼핑백 세트</h3>
+              <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">69%</span><span class="price">15,120원</span><span class="was">49,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmbuU1QQcC" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-happybarss.jpg" alt="해피바스 오리지널 컬렉션 비누 체리블로섬향, 90g, 8개입" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">해피바스 오리지널 컬렉션 비누 체리블로섬향, 90g, 8개입</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">68%</span><span class="price">7,500원</span><span class="was">23,800원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnxLrA1v2" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-l2.jpg" alt="퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필, 1.8L, 2개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필, 1.8L, 2개</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">66%</span><span class="price">14,120원</span><span class="was">42,400원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnzsQaEVh" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-l3.jpg" alt="버블업 딥 클린 초고농축 캡슐세탁세제 120개입" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">버블업 딥 클린 초고농축 캡슐세탁세제 120개입</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">65%</span><span class="price">6,800원</span><span class="was">19,800원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="beauty" href="https://link.coupang.com/a/jmnM2sPkdg" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-b2.jpg" alt="카밀 핸드 앤 네일 크림 클래식, 100ml, 3개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">카밀 핸드 앤 네일 크림 클래식, 100ml, 3개</h3>
+              <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">64%</span><span class="price">7,740원</span><span class="was">21,600원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="beauty" href="https://link.coupang.com/a/jmnOQ03ZVk" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-b3.jpg" alt="카밀 핸드크림 클래식, 133ml, 3개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">카밀 핸드크림 클래식, 133ml, 3개</h3>
+              <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">64%</span><span class="price">8,440원</span><span class="was">23,700원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="beauty" href="https://link.coupang.com/a/jmnVpgwSbc" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-b7.jpg" alt="달바 화이트 트러플 너리싱 트리트먼트 마스크, 25ml, 5개입" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">달바 화이트 트러플 너리싱 트리트먼트 마스크, 25ml, 5개입</h3>
+              <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">64%</span><span class="price">8,890원</span><span class="was">25,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="it" href="https://link.coupang.com/a/jkQHKK28hp" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-electric-blanket.jpg" alt="HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, L(135x180cm)" loading="lazy" width="84" height="84">
             <div class="body">
               <h3 class="title">HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, L(135x180cm)</h3>
-              <div class="badges"><span class="badge trend">트렌드</span><span class="badge rocket">로켓배송</span><span class="badge count">생활</span></div>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">64%</span><span class="price">28,900원</span><span class="was">82,300원</span></div>
               <span class="go">쿠팡에서 보기</span>
             </div>
           </a>
-
-          <a class="item" href="https://link.coupang.com/a/jkQMuiP09Y" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-hotpack.jpg" alt="인라이프 마이 프렌즈 핫팩" loading="lazy" width="84" height="84">
+          <a class="item" data-deal="hot trend" data-group="it" href="https://link.coupang.com/a/jmnrblSUAm" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i12.jpg" alt="HanilMedical 거실용 온돌마루 전기매트 난초, 대형(230x183cm)" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">HanilMedical 거실용 온돌마루 전기매트 난초, 대형(230x183cm)</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">64%</span><span class="price">123,400원</span><span class="was">347,500원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnBddj7fw" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-l4.jpg" alt="퍼실 딥클린 라벤더젤 겸용 액체세제 리필, 2L" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">퍼실 딥클린 라벤더젤 겸용 액체세제 리필, 2L</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">63%</span><span class="price">8,390원</span><span class="was">22,900원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="it" href="https://link.coupang.com/a/jmnsOa6jN6" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i13.jpg" alt="[27년형 국내생산] 한일의료기 헤리티지 EMF 탄소매트 전기장판, 더블 135x180cm" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">[27년형 국내생산] 한일의료기 헤리티지 EMF 탄소매트 전기장판, 더블 135x180cm</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">62%</span><span class="price">89,800원</span><span class="was">239,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="life" href="https://link.coupang.com/a/jkQMuiP09Y" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-hotpack.jpg" alt="인라이프 포켓형 국내생산 마이 프렌즈 핫팩 100g, 30개" loading="lazy" width="84" height="84">
             <div class="body">
               <h3 class="title">인라이프 포켓형 국내생산 마이 프렌즈 핫팩 100g, 30개</h3>
-              <div class="badges"><span class="badge trend">트렌드</span><span class="badge rocket">로켓배송</span><span class="badge count">생활</span></div>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">61%</span><span class="price">9,200원</span><span class="was">24,000원</span></div>
               <span class="go">쿠팡에서 보기</span>
             </div>
           </a>
-
-          <a class="item" href="https://link.coupang.com/a/jkQFZwTe0a" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-humidifier.jpg" alt="홈플래닛 초음파 가습기 4L" loading="lazy" width="84" height="84">
+          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnC4Lcr1M" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-l5.jpg" alt="뷰카 퍼펙트 딥클린 세탁 액상세제 본품, 3L, 2개" loading="lazy" width="84" height="84">
             <div class="body">
-              <h3 class="title">홈플래닛 초음파 가습기 4L, RD210/화이트</h3>
-              <div class="badges"><span class="badge trend">트렌드</span><span class="badge rocket">로켓배송</span><span class="badge count">가전</span></div>
-              <div class="price-row"><span class="discount">52%</span><span class="price">23,690원</span><span class="was">49,500원</span></div>
+              <h3 class="title">뷰카 퍼펙트 딥클린 세탁 액상세제 본품, 3L, 2개</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">61%</span><span class="price">9,890원</span><span class="was">25,900원</span></div>
               <span class="go">쿠팡에서 보기</span>
             </div>
           </a>
-
-          <a class="item" href="https://link.coupang.com/a/jkQJfV1nwq" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-lipbalm.jpg" alt="버츠비 모이스춰라이징 립밤" loading="lazy" width="84" height="84">
+          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnH5XObBc" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-l8.jpg" alt="퐁퐁 베이킹소다 주방세제 민트향 리필형, 1.2L, 4개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">퐁퐁 베이킹소다 주방세제 민트향 리필형, 1.2L, 4개</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">60%</span><span class="price">9,400원</span><span class="was">23,600원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="baby" href="https://link.coupang.com/a/jmn48qZSKW" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-y1.jpg" alt="리벤스 스페셜 민트 유아물티슈 캡형, 100매, 10개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">리벤스 스페셜 민트 유아물티슈 캡형, 100매, 10개</h3>
+              <div class="badges"><span class="badge cat">육아·기타</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">56%</span><span class="price">6,970원</span><span class="was">15,900원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="it" href="https://link.coupang.com/a/jkQFZwTe0a" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-humidifier.jpg" alt="홈플래닛 초음파 가습기 4L, RD210/화이트" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">홈플래닛 초음파 가습기 4L, RD210/화이트</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">56%</span><span class="price">21,780원</span><span class="was">49,500원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnER3AtI4" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-l6.jpg" alt="액츠 퍼펙트 딥클린 액상세제 리필, 2L, 2개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">액츠 퍼펙트 딥클린 액상세제 리필, 2L, 2개</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">55%</span><span class="price">9,280원</span><span class="was">20,800원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="baby" href="https://link.coupang.com/a/jmn6IAv6n6" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-y2.jpg" alt="Bebeen 120 유아물티슈 캡형, 120매, 10개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">Bebeen 120 유아물티슈 캡형, 120매, 10개</h3>
+              <div class="badges"><span class="badge cat">육아·기타</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">55%</span><span class="price">11,600원</span><span class="was">25,900원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="beauty" href="https://link.coupang.com/a/jmnTLoadqu" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-b6.jpg" alt="메디힐 데일리 솔루션 수분 진정 탄력 마스크팩 3종 세트, 30개입" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">메디힐 데일리 솔루션 수분 진정 탄력 마스크팩 3종 세트, 30개입</h3>
+              <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">55%</span><span class="price">20,250원</span><span class="was">45,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="beauty" href="https://link.coupang.com/a/jmnQtFDKWO" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-b4.jpg" alt="더블유드레스룸 퍼퓸 핸드크림 97, 50ml, 2개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">더블유드레스룸 퍼퓸 핸드크림 97, 50ml, 2개</h3>
+              <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">54%</span><span class="price">11,000원</span><span class="was">24,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="it" href="https://link.coupang.com/a/jmnur001Yq" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-i14.jpg" alt="일월 워셔블 카본 온열 전기매트 체크 그레이, 싱글(90x180cm)" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">일월 워셔블 카본 온열 전기매트 체크 그레이, 싱글(90x180cm)</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">53%</span><span class="price">37,900원</span><span class="was">81,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="life" href="https://link.coupang.com/a/jmnJLR3Dmm" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-l9.jpg" alt="프릴 시크릿오브 베이킹소다 퓨어레몬향 주방세제, 700ml" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">프릴 시크릿오브 베이킹소다 퓨어레몬향 주방세제, 700ml</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">52%</span><span class="price">5,180원</span><span class="was">10,900원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot" data-group="baby" href="https://link.coupang.com/a/jmn8pIgQKq" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-y3.jpg" alt="코멧 시그니처 아기물티슈 엠보싱 캡형, 100매, 10개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">코멧 시그니처 아기물티슈 엠보싱 캡형, 100매, 10개</h3>
+              <div class="badges"><span class="badge cat">육아·기타</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">51%</span><span class="price">11,690원</span><span class="was">23,900원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="hot trend" data-group="food" href="https://link.coupang.com/a/jmn11JlKRo" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-f4.jpg" alt="비비고 든든한섬만두 (냉동), 320g, 2개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">비비고 든든한섬만두 (냉동), 320g, 2개</h3>
+              <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓프레시</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">50%</span><span class="price">6,980원</span><span class="was">13,960원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="trend" data-group="food" href="https://link.coupang.com/a/jmnW5a3U4q" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-f1.jpg" alt="조지아 크래프트 아메리카노, 470ml, 24개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">조지아 크래프트 아메리카노, 470ml, 24개</h3>
+              <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">49%</span><span class="price">23,020원</span><span class="was">46,000원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="trend" data-group="beauty" href="https://link.coupang.com/a/jkQJfV1nwq" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-lipbalm.jpg" alt="버츠비 모이스춰라이징 립밤, 허니, 4.25g, 2개" loading="lazy" width="84" height="84">
             <div class="body">
               <h3 class="title">버츠비 모이스춰라이징 립밤, 허니, 4.25g, 2개</h3>
-              <div class="badges"><span class="badge trend">트렌드</span><span class="badge rocket">로켓배송</span><span class="badge count">뷰티</span></div>
+              <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">48%</span><span class="price">6,640원</span><span class="was">13,000원</span></div>
               <span class="go">쿠팡에서 보기</span>
             </div>
           </a>
-
-          <a class="item" href="https://link.coupang.com/a/jmbw9rJ5WK" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-gaeseong.jpg" alt="개성상인 녹용 홍삼 스틱" loading="lazy" width="84" height="84">
+          <a class="item" data-deal="hot" data-group="baby" href="https://link.coupang.com/a/jmn93z4je0" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-y4.jpg" alt="블루나 본 퓨어 저자극 물티슈 캡형, 100매, 10개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">블루나 본 퓨어 저자극 물티슈 캡형, 100매, 10개</h3>
+              <div class="badges"><span class="badge cat">육아·기타</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">47%</span><span class="price">6,980원</span><span class="was">13,400원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="trend" data-group="food" href="https://link.coupang.com/a/jmnYHgV3QW" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-f2.jpg" alt="곰곰 아메리카노 다크로스트, 1g, 100개입" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">곰곰 아메리카노 다크로스트, 1g, 100개입</h3>
+              <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">47%</span><span class="price">10,570원</span><span class="was">20,060원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="" data-group="life" href="https://link.coupang.com/a/jkNx18e39E" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-tissue.jpg" alt="코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">44%</span><span class="price">21,990원</span><span class="was">39,900원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="trend" data-group="food" href="https://link.coupang.com/a/jmn0qvpSCW" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-f3.jpg" alt="G7 블랙 커피, 2g, 100개입" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">G7 블랙 커피, 2g, 100개입</h3>
+              <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">39%</span><span class="price">17,520원</span><span class="was">28,900원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="trend" data-group="food" href="https://link.coupang.com/a/jmn3CtuH6G" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp2-f5.jpg" alt="비비고 찰보리 감자만두 (냉동), 300g, 2개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">비비고 찰보리 감자만두 (냉동), 300g, 2개</h3>
+              <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓프레시</span><span class="badge trend">트렌드</span></div>
+              <div class="price-row"><span class="discount">38%</span><span class="price">8,640원</span><span class="was">13,960원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
+          <a class="item" data-deal="trend" data-group="food" href="https://link.coupang.com/a/jmbw9rJ5WK" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-gaeseong.jpg" alt="개성상인 녹용 홍삼 스틱 + 쇼핑백, 300ml, 1세트" loading="lazy" width="84" height="84">
             <div class="body">
               <h3 class="title">개성상인 녹용 홍삼 스틱 + 쇼핑백, 300ml, 1세트</h3>
-              <div class="badges"><span class="badge trend">트렌드</span><span class="badge rocket">로켓배송</span><span class="badge count">건강식품</span></div>
+              <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">36%</span><span class="price">15,900원</span><span class="was">24,900원</span></div>
               <span class="go">쿠팡에서 보기</span>
             </div>
           </a>
-
-        </div>
+          <a class="item" data-deal="" data-group="life" href="https://link.coupang.com/a/jkNzACS3jw" target="_blank" rel="noopener sponsored">
+            <img class="thumb" src="assets/img/cp-downy.jpg" alt="피죤 강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개" loading="lazy" width="84" height="84">
+            <div class="body">
+              <h3 class="title">피죤 강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개</h3>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="price-row"><span class="discount">36%</span><span class="price">17,900원</span><span class="was">28,200원</span></div>
+              <span class="go">쿠팡에서 보기</span>
+            </div>
+          </a>
       </div>
-      <!-- DEALS_END -->
+      <p class="empty" id="cpEmpty" hidden>선택한 조건에 맞는 상품이 없습니다. 필터를 바꿔 보세요.</p>
 
       <p class="disclosure">이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.</p>
     </section>
@@ -513,15 +866,45 @@
 </div>
 <script>
   (function () {
-    document.querySelectorAll('.tabs').forEach(function (tabs) {
+    /* 무료 체험단: 플랫폼 탭 */
+    document.querySelectorAll('#trials .tabs').forEach(function (tabs) {
       tabs.addEventListener('click', function (e) {
         var btn = e.target.closest('.tab');
         if (!btn) return;
-        var section = tabs.closest('section');
         var filter = btn.getAttribute('data-filter');
         tabs.querySelectorAll('.tab').forEach(function (b) { b.classList.toggle('on', b === btn); });
-        section.querySelectorAll('[data-cat]').forEach(function (el) {
+        document.querySelectorAll('#trials [data-cat]').forEach(function (el) {
           el.style.display = (filter === 'all' || el.getAttribute('data-cat') === filter) ? '' : 'none';
+        });
+      });
+    });
+
+    /* 쿠팡: 핫딜 분류 + 제품군 조합 필터 */
+    document.querySelectorAll('.filters').forEach(function (box) {
+      var list = document.getElementById('cpList');
+      var empty = document.getElementById('cpEmpty');
+      var state = { deal: 'all', group: 'all' };
+      function apply() {
+        var shown = 0;
+        list.querySelectorAll('.item').forEach(function (item) {
+          var deals = (item.getAttribute('data-deal') || '').split(' ');
+          var groups = (item.getAttribute('data-group') || '').split(' ');
+          var okDeal = state.deal === 'all' || deals.indexOf(state.deal) !== -1;
+          var okGroup = state.group === 'all' || groups.indexOf(state.group) !== -1;
+          var show = okDeal && okGroup;
+          item.style.display = show ? '' : 'none';
+          if (show) shown++;
+        });
+        if (empty) empty.hidden = shown !== 0;
+      }
+      box.querySelectorAll('.tabs').forEach(function (tabs) {
+        tabs.addEventListener('click', function (e) {
+          var btn = e.target.closest('.tab');
+          if (!btn) return;
+          var key = tabs.getAttribute('data-filtergroup');
+          tabs.querySelectorAll('.tab').forEach(function (b) { b.classList.toggle('on', b === btn); });
+          state[key] = btn.getAttribute('data-filter');
+          apply();
         });
       });
     });

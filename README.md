@@ -20,7 +20,7 @@ assets/img/*.jpg      상품 썸네일 500×500
 | 섹션 | id | 구성 |
 | --- | --- | --- |
 | 무료 체험단 | `#trials` | 플랫폼 탭(전체/11번가/SSG닷컴/롯데ON) + 플랫폼별 그룹 |
-| 쿠팡 | `#coupang` | 탭(전체/고할인 특가/트렌드 인기) + `고할인 특가`·`지금 뜨는 트렌드` 두 그룹 |
+| 쿠팡 | `#coupang` | **2단 필터** — ① 핫딜(전체/초특가 50%+/인기 트렌드) ② 제품군(전체/IT·가전/식품·음료/생활·주방/뷰티·케어/육아·기타) + 평면 카드 목록(할인율 내림차순) |
 
 ## 자동 갱신 규칙 (정기 작업용)
 
@@ -29,10 +29,11 @@ assets/img/*.jpg      상품 썸네일 500×500
 | 블록 | 마커 | 내용 |
 | --- | --- | --- |
 | 무료 체험단 | `<!-- TRIALS_START -->` … `<!-- TRIALS_END -->` | 플랫폼별 `<div class="group" data-cat="…">` 묶음 |
-| 쿠팡 | `<!-- DEALS_START -->` … `<!-- DEALS_END -->` | `data-cat="deal"` · `data-cat="trend"` 두 그룹 |
+| 쿠팡 | `<div class="list" id="cpList">` … `</div>` | 평면 카드 목록(정렬: 할인율 내림차순) |
 
-`data-cat` 값은 탭 버튼의 `data-filter` 값과 같아야 필터가 동작한다.
-(`11st` · `ssg` · `lotteon` · `deal` · `trend`, 전체는 `all`)
+체험단의 `data-cat` 은 탭 버튼의 `data-filter` 값과 같아야 필터가 동작한다. (`11st` · `ssg` · `lotteon`, 전체는 `all`)
+쿠팡 카드는 `data-deal`(공백으로 여러 개: `hot` `trend`) · `data-group`(하나: `it` `food` `life` `beauty` `baby`)를 쓰고,
+두 줄 필터는 각각 독립 상태(`deal`, `group`)로 조합해 걸러낸다. `hot` 은 할인율 50% 이상.
 
 갱신할 때 함께 고칠 곳:
 
@@ -87,29 +88,27 @@ assets/img/*.jpg      상품 썸네일 500×500
 - SSG닷컴·롯데ON: 이벤트 상세의 대표 이미지에서 잘라 쓰거나 롯데ON은
   `https://contents.lotteon.com/itemimage/…/dims/resize/500x500` 를 그대로 받는다.
 
-### 쿠팡 그룹 형식
+### 쿠팡 카드 형식
 
 ```html
-<div class="group" data-cat="deal">
-  <div class="group-head"><span class="pdot pdeal"></span><span class="gname">고할인 특가</span><span class="gmeta">할인율 높은 순</span></div>
-  <div class="list">
-    <a class="item" href="https://link.coupang.com/a/…" target="_blank" rel="noopener sponsored">
-      <img class="thumb" src="assets/img/cp-{키}.jpg" alt="{상품명}" loading="lazy" width="84" height="84">
-      <div class="body">
-        <h3 class="title">{상품명}</h3>
-        <div class="badges"><span class="badge deal">특가</span><span class="badge rocket">로켓배송</span><span class="badge count">{분류}</span></div>
-        <div class="price-row"><span class="discount">{n}%</span><span class="price">{가격}원</span><span class="was">{정가}원</span></div>
-        <span class="go">쿠팡에서 보기</span>
-      </div>
-    </a>
-  </div>
+<div class="list" id="cpList">
+  <a class="item" data-deal="hot trend" data-group="it" href="https://link.coupang.com/a/…" target="_blank" rel="noopener sponsored">
+    <img class="thumb" src="assets/img/cp2-{키}.jpg" alt="{상품명}" loading="lazy" width="84" height="84">
+    <div class="body">
+      <h3 class="title">{상품명}</h3>
+      <div class="badges"><span class="badge cat">{제품군}</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
+      <div class="price-row"><span class="discount">{n}%</span><span class="price">{가격}원</span><span class="was">{정가}원</span></div>
+      <span class="go">쿠팡에서 보기</span>
+    </div>
+  </a>
 </div>
 ```
 
-- 구성: **고할인 특가 7건 + 트렌드 인기 5~7건 = 12~15건**
-  - `deal`: 로켓배송 고할인(가급적 50% 이상)을 **할인율 내림차순**으로
-  - `trend`: 그 시기의 검색량·수요가 높은 계절 상품(겨울 가습기·온열·보습·연말 선물·인기 간식/건강식품 등)
-    — 배지는 `trend` + 분류 배지, 로켓배송이 확인된 건만 `rocket` 배지
+- 구성: **50건 이상** 유지, 그중 `IT·가전` 10건 이상
+  - `data-deal`: 할인율 50% 이상이면 `hot`, 계절·검색량 높은 상품이면 `trend` (둘 다 가능)
+  - `data-group`: `it` · `food` · `life` · `beauty` · `baby` 중 하나
+  - 정렬은 항상 **할인율 내림차순**
+- 배지: `cat`(제품군) + `rocket`(로켓배송, 로켓프레시는 `로켓프레시` 문구) + `trend`(해당 시)
 - 링크는 **쿠팡 파트너스에서 생성한 단축 링크**만 넣는다.
   `partners.coupang.com` → 링크 생성 → 상품 링크 → 상품 검색 → 카드에서 `링크 생성` → `link.coupang.com/a/…` 복사
   (파트너스 ID `AF9593969`. 파트너스 상품 검색에 뜨는 상품만 링크가 만들어진다 — 링크 제한 상품은 제외)
