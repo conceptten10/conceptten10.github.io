@@ -15,11 +15,12 @@ assets/img/*.jpg      상품 썸네일 500×500
 .nojekyll             GitHub Pages의 Jekyll 처리 끄기
 ```
 
-페이지는 두 섹션이다.
+페이지는 세 섹션이다.
 
 | 섹션 | id | 구성 |
 | --- | --- | --- |
 | 무료 체험단 | `#trials` | 플랫폼 탭(전체/11번가/SSG닷컴/롯데ON) + 플랫폼별 그룹 |
+| 무료 경품 이벤트 | `#events` | 분류 탭(전체/IT·가전/공공·지자체) + 분류별 그룹 |
 | 쿠팡 | `#coupang` | **2단 필터** — ① 핫딜(전체/초특가 50%+/인기 트렌드) ② 제품군(전체/IT·가전/식품·음료/생활·주방/뷰티·케어/육아·기타) + 평면 카드 목록(할인율 내림차순) |
 
 ## 자동 갱신 규칙 (정기 작업용)
@@ -29,18 +30,48 @@ assets/img/*.jpg      상품 썸네일 500×500
 | 블록 | 마커 | 내용 |
 | --- | --- | --- |
 | 무료 체험단 | `<!-- TRIALS_START -->` … `<!-- TRIALS_END -->` | 플랫폼별 `<div class="group" data-cat="…">` 묶음 |
+| 무료 경품 이벤트 | `<!-- EVENTS_START -->` … `<!-- EVENTS_END -->` | 분류별 `<div class="group" data-cat="…">` 묶음 (정기 작업은 건드리지 않고, 이벤트를 새로 모을 때만 수동 교체) |
 | 쿠팡 | `<!-- DEALS_START -->` … `<!-- DEALS_END -->` | 평면 카드 목록(`<div class="list" id="cpList">`, 할인율 내림차순) |
 
 체험단의 `data-cat` 은 탭 버튼의 `data-filter` 값과 같아야 필터가 동작한다. (`11st` · `ssg` · `lotteon`, 전체는 `all`)
+경품 이벤트의 `data-cat` 도 같은 규칙이다. (`itev` · `govev`, 전체는 `all`)
 쿠팡 카드는 `data-deal`(공백으로 여러 개: `hot` `trend`) · `data-group`(하나: `it` `food` `life` `beauty` `baby`)를 쓰고,
 두 줄 필터는 각각 독립 상태(`deal`, `group`)로 조합해 걸러낸다. `hot` 은 할인율 50% 이상.
 
 갱신할 때 함께 고칠 곳:
 
 - 머리말 `.stamp` 의 `최종 업데이트 YYYY-MM-DD`
-- 각 섹션 제목 옆 `.count` 건수 (`8건`, `13건`)
-- 탭 버튼 안 `<span class="n">` 숫자 (전체 = 그룹별 카드 합계)
+- 각 섹션 제목 옆 `.count` 건수 (`8건`, `13건`)- 탭 버튼 안 `<span class="n">` 숫자 (전체 = 그룹별 카드 합계)
 - 그룹 머리 `.gmeta` 문구(건수·응모 방식)와 `.sec-note` 기준일
+
+### 경품 이벤트 카드 형식
+
+```html
+<a class="item" href="주최 기관 응모 링크" target="_blank" rel="noopener">
+  <span class="thumb ev ev-it">맥북<br>네오</span>
+  <div class="body">
+    <h3 class="title">에너지정책소통센터·E2U 퀴즈 이벤트 — 맥북 네오 256GB</h3>
+    <div class="badges">
+      <span class="badge evt">경품 이벤트</span>
+      <span class="badge free">0원 응모</span>
+      <span class="badge dday">D-6</span>
+      <span class="badge count">313명</span>
+    </div>
+    <div class="meta">경품 <b>맥북 네오 256GB 1명 · 에어팟 프로 3세대 2명 · …</b></div>
+    <div class="meta">응모 11/12~12/17 · 발표 12/18</div>
+    <div class="cond">{참여 방법 · 계정 필요 여부}</div>
+    <span class="go">이벤트 응모</span>
+  </div>
+</a>
+```
+
+- 썸네일은 이미지 파일 대신 **경품 타일**(`span.thumb.ev` + 색상 클래스)을 쓴다.
+  색상: `ev-it`(IT·가전, 파랑) · `ev-brand`(브랜드, 보라) · `ev-gov`(공공·지자체, 초록) · `ev-gift`(상품권·선물, 주황)
+- 타일 문구는 **핵심 경품을 두 줄**로 (예: `맥북<br>네오`). 사진·포스터를 따로 저장하지 않는다.
+- 첫 카드에만 `class="item pick"` 과 `<span class="pick-tag">오늘의 1픽</span>`
+- **마감 전이고 실제 응모 링크가 열리는 건만 넣는다.** 가입·본인인증이 필수인 건은 제외하고,
+  구글·유튜브 계정 정도만 필요한 건은 `cond` 에 그대로 적는다.
+  기간·경품·발표일은 주최 기관 공지에서 확인한 값만 적고, 확인한 날짜를 `.sec-note` 에 남긴다.
 
 ### 체험단 그룹 형식
 

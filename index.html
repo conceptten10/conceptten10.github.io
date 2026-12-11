@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>알짜 체험단 &amp; 쿠팡 특가 모음 | @concept_ten10</title>
-<meta name="description" content="매일 오전 10시 업데이트. 플랫폼별 0원 무료 체험단과 쿠팡 로켓배송 특가·요즘 뜨는 인기 상품을 한 곳에 모았습니다.">
+<meta name="description" content="매일 오전 10시 업데이트. 플랫폼별 0원 무료 체험단, 지금 응모되는 무료 경품 이벤트, 쿠팡 로켓배송 특가·요즘 뜨는 인기 상품을 한 곳에 모았습니다.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://conceptten10.github.io/">
 <meta property="og:title" content="알짜 체험단 &amp; 쿠팡 특가 모음">
-<meta property="og:description" content="플랫폼별 0원 무료 체험단 + 쿠팡 특가·트렌드 인기템. 매일 오전 10시 업데이트 (@concept_ten10)">
+<meta property="og:description" content="플랫폼별 0원 무료 체험단 + 무료 경품 이벤트 + 쿠팡 특가·트렌드 인기템. 매일 오전 10시 업데이트 (@concept_ten10)">
 <meta property="og:image" content="https://conceptten10.github.io/assets/img/11st-9785253397.jpg">
 <link rel="canonical" href="https://conceptten10.github.io/">
 <meta name="twitter:card" content="summary">
@@ -174,6 +174,18 @@
   .frow .tab{font-size:11.5px;padding:6px 10px;white-space:nowrap}
   .frow .tab .n{font-size:10.5px;margin-left:3px}
   .badge.cat{background:#f1f3f6;color:#525a63}
+  .badge.evt{background:#eef2ff;color:#4338ca}
+
+  /* 경품 이벤트 카드: 썸네일 대신 경품 타일 */
+  .thumb.ev{
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    padding:6px;border:0;color:#fff;
+    font-size:11.5px;font-weight:800;letter-spacing:-.03em;line-height:1.25;
+  }
+  .ev-it{background:linear-gradient(140deg,#3b82f6 0%,#1d4ed8 100%)}
+  .ev-brand{background:linear-gradient(140deg,#8b5cf6 0%,#5b21b6 100%)}
+  .ev-gov{background:linear-gradient(140deg,#0ea5a4 0%,#047857 100%)}
+  .ev-gift{background:linear-gradient(140deg,#f97316 0%,#dc2626 100%)}
   .empty{margin:18px 2px 0;text-align:center;font-size:12.5px;color:var(--muted)}
 </style>
 </head>
@@ -183,7 +195,7 @@
   <header class="hero">
     <span class="pill"><span class="dot"></span>매일 오전 10시 업데이트</span>
     <h1>🎁 알짜 체험단 &amp; 쿠팡 특가 모음</h1>
-    <p>플랫폼별 0원 무료 체험단과 쿠팡 특가·요즘 뜨는 인기 상품을 한 곳에 모았습니다.<br>마음에 드는 건 30초면 신청 끝.</p>
+    <p>플랫폼별 0원 무료 체험단, 지금 응모되는 무료 경품 이벤트, 쿠팡 특가·요즘 뜨는 인기 상품을 한 곳에 모았습니다.<br>마음에 드는 건 30초면 신청 끝.</p>
     <div class="hero-links">
       <a class="acct" href="https://www.threads.com/@concept_ten10" target="_blank" rel="noopener">
         <svg viewBox="0 0 192 192" aria-hidden="true"><path fill="#fff" d="M141.5 90.4c-.6-.3-1.2-.6-1.8-.9-1.1-20.1-12.1-31.6-30.5-31.7h-.3c-11 0-20.2 4.7-25.9 13.3l10.2 7c4.2-6.4 10.8-7.8 15.7-7.8h.2c6 .1 10.5 1.8 13.4 5.2 2.2 2.5 3.6 5.9 4.3 10.3-4.5-.8-9.3-.9-14.5-.6-14.6.8-24 9.3-23.4 21 .3 5.9 3.3 11 8.3 14.4 4.3 2.8 9.7 4.2 15.4 3.8 7.5-.5 13.4-3.3 17.5-8.2 3.1-3.8 5.1-8.6 6-14.5 3.6 2.2 6.3 5.1 7.8 8.6 2.5 6 2.7 15.9-5.3 23.9-7 7-15.4 10-28.1 10.1-14.1-.1-24.8-4.6-31.8-13.4-6.6-8.3-10-20.2-10.2-35.4.2-15.2 3.6-27.1 10.3-35.4 7-8.8 17.7-13.3 31.8-13.4 14.2.1 25.1 4.7 32.2 13.5 3.5 4.3 6.1 9.8 7.9 16.2l12.1-3.2c-2.2-8.5-5.7-15.9-10.4-22-9.2-11.3-23.3-17.1-40.7-17.2h-.2c-17.4.1-31.3 6-40.2 17.4-7.9 10.1-12 24.2-12.2 41.8v.3c.2 17.6 4.3 31.6 12.2 41.7 8.9 11.4 22.8 17.3 40.2 17.4h.2c15.5-.1 26.9-4.3 36.4-13.2 11.6-11.6 11.2-26.1 7.4-35-2.7-6.3-7.8-11.5-14.7-14.9zM88.9 108c-.2-4.2 1.9-8.5 8.5-8.9h.6c3.3 0 6.4.6 9.2 1.8-1 11.9-6.3 18.1-14.3 18.6-1.3.1-2.5 0-3.6-.3-1.7-.5-2.9-1.4-3.6-3-.5-1.4-.9-3.1-.8-5.2z"/></svg>
@@ -391,7 +403,177 @@
       <!-- TRIALS_END -->
     </section>
 
-    <!-- ============ 섹션 2: 쿠팡 특가 & 트렌드 (이중 필터) ============ -->
+    <!-- ============ 섹션 2: 무료 경품·체험 이벤트 ============ -->
+    <section id="events">
+      <div class="sec-head">
+        <h2>지금 응모되는 무료 경품 이벤트</h2>
+        <span class="count">8건</span>
+      </div>
+      <p class="sec-note">가입·본인인증 없이 <b>0원</b> 응모 · 응모 링크는 주최 기관 페이지만 · 2026-12-11 22:30 확인</p>
+
+      <div class="tabs" role="tablist" aria-label="이벤트 분류">
+        <button class="tab on" data-filter="all" type="button">전체<span class="n">8</span></button>
+        <button class="tab" data-filter="itev" type="button">IT·가전<span class="n">3</span></button>
+        <button class="tab" data-filter="govev" type="button">공공·지자체<span class="n">5</span></button>
+      </div>
+
+      <!-- EVENTS_START -->
+      <!-- IT·가전 -->
+      <div class="group" data-cat="itev">
+        <div class="group-head"><span class="pdot ptrend"></span><span class="gname">IT·가전 경품</span><span class="gmeta">3건 · 퀴즈·투표·구독 응모</span></div>
+        <div class="list">
+
+          <a class="item pick" href="https://forms.gle/H2HsF2KXPA2Kn7Z8A" target="_blank" rel="noopener">
+            <span class="pick-tag">오늘의 1픽</span>
+            <span class="thumb ev ev-it">맥북<br>네오</span>
+            <div class="body">
+              <h3 class="title">에너지정책소통센터·E2U 퀴즈 이벤트 — 맥북 네오 256GB</h3>
+              <div class="badges">
+                <span class="badge evt">경품 이벤트</span>
+                <span class="badge free">0원 응모</span>
+                <span class="badge dday">D-6</span>
+                <span class="badge count">313명</span>
+              </div>
+              <div class="meta">경품 <b>맥북 네오 256GB 1명 · 에어팟 프로 3세대 2명 · 올리브영 3만원권 10명 · 메가커피 300명</b></div>
+              <div class="meta">응모 11/12~12/17 · 발표 12/18</div>
+              <div class="cond">객관식 1문항(정답 ① 에너지 정책소통센터) + 만족도 조사 · 구글 계정 필요</div>
+              <span class="go">이벤트 응모</span>
+            </div>
+          </a>
+
+          <a class="item" href="https://10news.kofst.or.kr" target="_blank" rel="noopener">
+            <span class="thumb ev ev-brand">갤럭시<br>Z 폴드8</span>
+            <div class="body">
+              <h3 class="title">과총 '2026 올해의 10대 과학기술 뉴스' 국민 투표</h3>
+              <div class="badges">
+                <span class="badge evt">경품 이벤트</span>
+                <span class="badge free">0원 응모</span>
+                <span class="badge dday">D-3</span>
+                <span class="badge count">259명</span>
+              </div>
+              <div class="meta">경품 <b>갤럭시 Z 폴드8 1명 · 갤럭시 워치9 1명 · 버즈 2명 · 스탠리 텀블러 5명 · 스타벅스 250명</b></div>
+              <div class="meta">투표 12/3~12/14 · 결과는 과총 홈페이지 추첨결과 게시판</div>
+              <div class="cond">10대 뉴스 중 직접 선택 투표 · 5만원 초과 경품 제세공과금 본인 부담</div>
+              <span class="go">투표하러 가기</span>
+            </div>
+          </a>
+
+          <a class="item" href="https://www.youtube.com/watch?v=lhWfhFPvHa4" target="_blank" rel="noopener">
+            <span class="thumb ev ev-gift">겨울 선물<br>5종 세트</span>
+            <div class="body">
+              <h3 class="title">링케 RINGKE 연말 구독자 이벤트 — 겨울 선물 5종 세트</h3>
+              <div class="badges">
+                <span class="badge evt">경품 이벤트</span>
+                <span class="badge free">0원 응모</span>
+                <span class="badge dday">D-5</span>
+                <span class="badge count">30명</span>
+              </div>
+              <div class="meta">경품 <b>극세사 담요 · 네임택 펜 홀더 · 카드 홀더 · 푸퍼 핑거 스트랩 · 60W C to C 케이블</b></div>
+              <div class="meta">응모 12/9~12/16 · 발표 12/21 · 발송 12/22부터</div>
+              <div class="cond">링케 유튜브 구독 + 구글폼 Q&A 답변 · 유튜브 계정 필요</div>
+              <span class="go">이벤트 보기</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- 공공·지자체 -->
+      <div class="group" data-cat="govev">
+        <div class="group-head"><span class="pdot pdeal"></span><span class="gname">공공·지자체 이벤트</span><span class="gmeta">5건 · 설문·퀴즈·투표 응모</span></div>
+        <div class="list">
+
+          <a class="item" href="https://m.site.naver.com/2mstw" target="_blank" rel="noopener">
+            <span class="thumb ev ev-gov">커피<br>100명</span>
+            <div class="body">
+              <h3 class="title">부산항만공사 '2026년 부산항 10대 성과' 대국민 투표</h3>
+              <div class="badges">
+                <span class="badge evt">경품 이벤트</span>
+                <span class="badge free">0원 응모</span>
+                <span class="badge dday">D-5</span>
+                <span class="badge count">100명</span>
+              </div>
+              <div class="meta">경품 <b>커피 기프티콘 100명</b> (무작위 추첨)</div>
+              <div class="meta">투표 12/7~12/16 · 경품 발송 12/21</div>
+              <div class="cond">후보 15개 중 3개 선택 · 네이버폼에 이름·연락처만 입력</div>
+              <span class="go">투표하러 가기</span>
+            </div>
+          </a>
+
+          <a class="item" href="https://form.naver.com/response/1zoq55zrvGV" target="_blank" rel="noopener">
+            <span class="thumb ev ev-gov">네이버페이<br>1만원</span>
+            <div class="body">
+              <h3 class="title">인천 계양구 '함께 만드는 계양 관광' 설문·퀴즈 이벤트</h3>
+              <div class="badges">
+                <span class="badge evt">경품 이벤트</span>
+                <span class="badge free">0원 응모</span>
+                <span class="badge dday">D-5</span>
+                <span class="badge count">300명</span>
+              </div>
+              <div class="meta">경품 <b>네이버페이 1만원권 100명(퀴즈 만점) · 투썸 아메리카노 200명</b></div>
+              <div class="meta">응모 12/2~12/16 · 발표 12/21</div>
+              <div class="cond">계양 관광 설문 + 관광 퀴즈 6문항 · 네이버폼(로그인 불필요)</div>
+              <span class="go">이벤트 응모</span>
+            </div>
+          </a>
+
+          <a class="item" href="https://www.npswebzine.kr/html/vol206/event-03.php" target="_blank" rel="noopener">
+            <span class="thumb ev ev-gov">편의점<br>기프티콘</span>
+            <div class="body">
+              <h3 class="title">국민연금 웹진 206호 OX 퀴즈 이벤트</h3>
+              <div class="badges">
+                <span class="badge evt">경품 이벤트</span>
+                <span class="badge free">0원 응모</span>
+                <span class="badge dday">D-14</span>
+                <span class="badge count">15명</span>
+              </div>
+              <div class="meta">경품 <b>편의점 기프티콘 15명</b></div>
+              <div class="meta">응모 11/9~12/25 23:30 · 발표 12/31 17:00</div>
+              <div class="cond">OX 3문항 · 웹진 이벤트 4종 중복 당첨 불가</div>
+              <span class="go">퀴즈 풀기</span>
+            </div>
+          </a>
+
+          <a class="item" href="https://form.naver.com/response/ELzF1DEjgGU" target="_blank" rel="noopener">
+            <span class="thumb ev ev-gift">상품권<br>200명</span>
+            <div class="body">
+              <h3 class="title">〈국가정상화 프로젝트〉 캠페인 설문 이벤트</h3>
+              <div class="badges">
+                <span class="badge evt">경품 이벤트</span>
+                <span class="badge free">0원 응모</span>
+                <span class="badge dday">D-20</span>
+                <span class="badge count">200명</span>
+              </div>
+              <div class="meta">경품 <b>장보기 상품권 1만원 5명 · 문화상품권 5천원 20명 · 편의점 2천원 175명</b></div>
+              <div class="meta">응모 12/7~12/31 · 발표 2027-01-08 (개별 안내)</div>
+              <div class="cond">캠페인 영상 3편 본 뒤 설문 약 5분 · 1인 1회</div>
+              <span class="go">설문 참여</span>
+            </div>
+          </a>
+
+          <a class="item" href="https://www.visitbusan.net/index.do?menuCd=DOM_000000204002001000&amp;ueb_seq=733" target="_blank" rel="noopener">
+            <span class="thumb ev ev-gov">부산<br>온기 꾸러미</span>
+            <div class="body">
+              <h3 class="title">비짓부산 '올 겨울, 나에게 필요한 부산처방은?'</h3>
+              <div class="badges">
+                <span class="badge evt">경품 이벤트</span>
+                <span class="badge free">0원 응모</span>
+                <span class="badge dday">D-24</span>
+                <span class="badge count">150명</span>
+              </div>
+              <div class="meta">경품 <b>부산 온기 꾸러미</b> (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 괄사)</div>
+              <div class="meta">응모 12/2~2027-01-04 · 발표 2027-01-07</div>
+              <div class="cond">겨울 특화페이지에서 가보고 싶은 장소와 이유 한 줄 · 배송지 입력</div>
+              <span class="go">이벤트 응모</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+      <!-- EVENTS_END -->
+    </section>
+
+    <!-- ============ 섹션 3: 쿠팡 특가 & 트렌드 (이중 필터) ============ -->
     <section id="coupang">
       <div class="sec-head">
         <h2>쿠팡 특가 &amp; 지금 뜨는 상품</h2>
@@ -906,22 +1088,25 @@
     </a>
     <p class="foot">
       체험단은 각 플랫폼(11번가·SSG닷컴) 계정으로 신청하고, 당첨 시 리뷰 작성 조건이 있습니다.<br>
-      신청 인원·가격은 확인 시점 기준이라 바뀔 수 있습니다.
+      경품 이벤트는 주최 기관 공지 기준이고, 응모 시 개인정보는 각 주최처 폼에만 입력합니다.<br>
+      신청 인원·가격·기간은 확인 시점 기준이라 바뀔 수 있습니다.
     </p>
   </footer>
 
 </div>
 <script>
   (function () {
-    /* 무료 체험단: 플랫폼 탭 */
-    document.querySelectorAll('#trials .tabs').forEach(function (tabs) {
-      tabs.addEventListener('click', function (e) {
-        var btn = e.target.closest('.tab');
-        if (!btn) return;
-        var filter = btn.getAttribute('data-filter');
-        tabs.querySelectorAll('.tab').forEach(function (b) { b.classList.toggle('on', b === btn); });
-        document.querySelectorAll('#trials [data-cat]').forEach(function (el) {
-          el.style.display = (filter === 'all' || el.getAttribute('data-cat') === filter) ? '' : 'none';
+    /* 무료 체험단·경품 이벤트: 분류 탭 */
+    document.querySelectorAll('#trials, #events').forEach(function (section) {
+      section.querySelectorAll('.tabs').forEach(function (tabs) {
+        tabs.addEventListener('click', function (e) {
+          var btn = e.target.closest('.tab');
+          if (!btn) return;
+          var filter = btn.getAttribute('data-filter');
+          tabs.querySelectorAll('.tab').forEach(function (b) { b.classList.toggle('on', b === btn); });
+          section.querySelectorAll('[data-cat]').forEach(function (el) {
+            el.style.display = (filter === 'all' || el.getAttribute('data-cat') === filter) ? '' : 'none';
+          });
         });
       });
     });
