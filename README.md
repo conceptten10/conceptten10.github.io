@@ -19,8 +19,8 @@ assets/img/*.jpg      상품 썸네일 500×500
 
 | 섹션 | id | 구성 |
 | --- | --- | --- |
-| 무료 체험단 | `#trials` | 플랫폼 탭(전체/11번가/SSG닷컴/롯데ON) + 플랫폼별 그룹 |
-| 무료 경품 이벤트 | `#events` | 분류 탭(전체/IT·가전/공공·지자체) + 분류별 그룹 |
+| 무료 체험단 | `#trials` | 플랫폼 탭(전체/11번가/롯데ON/SSG닷컴/무신사) + 플랫폼별 그룹 |
+| 무료 경품 이벤트 | `#events` | 분류 탭(전체/IT·가전/공공·지자체/쇼핑몰) + 분류별 그룹 |
 | 쿠팡 | `#coupang` | **2단 필터** — ① 핫딜(전체/초특가 50%+/인기 트렌드) ② 제품군(전체/IT·가전/식품·음료/생활·주방/뷰티·케어/육아·기타) + 평면 카드 목록(할인율 내림차순) |
 
 ## 자동 갱신 규칙 (정기 작업용)
@@ -33,8 +33,8 @@ assets/img/*.jpg      상품 썸네일 500×500
 | 무료 경품 이벤트 | `<!-- EVENTS_START -->` … `<!-- EVENTS_END -->` | 분류별 `<div class="group" data-cat="…">` 묶음 (정기 작업은 건드리지 않고, 이벤트를 새로 모을 때만 수동 교체) |
 | 쿠팡 | `<!-- DEALS_START -->` … `<!-- DEALS_END -->` | 평면 카드 목록(`<div class="list" id="cpList">`, 할인율 내림차순) |
 
-체험단의 `data-cat` 은 탭 버튼의 `data-filter` 값과 같아야 필터가 동작한다. (`11st` · `ssg` · `lotteon`, 전체는 `all`)
-경품 이벤트의 `data-cat` 도 같은 규칙이다. (`itev` · `govev`, 전체는 `all`)
+체험단의 `data-cat` 은 탭 버튼의 `data-filter` 값과 같아야 필터가 동작한다. (`11st` · `ssg` · `lotteon` · `musinsa`, 전체는 `all`)
+경품 이벤트의 `data-cat` 도 같은 규칙이다. (`itev` · `govev` · `shopev`, 전체는 `all`)
 쿠팡 카드는 `data-deal`(공백으로 여러 개: `hot` `trend`) · `data-group`(하나: `it` `food` `life` `beauty` `baby`)를 쓰고,
 두 줄 필터는 각각 독립 상태(`deal`, `group`)로 조합해 걸러낸다. `hot` 은 할인율 50% 이상.
 
