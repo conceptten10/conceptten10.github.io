@@ -461,7 +461,7 @@
   .re-map-chip.on:active{background:var(--ink)}
   .re-map-reset{margin-left:auto;border:1px dashed #cfd4da;background:#fbfbfc;color:var(--sub)}
   .re-map-reset:active{background:#f1f3f6}
-  #re-map{position:relative;z-index:0;width:100%;height:420px;border-radius:12px;overflow:hidden;background:#e9eef3}
+  #re-map{position:relative;z-index:0;width:100%;height:520px;border-radius:12px;overflow:hidden;background:#e9eef3}
   .re-map-note{margin:7px 2px 0;font-size:10.5px;line-height:1.5;color:var(--muted);letter-spacing:-.01em}
   #re-map .leaflet-container{font-family:inherit;background:#e9eef3}
   #re-map .leaflet-control-attribution{font-size:9px;background:rgba(255,255,255,.82);color:#5b6470}
@@ -555,7 +555,98 @@
   .re-lpop-desc{margin:0;font-size:10.5px;line-height:1.5;color:var(--sub)}
   .re-lpop-src{margin:6px 0 0;font-size:9px;line-height:1.4;color:var(--muted)}
   @media (max-width:640px){
-    #re-map{height:360px}
+    #re-map{height:400px}
+  }
+
+  /* ===== 2026-12-16 🗺️ 정비구역 실제 폴리곤 · 검색 · 상세 패널 · 전체화면 ===== */
+  .re-map-searchrow{position:relative;z-index:1200;display:flex;align-items:center;gap:6px;margin-bottom:8px}
+  .re-search-wrap{position:relative;flex:1 1 auto;min-width:0}
+  .re-zone-search{width:100%;font-family:inherit;font-size:12px;font-weight:700;letter-spacing:-.01em;color:var(--ink);border:1px solid var(--line);border-radius:10px;background:#fbfbfc;padding:8px 10px 8px 28px;outline:none;-webkit-appearance:none;appearance:none}
+  .re-zone-search:focus{border-color:#b9c0c8;background:#fff}
+  .re-zone-search::placeholder{color:#9aa3af;font-weight:600}
+  .re-search-ic{position:absolute;left:9px;top:50%;transform:translateY(-50%);font-size:11px;opacity:.55;pointer-events:none}
+  .re-full-btn{flex:0 0 auto;font-family:inherit;cursor:pointer;font-size:10.5px;font-weight:800;letter-spacing:-.02em;border-radius:10px;padding:8px 10px;line-height:1.2;white-space:nowrap;border:1px solid var(--ink);background:var(--ink);color:#fff}
+  .re-full-btn:active{background:#2a2d33}
+  .re-sug{position:absolute;left:0;right:0;top:calc(100% + 4px);background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(16,24,40,.2);padding:4px;max-height:280px;overflow-y:auto;z-index:1300}
+  .re-sug[hidden]{display:none}
+  .re-sug-item{display:flex;align-items:center;gap:6px;width:100%;text-align:left;font-family:inherit;border:0;background:transparent;border-radius:9px;padding:7px 8px;cursor:pointer;color:var(--ink)}
+  .re-sug-item:hover,.re-sug-item.on{background:#f3f5f8}
+  .re-sug-item .nm{flex:1 1 auto;min-width:0;font-size:11.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .re-sug-item .nm mark{background:#fff3b0;color:inherit;border-radius:3px;padding:0 1px}
+  .re-sug-item .meta{flex:0 0 auto;font-size:9.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+  .re-sug-empty{padding:9px;font-size:11px;color:var(--muted);text-align:center}
+  .re-map-stage-wrap{position:relative}
+  .re-map-card.is-full{position:fixed;inset:0;z-index:9999;width:100vw;height:100vh;height:100dvh;margin:0;border-radius:0;border:0;box-shadow:none;padding:8px 10px;display:flex;flex-direction:column;overflow:hidden;background:#fff}
+  .re-map-card.is-full .re-map-stage-wrap{flex:1 1 auto;min-height:0}
+  .re-map-card.is-full #re-map{height:100%;border-radius:10px}
+  .re-map-card.is-full .re-map-searchrow,.re-map-card.is-full .re-map-bar,.re-map-card.is-full .re-map-layers,.re-map-card.is-full .re-map-stages,.re-map-card.is-full .re-legend,.re-map-card.is-full .re-map-note{flex:0 0 auto}
+  body.re-map-fs{overflow:hidden}
+  .re-map-stages{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:0 0 8px}
+  .re-map-stages[hidden]{display:none}
+  .re-map-stages .lbl{font-size:9.5px;font-weight:800;color:var(--muted);margin-right:1px;white-space:nowrap}
+  .re-stage-chip{display:inline-flex;align-items:center;gap:4px;font-family:inherit;cursor:pointer;font-size:10px;font-weight:800;letter-spacing:-.02em;border-radius:999px;padding:5px 8px;line-height:1.2;white-space:nowrap;border:1px solid var(--line);background:#fff;color:var(--sub)}
+  .re-stage-chip i{display:inline-block;width:7px;height:7px;border-radius:50%;flex:0 0 auto}
+  .re-stage-chip.on{background:#eef1f5;border-color:#b9c0c8;color:var(--ink)}
+  .re-stage-chip .n{font-weight:700;color:var(--muted);font-size:9px}
+  .re-stage-chip.on .n{color:var(--sub)}
+  .re-poly-status{font-size:9.5px;font-weight:700;color:var(--muted);margin-left:2px}
+  .re-poly-status[hidden]{display:none}
+  .re-zpanel{position:absolute;top:10px;right:10px;bottom:10px;width:min(318px,36%);z-index:1100;background:rgba(255,255,255,.97);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 34px rgba(16,24,40,.22);overflow-y:auto;padding:13px 13px 14px;font-size:11px;line-height:1.45;color:var(--sub);letter-spacing:-.01em}
+  .re-zpanel[hidden]{display:none}
+  .re-zp-hd{display:flex;align-items:flex-start;gap:6px;padding-right:22px}
+  .re-zp-hd h4{margin:0;font-size:15px;font-weight:800;letter-spacing:-.03em;line-height:1.3;color:var(--ink)}
+  .re-zp-close{position:absolute;top:9px;right:9px;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--sub);font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1}
+  .re-zp-badges{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+  .re-zp-badge{font-size:9.5px;font-weight:800;border-radius:7px;padding:3px 6px;background:#f4f5f7;color:var(--sub);white-space:nowrap}
+  .re-zp-badge.dist{background:#eef1f5;color:#334155}
+  .re-zp-badge.type{background:#eef4ff;color:#1d4ed8}
+  .re-zp-badge.lp{background:#fff5e6;color:#b4690e}
+  .re-zp-badge.lp2{background:#fdecea;color:#c0281a}
+  .re-zp-badge.st{color:#fff}
+  .re-zp-addr{margin:6px 0 0;font-size:10.5px;color:var(--muted)}
+  .re-zp-sec{margin-top:12px;padding-top:11px;border-top:1px solid #eef1f4}
+  .re-zp-th{font-size:10px;font-weight:800;color:var(--muted);letter-spacing:.02em;margin-bottom:7px}
+  .re-tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+  .re-tl li{position:relative;display:flex;align-items:flex-start;gap:8px;padding:0 0 8px 0}
+  .re-tl li:last-child{padding-bottom:0}
+  .re-tl .dot{position:relative;flex:0 0 auto;width:11px;height:11px;margin-top:2px;border-radius:50%;border:2px solid #cbd5e1;background:#fff}
+  .re-tl li:not(:last-child) .dot::after{content:"";position:absolute;left:50%;top:11px;width:2px;height:22px;transform:translateX(-50%);background:#e2e8f0}
+  .re-tl li.done .dot{background:#94a3b8;border-color:#94a3b8}
+  .re-tl li.done:not(:last-child) .dot::after{background:#cbd5e1}
+  .re-tl li.cur .dot{background:#e8402a;border-color:#fff;box-shadow:0 0 0 2px #f8b4ac;width:13px;height:13px;margin-top:1px}
+  .re-tl .tx{flex:1 1 auto;min-width:0;display:flex;align-items:baseline;justify-content:space-between;gap:6px}
+  .re-tl .lb{font-size:11px;font-weight:700;color:var(--sub)}
+  .re-tl li.future .lb{color:var(--muted);font-weight:600}
+  .re-tl .dt{flex:0 0 auto;font-size:10px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+  .re-tl li.cur .lb{color:var(--ink);font-weight:800}
+  .re-tl li.cur .dt{color:#c0281a}
+  .re-tl .curtag{display:inline-block;margin-left:4px;font-size:8.5px;font-weight:800;color:#fff;background:#e8402a;border-radius:5px;padding:1px 4px;vertical-align:1px}
+  .re-units{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+  .re-units div{background:#f7f8fa;border-radius:9px;padding:6px 4px;text-align:center;min-width:0}
+  .re-units .k{display:block;font-size:9px;font-weight:700;color:var(--muted);white-space:nowrap}
+  .re-units .v{display:block;font-size:11.5px;font-weight:800;color:var(--ink);margin-top:2px;white-space:nowrap;letter-spacing:-.03em}
+  .re-units-sub{margin:5px 0 0;font-size:9.5px;color:var(--muted);line-height:1.45}
+  .re-units-sub[hidden]{display:none}
+  .re-zp-info{display:flex;flex-direction:column;gap:3px;margin-top:2px}
+  .re-zp-info div{display:flex;justify-content:space-between;gap:8px;font-size:10.5px}
+  .re-zp-info .k{color:var(--muted);font-weight:700}
+  .re-zp-info .v{color:var(--ink);font-weight:800;text-align:right}
+  .re-zcalc{width:100%;margin-top:12px;font-family:inherit;cursor:pointer;font-size:11.5px;font-weight:800;letter-spacing:-.02em;border-radius:11px;padding:10px 8px;border:1px solid var(--ink);background:var(--ink);color:#fff}
+  .re-zcalc:active{background:#2a2d33}
+  .re-zp-src{margin:8px 0 0;font-size:9px;line-height:1.4;color:var(--muted)}
+  .leaflet-tooltip.re-ztip{font-family:inherit;font-size:10px;font-weight:800;letter-spacing:-.01em;color:#111827;background:#fff;border:1px solid #d7dde5;border-radius:8px;box-shadow:0 3px 12px rgba(16,24,40,.18);padding:4px 7px}
+  .re-zlabel{background:none!important;border:0!important}
+  .re-zlabel span{position:absolute;left:0;top:0;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:3px;white-space:nowrap;font-size:9.5px;font-weight:800;letter-spacing:-.02em;color:#111827;background:rgba(255,255,255,.88);border:1px solid rgba(203,213,225,.9);border-radius:999px;padding:1px 5px;box-shadow:0 1px 4px rgba(16,24,40,.12);pointer-events:none}
+  .re-zlabel i{display:inline-block;width:6px;height:6px;border-radius:50%;flex:0 0 auto}
+  .re-box.re-flash{box-shadow:0 0 0 2px #e8402a, var(--shadow)}
+  @media (max-width:640px){
+    .re-map-card.is-full{padding:6px}
+    .re-map-card.is-full .re-map-note{display:none}
+    .re-zpanel{top:auto;left:0;right:0;bottom:0;width:auto;max-height:70%;border-radius:16px 16px 0 0;border-left:0;border-right:0;border-bottom:0;box-shadow:0 -8px 26px rgba(16,24,40,.22);padding:12px 13px 14px}
+    .re-zp-hd h4{font-size:14px}
+    .re-map-stages{gap:3px}
+    .re-stage-chip{font-size:9.5px;padding:4px 7px}
+    .re-full-btn{font-size:10px;padding:8px 8px}
   }
 
   /* 4번째 탭: 좁은 화면에서는 짧은 라벨로 바꾸고 카운트 배지는 유지 */
@@ -570,7 +661,7 @@
     .re-in{flex-basis:112px}
     .re-price{gap:4px;padding:8px 6px}
     .re-price .v{font-size:11px}
-    #re-map{height:360px}
+    #re-map{height:400px}
     .re-map-chip,.re-map-reset{font-size:10px;padding:5px 7px}
     .re-layer-btn{font-size:10px;padding:5px 8px}
     .re-legend{font-size:9px;gap:2px 6px;padding:6px 7px}
@@ -2034,11 +2125,32 @@
 
       <!-- 🗺️ 경매 매물 인터랙티브 지도: 아래 REALESTATE_START~END 안의 .re-card(data-lat·data-lng 등)를 읽어 마커·팝업을 자동 생성 -->
       <div class="re-map-card" id="reMapCard">
+        <div class="re-map-searchrow">
+          <div class="re-search-wrap">
+            <span class="re-search-ic" aria-hidden="true">🔍</span>
+            <input id="reZoneSearch" class="re-zone-search" type="search" inputmode="search" autocomplete="off" placeholder="정비구역·동 검색 (예: 신림2, 은마, 압구정)" aria-label="정비구역 검색" aria-autocomplete="list" aria-controls="reZoneSug">
+            <div id="reZoneSug" class="re-sug" role="listbox" hidden></div>
+          </div>
+          <button class="re-full-btn" id="reFullBtn" type="button" aria-pressed="false">⛶ 전체화면</button>
+        </div>
         <div class="re-map-bar" role="group" aria-label="지도 필터">
           <button class="re-map-chip on" type="button" data-map-filter="all" aria-pressed="true">전체 보기(<span id="reMapAllN">3</span>)</button>
           <button class="re-map-chip" type="button" data-map-filter="pick" aria-pressed="false">추천만(<span id="reMapPickN">1</span>)</button>
           <button class="re-map-chip" type="button" data-map-filter="zone" aria-pressed="false">재건축·정비구역(<span id="reMapZoneN">1</span>)</button>
+          <button class="re-map-chip" type="button" id="rePolyToggle" aria-pressed="false">정비구역 폴리곤<span id="rePolyN"></span></button>
+          <button class="re-map-chip" type="button" data-re-type="재개발" aria-pressed="false">재개발만</button>
+          <button class="re-map-chip" type="button" data-re-type="재건축" aria-pressed="false">재건축만</button>
           <button class="re-map-reset" type="button" id="reMapReset">서울 전체 맞춤</button>
+        </div>
+        <div class="re-map-stages" id="reStageBar" hidden role="group" aria-label="사업 단계 필터">
+          <span class="lbl">단계</span>
+          <button class="re-stage-chip on" type="button" data-re-stage="all" aria-pressed="true">전체</button>
+          <button class="re-stage-chip" type="button" data-re-stage="0" aria-pressed="false"><i style="background:#64748b"></i>초기·추진위</button>
+          <button class="re-stage-chip" type="button" data-re-stage="1" aria-pressed="false"><i style="background:#d97706"></i>조합설립</button>
+          <button class="re-stage-chip" type="button" data-re-stage="2" aria-pressed="false"><i style="background:#e8402a"></i>사업시행</button>
+          <button class="re-stage-chip" type="button" data-re-stage="3" aria-pressed="false"><i style="background:#8b5cf6"></i>관리처분</button>
+          <button class="re-stage-chip" type="button" data-re-stage="4" aria-pressed="false"><i style="background:#0f8a5f"></i>착공·준공</button>
+          <span class="re-poly-status" id="rePolyStatus" hidden></span>
         </div>
         <div class="re-map-layers" role="group" aria-label="호재 레이어 토글">
           <span class="lbl">호재 레이어</span>
@@ -2046,7 +2158,30 @@
           <button class="re-layer-btn" type="button" data-re-layer="redev" aria-pressed="false"><span class="sw"></span>🏗️ 재개발·재건축</button>
           <button class="re-layer-btn" type="button" data-re-layer="dev" aria-pressed="false"><span class="sw"></span>🏢 개발 호재</button>
         </div>
-        <div id="re-map" role="application" aria-label="부동산 경매 물건 인터랙티브 지도"></div>
+        <div class="re-map-stage-wrap" id="reMapStageWrap">
+          <div id="re-map" role="application" aria-label="부동산 경매 물건·정비구역 인터랙티브 지도"></div>
+          <aside class="re-zpanel" id="reZonePanel" hidden aria-label="정비구역 상세 정보">
+            <button class="re-zp-close" id="reZoneClose" type="button" aria-label="상세 닫기">✕</button>
+            <div class="re-zp-hd"><h4 id="reZName">—</h4></div>
+            <div class="re-zp-badges" id="reZBadges"></div>
+            <p class="re-zp-addr" id="reZAddr" hidden></p>
+            <div class="re-zp-sec">
+              <div class="re-zp-th">사업 단계 타임라인</div>
+              <ol class="re-tl" id="reTimeline"></ol>
+            </div>
+            <div class="re-zp-sec">
+              <div class="re-zp-th">세대수</div>
+              <div class="re-units" id="reUnits"></div>
+              <p class="re-units-sub" id="reUnitsSub" hidden></p>
+            </div>
+            <div class="re-zp-sec" id="reZInfoSec" hidden>
+              <div class="re-zp-th">구역 정보</div>
+              <div class="re-zp-info" id="reZInfo"></div>
+            </div>
+            <button class="re-zcalc" id="reZCalc" type="button">이 구역 기준으로 계산기 열기 →</button>
+            <p class="re-zp-src">출처 · 서울 열린데이터광장·서울시 정비사업 정보몽땅·토지거래허가 공고 기준(2026-12-16 정리) · 경계는 참고용이며 법적 경계는 고시도면 기준입니다.</p>
+          </aside>
+        </div>
         <div class="re-legend" id="reLegend" hidden aria-label="호재 레이어 범례">
           <span data-legend="gtx"><i class="ln" style="background:#6d4aff"></i>GTX-A</span>
           <span data-legend="gtx"><i class="ln" style="background:#e8590c"></i>GTX-B</span>
@@ -2055,11 +2190,16 @@
           <span data-legend="gtx"><i class="ln" style="background:#b8860b"></i>서부선</span>
           <span data-legend="gtx"><i class="ln" style="background:#d6336c"></i>위례신사선</span>
           <span data-legend="gtx"><i class="ln dashed"></i>공사·계획(점선)</span>
-          <span data-legend="redev"><i class="dot" style="background:#e8402a"></i>재개발</span>
-          <span data-legend="redev"><i class="dot" style="background:#d97706"></i>재건축</span>
+          <span data-legend="redev"><i class="dot" style="background:#e8402a"></i>주요 구역(재개발 원)</span>
+          <span data-legend="redev"><i class="dot" style="background:#d97706"></i>주요 구역(재건축 원)</span>
           <span data-legend="dev"><i class="dot" style="background:#0f8a5f"></i>개발 호재</span>
+          <span data-legend="poly"><i class="dot" style="background:#64748b"></i>초기·추진위</span>
+          <span data-legend="poly"><i class="dot" style="background:#d97706"></i>조합설립</span>
+          <span data-legend="poly"><i class="dot" style="background:#e8402a"></i>사업시행</span>
+          <span data-legend="poly"><i class="dot" style="background:#8b5cf6"></i>관리처분</span>
+          <span data-legend="poly"><i class="dot" style="background:#0f8a5f"></i>착공·준공</span>
         </div>
-        <p class="re-map-note">핀을 누르면 사건·가격·권리 주의사항 팝업이 열립니다 · 핀 색은 권리 난이도(초록=단순, 파랑=단순~추천, 주황=주의) · 점선 원은 재건축·정비구역 위치를 반경으로 근사한 표시입니다. 위 <b>호재 레이어</b> 버튼을 켜면 GTX·신설 철도 노선, 재개발·재건축 구역, 개발 호재를 겹쳐 볼 수 있습니다(노선·구역을 누르면 상세 팝업).</p>
+        <p class="re-map-note">핀을 누르면 사건·가격·권리 주의사항 팝업이 열립니다 · 핀 색은 권리 난이도(초록=단순, 파랑=단순~추천, 주황=주의) · <b>정비구역 폴리곤</b>을 켜면 서울 전역 정비구역의 실제 구역 경계가 사업 단계별 색으로 그려지고, 구역을 누르면 단계 타임라인·세대수 상세가 열립니다. 검색창에서 구역·동 이름(신림2, 은마, 압구정 등)으로 찾을 수 있고 <b>⛶ 전체화면</b>으로 크게 볼 수도 있습니다. 점선 원은 주요 구역 위치를 반경으로 근사한 별도 표시입니다.</p>
       </div>
 
       <div class="re-sub"><h3>① 알짜 매물 카드</h3><span class="c" id="reCount">3건</span></div>
@@ -3592,10 +3732,11 @@
       });
       var lg = document.getElementById('reLegend');
       if (lg) {
-        var any = layerState.gtx || layerState.redev || layerState.dev;
+        var any = layerState.gtx || layerState.redev || layerState.dev || (poly && poly.on);
         lg.hidden = !any;
         Array.prototype.slice.call(lg.querySelectorAll('[data-legend]')).forEach(function (el) {
-          el.hidden = !layerState[el.getAttribute('data-legend')];
+          var k = el.getAttribute('data-legend');
+          el.hidden = k === 'poly' ? !(poly && poly.on) : !layerState[k];
         });
       }
     }
@@ -3635,7 +3776,7 @@
     function applyFilter(f, animate) {
       if (!map) return;
       filter = f;
-      Array.prototype.slice.call(sec.querySelectorAll('.re-map-chip')).forEach(function (b) {
+      Array.prototype.slice.call(sec.querySelectorAll('.re-map-chip[data-map-filter]')).forEach(function (b) {
         var on = b.getAttribute('data-map-filter') === f;
         b.classList.toggle('on', on);
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -3697,7 +3838,8 @@
         zoom: 11,
         zoomControl: true,
         scrollWheelZoom: false,
-        attributionControl: true
+        attributionControl: true,
+        preferCanvas: true
       });
       map.attributionControl.setPrefix('');
       L.tileLayer(TILE_URL, {
@@ -3749,6 +3891,9 @@
       updateLayerUi();
 
       map.on('zoomend', updateZoneLabels);
+      map.on('zoomend', updateMapLabels);
+      map.on('moveend', updateMapLabels);
+      loadZones();
       applyFilter('all', false);
       if (pendingGo) { var k = pendingGo; pendingGo = null; setTimeout(function () { goToCard(k); }, 120); }
       else { map.invalidateSize(); fitAll(false); }
@@ -3771,6 +3916,515 @@
       }
     }
 
+    /* ===== 2026-12-16 🗺️ 정비구역 실제 폴리곤 · 검색 · 상세 패널 · 전체화면 ===== */
+    var POLY_URL = 'data/redev-zones.json';
+    var STAGE_COLORS = ['#64748b', '#d97706', '#e8402a', '#8b5cf6', '#0f8a5f'];
+    var STAGE_LABELS = ['초기·추진위', '조합설립', '사업시행', '관리처분', '착공·준공'];
+    var TL_STAGES = ['구역지정', '추진위', '조합설립', '사업시행', '관리처분', '착공', '준공'];
+    var poly = {
+      on: false, loading: false, loaded: false, error: false,
+      zones: [], layer: null, labelLayer: null,
+      type: 'all', stage: 'all', selected: null, loadPromise: null
+    };
+
+    function stageBucket(s) {
+      s = +s || 0;
+      if (s <= 2) return 0;
+      if (s === 3) return 1;
+      if (s === 4) return 2;
+      if (s === 5) return 3;
+      return 4;
+    }
+    function decodePoly(str) {
+      var out = [], i = 0, lat = 0, lng = 0, len = str.length;
+      while (i < len) {
+        var b, shift = 0, result = 0;
+        do { b = str.charCodeAt(i++) - 63; result |= (b & 0x1f) << shift; shift += 5; } while (b >= 0x20);
+        var dlat = (result & 1) ? ~(result >> 1) : (result >> 1);
+        lat += dlat;
+        shift = 0; result = 0;
+        do { b = str.charCodeAt(i++) - 63; result |= (b & 0x1f) << shift; shift += 5; } while (b >= 0x20);
+        var dlng = (result & 1) ? ~(result >> 1) : (result >> 1);
+        lng += dlng;
+        out.push([lat / 1e5, lng / 1e5]);
+      }
+      return out;
+    }
+    function prepareZones(list) {
+      var arr = [];
+      for (var k = 0; k < list.length; k++) {
+        var z = list[k];
+        z._bucket = stageBucket(z.s);
+        z._ll = decodePoly(z.p || '');
+        var coords = [], minLat = 90, maxLat = -90, minLng = 180, maxLng = -180;
+        for (var i = 0; i < z._ll.length; i++) {
+          var p = z._ll[i];
+          if (p[0] < minLat) minLat = p[0];
+          if (p[0] > maxLat) maxLat = p[0];
+          if (p[1] < minLng) minLng = p[1];
+          if (p[1] > maxLng) maxLng = p[1];
+          coords.push([p[1], p[0]]);
+        }
+        z._coords = coords;
+        z._llBounds = (window.L && coords.length) ? L.latLngBounds([[minLat, minLng], [maxLat, maxLng]]) : null;
+        var c0 = z.c0 || (z._ll[0] ? [z._ll[0][0], z._ll[0][1]] : [0, 0]);
+        z._center = (window.L) ? L.latLng(c0[0], c0[1]) : null;
+        z._q = ((z.n || '') + ' ' + (z.d || '') + ' ' + (z.ad || '')).toLowerCase().replace(/\s+/g, '');
+        if (z._ll.length) { z._id = arr.length; arr.push(z); }
+      }
+      return arr;
+    }
+    function loadZones() {
+      if (poly.loaded) return Promise.resolve(poly.zones);
+      if (poly.loading) return poly.loadPromise;
+      poly.loading = true;
+      var st = document.getElementById('rePolyStatus');
+      if (st) { st.hidden = false; st.textContent = '정비구역 데이터 불러오는 중…'; }
+      poly.loadPromise = fetch(POLY_URL, { cache: 'force-cache' }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }).then(function (data) {
+        poly.zones = prepareZones(data.zones || []);
+        poly.loaded = true; poly.loading = false; poly.error = false;
+        var pn = document.getElementById('rePolyN');
+        if (pn) pn.textContent = '(' + poly.zones.length.toLocaleString('ko-KR') + ')';
+        if (st) st.hidden = true;
+        updateStageCounts();
+        if (poly.on) renderPolygons();
+        return poly.zones;
+      }).catch(function (err) {
+        poly.loading = false; poly.error = true;
+        if (st) { st.hidden = false; st.textContent = '정비구역 데이터를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.'; }
+        if (window.console) console.warn('redev-zones load failed', err);
+      });
+      return poly.loadPromise;
+    }
+    function polyMatches(z) {
+      if (poly.type !== 'all' && z.c !== poly.type) return false;
+      if (poly.stage !== 'all' && String(z._bucket) !== String(poly.stage)) return false;
+      return true;
+    }
+    function polyStyle(z, selected) {
+      var col = STAGE_COLORS[z._bucket];
+      if (selected) return { color: '#111827', weight: 2.6, opacity: 1, fillColor: col, fillOpacity: .42, dashArray: null };
+      return { color: col, weight: 1.1, opacity: .82, fillColor: col, fillOpacity: z._bucket === 0 ? .09 : .2 };
+    }
+    function renderPolygons() {
+      if (!map || !poly.loaded || !window.L) return;
+      if (poly.layer) {
+        if (map.hasLayer(poly.layer)) map.removeLayer(poly.layer);
+        poly.layer = null;
+      }
+      var feats = [];
+      for (var i = 0; i < poly.zones.length; i++) {
+        var z = poly.zones[i];
+        if (!polyMatches(z)) continue;
+        if (!z._coords.length) continue;
+        feats.push({ type: 'Feature', properties: { idx: z._id }, geometry: { type: 'Polygon', coordinates: [z._coords] } });
+      }
+      if (!feats.length) { updateMapLabels(); return; }
+      poly.layer = L.geoJSON({ type: 'FeatureCollection', features: feats }, {
+        style: function (f) {
+          var z = poly.zones[f.properties.idx];
+          return polyStyle(z, poly.selected === z);
+        },
+        onEachFeature: function (f, layer) {
+          var z = poly.zones[f.properties.idx];
+          layer._zone = z;
+          layer.on('mouseover', function () {
+            if (poly.selected !== z) layer.setStyle({ color: '#111827', weight: 2.4, opacity: 1, fillOpacity: .34 });
+          });
+          layer.on('mouseout', function () {
+            if (poly.selected !== z) layer.setStyle(polyStyle(z, false));
+          });
+          layer.on('click', function (e) {
+            if (e && e.originalEvent) L.DomEvent.stopPropagation(e);
+            selectZone(z, { fly: false });
+          });
+          layer.bindTooltip(z.n + (z.d ? ' · ' + z.d : '') + ' · ' + STAGE_LABELS[z._bucket], { sticky: true, direction: 'top', className: 're-ztip', opacity: 1 });
+        }
+      });
+      poly.layer.addTo(map);
+      if (poly.selected) {
+        poly.layer.eachLayer(function (l) { if (l._zone) l.setStyle(polyStyle(l._zone, l._zone === poly.selected)); });
+      }
+      updateMapLabels();
+    }
+    function setPoly(on) {
+      on = !!on;
+      if (poly.on === on) {
+        updatePolyUi();
+        if (on && poly.loaded && !poly.layer) renderPolygons();
+        return;
+      }
+      poly.on = on;
+      updatePolyUi();
+      updateLayerUi();
+      if (on) {
+        loadZones().then(function () {
+          if (poly.on && poly.loaded && !poly.error) renderPolygons();
+        });
+      } else if (map) {
+        if (poly.layer && map.hasLayer(poly.layer)) map.removeLayer(poly.layer);
+        if (poly.labelLayer && map.hasLayer(poly.labelLayer)) map.removeLayer(poly.labelLayer);
+      }
+    }
+    function updatePolyUi() {
+      var b = document.getElementById('rePolyToggle');
+      if (b) { b.classList.toggle('on', poly.on); b.setAttribute('aria-pressed', poly.on ? 'true' : 'false'); }
+      var bar = document.getElementById('reStageBar');
+      if (bar) bar.hidden = !poly.on;
+      Array.prototype.slice.call(sec.querySelectorAll('[data-re-type]')).forEach(function (x) {
+        var on = poly.type === x.getAttribute('data-re-type');
+        x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      Array.prototype.slice.call(sec.querySelectorAll('[data-re-stage]')).forEach(function (x) {
+        var on = poly.stage === x.getAttribute('data-re-stage');
+        x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      updateStageCounts();
+    }
+    function updateStageCounts() {
+      if (!poly.loaded) return;
+      var cnt = [0, 0, 0, 0, 0], all = 0;
+      for (var i = 0; i < poly.zones.length; i++) {
+        var z = poly.zones[i];
+        if (poly.type !== 'all' && z.c !== poly.type) continue;
+        cnt[z._bucket]++; all++;
+      }
+      Array.prototype.slice.call(sec.querySelectorAll('[data-re-stage]')).forEach(function (b) {
+        var s = b.getAttribute('data-re-stage');
+        var n = (s === 'all') ? all : cnt[+s];
+        var sp = b.querySelector('.n');
+        if (!sp) { sp = document.createElement('span'); sp.className = 'n'; b.appendChild(sp); }
+        sp.textContent = n.toLocaleString('ko-KR');
+      });
+    }
+    function updateMapLabels() {
+      if (!map || !window.L) return;
+      if (!poly.labelLayer) poly.labelLayer = L.layerGroup();
+      if (map.hasLayer(poly.labelLayer)) map.removeLayer(poly.labelLayer);
+      poly.labelLayer.clearLayers();
+      if (!poly.on || !poly.loaded) return;
+      var zlv = map.getZoom();
+      var max = zlv >= 15 ? 120 : 60;
+      var added = 0;
+      var bounds = map.getBounds();
+      if (poly.selected && poly.selected._center && bounds.contains(poly.selected._center)) {
+        addZoneLabel(poly.selected); added++;
+      }
+      if (zlv < 14) { if (added) poly.labelLayer.addTo(map); return; }
+      for (var i = 0; i < poly.zones.length && added < max; i++) {
+        var z = poly.zones[i];
+        if (z === poly.selected) continue;
+        if (!polyMatches(z)) continue;
+        if (!bounds.intersects(z._llBounds)) continue;
+        addZoneLabel(z); added++;
+      }
+      if (added) poly.labelLayer.addTo(map);
+    }
+    function addZoneLabel(z) {
+      var m = L.marker(z._center, {
+        interactive: false, keyboard: false,
+        icon: L.divIcon({ className: 're-zlabel', html: '<span><i style="background:' + STAGE_COLORS[z._bucket] + '"></i>' + esc(z.n) + '</span>', iconSize: [0, 0], iconAnchor: [0, 0] })
+      });
+      m.addTo(poly.labelLayer);
+    }
+    function fmtDate(v) {
+      if (!v) return '';
+      v = String(v);
+      return v.indexOf('-') >= 0 && v.length === 10 ? v.replace(/-/g, '.') : v;
+    }
+    function selectZone(z, opts) {
+      if (!z) return;
+      opts = opts || {};
+      poly.selected = z;
+      if (!poly.on) setPoly(true);
+      renderZonePanel(z);
+      if (poly.layer) {
+        poly.layer.eachLayer(function (l) { if (l._zone) l.setStyle(polyStyle(l._zone, l._zone === z)); });
+      }
+      if (opts.fly !== false && map) {
+        map.invalidateSize();
+        var mobile = window.innerWidth <= 640;
+        var h = mapEl.clientHeight || 400;
+        var pad = mobile
+          ? { paddingTopLeft: L.point(14, 14), paddingBottomRight: L.point(14, Math.round(h * 0.5)) }
+          : { paddingTopLeft: L.point(20, 20), paddingBottomRight: L.point(340, 20) };
+        pad.maxZoom = 16; pad.duration = .8;
+        map.flyToBounds(z._llBounds, pad);
+      }
+      updateMapLabels();
+    }
+    function renderZonePanel(z) {
+      var panel = document.getElementById('reZonePanel');
+      if (!panel) return;
+      panel.hidden = false;
+      var nameEl = document.getElementById('reZName');
+      if (nameEl) nameEl.textContent = z.n || '이름 없는 구역';
+      var badges = document.getElementById('reZBadges');
+      badges.innerHTML = '';
+      function addBadge(txt, cls, bg) {
+        var b = document.createElement('span');
+        b.className = 're-zp-badge ' + (cls || '');
+        b.textContent = txt;
+        if (bg) b.style.background = bg;
+        badges.appendChild(b);
+        return b;
+      }
+      if (z.d) addBadge(z.d, 'dist');
+      if (z.t) addBadge(z.t, 'type');
+      var curLabel = (z.s >= 1 && z.s <= 7) ? (z.sl || TL_STAGES[z.s - 1]) : '초기·검토';
+      addBadge(curLabel + ' 단계', 'st', STAGE_COLORS[z._bucket]);
+      if (z.lp === 2) addBadge('토지거래허가 (빌라 포함)', 'lp2');
+      else if (z.lp === 1) addBadge('토지거래허가구역', 'lp');
+      var addr = document.getElementById('reZAddr');
+      if (addr) {
+        if (z.ad) { addr.hidden = false; addr.textContent = z.ad; } else addr.hidden = true;
+      }
+      var tl = document.getElementById('reTimeline');
+      tl.innerHTML = '';
+      var dt = z.dt || {};
+      for (var i = 0; i < TL_STAGES.length; i++) {
+        var idx = i + 1, label = TL_STAGES[i];
+        var li = document.createElement('li');
+        var state = z.s > idx ? 'done' : (z.s === idx ? 'cur' : 'future');
+        li.className = state;
+        var dot = document.createElement('span'); dot.className = 'dot'; li.appendChild(dot);
+        var tx = document.createElement('div'); tx.className = 'tx';
+        var lb = document.createElement('span'); lb.className = 'lb'; lb.textContent = label;
+        if (state === 'cur') {
+          var ct = document.createElement('span'); ct.className = 'curtag'; ct.textContent = '현재'; lb.appendChild(ct);
+        }
+        var d = document.createElement('span'); d.className = 'dt';
+        d.textContent = dt[label] ? fmtDate(dt[label]) : '';
+        tx.appendChild(lb); tx.appendChild(d); li.appendChild(tx); tl.appendChild(li);
+      }
+      var units = document.getElementById('reUnits');
+      units.innerHTML = '';
+      var u = z.u || [];
+      var total = (u[0] != null) ? u[0] : null;
+      var sale = (u[1] != null) ? u[1] : null;
+      var rental = (u[2] != null) ? u[2] : null;
+      var member = (z.lo != null) ? z.lo : null;
+      var general = (z.gs != null) ? z.gs : null;
+      if (general == null && member != null && sale != null) general = sale - member;
+      if (member == null && general != null && sale != null) member = sale - general;
+      var cells = [['총 세대', total], ['조합원', member], ['일반분양', general], ['임대', rental]];
+      cells.forEach(function (c) {
+        var div = document.createElement('div');
+        var k = document.createElement('span'); k.className = 'k'; k.textContent = c[0];
+        var v = document.createElement('span'); v.className = 'v';
+        v.textContent = (c[1] != null) ? Number(c[1]).toLocaleString('ko-KR') : '—';
+        div.appendChild(k); div.appendChild(v); units.appendChild(div);
+      });
+      var sub = document.getElementById('reUnitsSub');
+      var subTxt = '';
+      if (total == null && sale == null && rental == null) {
+        subTxt = '이 구역은 세대수 고시 자료가 아직 없습니다.';
+      } else if (member == null || general == null) {
+        subTxt = (sale != null ? '분양 합계 ' + Number(sale).toLocaleString('ko-KR') + '세대(조합원+일반) · ' : '') + '조합원·일반분양 구분은 정보몽땅·고시 자료에 있는 구역만 표시됩니다.';
+      } else {
+        subTxt = '분양 합계 ' + Number(sale || (member + general)).toLocaleString('ko-KR') + '세대 = 조합원 ' + Number(member).toLocaleString('ko-KR') + ' + 일반분양 ' + Number(general).toLocaleString('ko-KR');
+      }
+      if (sub) { sub.hidden = !subTxt; sub.textContent = subTxt; }
+      var info = document.getElementById('reZInfo');
+      var infoSec = document.getElementById('reZInfoSec');
+      info.innerHTML = '';
+      var anyInfo = false;
+      function infoRow(k, v) {
+        if (v == null || v === '') return;
+        anyInfo = true;
+        var d = document.createElement('div');
+        var kk = document.createElement('span'); kk.className = 'k'; kk.textContent = k;
+        var vv = document.createElement('span'); vv.className = 'v'; vv.textContent = v;
+        d.appendChild(kk); d.appendChild(vv); info.appendChild(d);
+      }
+      if (z.a) infoRow('구역 면적', Math.round(z.a).toLocaleString('ko-KR') + '㎡');
+      if (z.yr) infoRow('입주 예상', z.yr + '년경');
+      if (z.s >= 1 && z.s <= 7 && z.sl && TL_STAGES[z.s - 1] !== z.sl) infoRow('표시 단계', z.sl);
+      if (infoSec) infoSec.hidden = !anyInfo;
+    }
+    function openCalcForZone(z) {
+      if (isFullscreen()) setFullscreen(false);
+      var rb = document.getElementById('reModeRebuild');
+      if (rb && !rb.classList.contains('on')) rb.click();
+      var box = sec.querySelector('.re-box');
+      if (box) {
+        setTimeout(function () {
+          if (box.scrollIntoView) box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          box.classList.add('re-flash');
+          setTimeout(function () { box.classList.remove('re-flash'); }, 1600);
+        }, 70);
+      }
+    }
+    function normalizeQ(s) { return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, ''); }
+    function searchZones(q) {
+      var nq = normalizeQ(q);
+      if (!nq) return [];
+      var res = [];
+      for (var i = 0; i < poly.zones.length; i++) {
+        var z = poly.zones[i];
+        var nm = normalizeQ(z.n);
+        var score = -1;
+        if (nm === nq) score = 0;
+        else if (nm.indexOf(nq) === 0) score = 1;
+        else if (nm.indexOf(nq) > 0) score = 2;
+        else if (normalizeQ(z.d).indexOf(nq) === 0) score = 3;
+        else if (z._q.indexOf(nq) >= 0) score = 4;
+        if (score >= 0) res.push({ z: z, score: score });
+      }
+      res.sort(function (a, b) {
+        if (a.score !== b.score) return a.score - b.score;
+        if (b.z.s !== a.z.s) return b.z.s - a.z.s;
+        var la = (a.z.n || '').length, lb = (b.z.n || '').length;
+        if (la !== lb) return la - lb;
+        return (a.z.n || '').localeCompare(b.z.n || '');
+      });
+      return res.slice(0, 10).map(function (x) { return x.z; });
+    }
+    function escRe(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+    function highlightName(name, q) {
+      var s = String(name || ''), qq = String(q || '').trim();
+      if (!qq) return esc(s);
+      var re = new RegExp(escRe(qq.replace(/\s+/g, '')), 'i');
+      var idx = s.toLowerCase().replace(/\s+/g, '').indexOf(qq.toLowerCase().replace(/\s+/g, ''));
+      if (idx < 0) return esc(s);
+      // 공백이 섞인 검색어는 단순 처리: 원문에서 첫 글자 위치 기준
+      var start = s.toLowerCase().indexOf(qq.split(/\s+/)[0].toLowerCase());
+      if (start < 0) start = 0;
+      var end = Math.min(s.length, start + qq.length);
+      return esc(s.slice(0, start)) + '<mark>' + esc(s.slice(start, end)) + '</mark>' + esc(s.slice(end));
+    }
+    var searchInput = document.getElementById('reZoneSearch');
+    var sugBox = document.getElementById('reZoneSug');
+    function showSug(list, q) {
+      if (!sugBox) return;
+      sugBox.innerHTML = '';
+      if (!list.length) {
+        var e = document.createElement('div'); e.className = 're-sug-empty'; e.textContent = '일치하는 정비구역이 없습니다'; sugBox.appendChild(e); sugBox.hidden = false; return;
+      }
+      list.forEach(function (z) {
+        var b = document.createElement('button'); b.type = 'button'; b.className = 're-sug-item'; b.setAttribute('role', 'option');
+        var nm = document.createElement('span'); nm.className = 'nm'; nm.innerHTML = highlightName(z.n, q);
+        var meta = document.createElement('span'); meta.className = 'meta';
+        meta.textContent = (z.d ? z.d + ' · ' : '') + (STAGE_LABELS[z._bucket]);
+        b.appendChild(nm); b.appendChild(meta);
+        b.addEventListener('mousedown', function (ev) { ev.preventDefault(); goToZone(z); });
+        b.addEventListener('click', function (ev) { ev.preventDefault(); goToZone(z); });
+        sugBox.appendChild(b);
+      });
+      sugBox.hidden = false;
+    }
+    function runSearch() {
+      if (!poly.loaded) return;
+      var q = searchInput ? searchInput.value.trim() : '';
+      if (!q) { if (sugBox) sugBox.hidden = true; return; }
+      showSug(searchZones(q), q);
+    }
+    function goToZone(z) {
+      if (!z) return;
+      if (sugBox) sugBox.hidden = true;
+      if (searchInput) searchInput.value = z.n || '';
+      poly.type = 'all'; poly.stage = 'all';
+      updatePolyUi();
+      setPoly(true);
+      selectZone(z, { fly: true });
+    }
+    if (searchInput) {
+      searchInput.addEventListener('focus', function () {
+        loadZones().then(function () { if (searchInput.value.trim()) runSearch(); });
+      });
+      searchInput.addEventListener('input', function () {
+        loadZones().then(runSearch);
+      });
+      searchInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          var q = searchInput.value.trim();
+          if (!q) return;
+          loadZones().then(function () {
+            var list = searchZones(q);
+            if (list.length) goToZone(list[0]);
+            else showSug([], q);
+          });
+        } else if (e.key === 'Escape' || e.key === 'Esc') {
+          if (sugBox) sugBox.hidden = true;
+          searchInput.blur();
+        }
+      });
+    }
+    document.addEventListener('click', function (e) {
+      if (!sugBox || sugBox.hidden) return;
+      var t = e.target;
+      if (t && t.closest && t.closest('.re-search-wrap')) return;
+      sugBox.hidden = true;
+    });
+    var polyToggleBtn = document.getElementById('rePolyToggle');
+    if (polyToggleBtn) polyToggleBtn.addEventListener('click', function () {
+      ensureMap();
+      setPoly(!poly.on);
+    });
+    Array.prototype.slice.call(sec.querySelectorAll('[data-re-type]')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        ensureMap();
+        var t = b.getAttribute('data-re-type');
+        poly.type = (poly.type === t) ? 'all' : t;
+        updatePolyUi();
+        if (!poly.on) setPoly(true);
+        else loadZones().then(function () { if (poly.on && poly.loaded) renderPolygons(); });
+      });
+    });
+    Array.prototype.slice.call(sec.querySelectorAll('[data-re-stage]')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        ensureMap();
+        var cur = b.getAttribute('data-re-stage');
+        poly.stage = (cur === 'all') ? 'all' : (poly.stage === cur ? 'all' : cur);
+        updatePolyUi();
+        if (!poly.on) setPoly(true);
+        else loadZones().then(function () { if (poly.on && poly.loaded) renderPolygons(); });
+      });
+    });
+    var zCloseBtn = document.getElementById('reZoneClose');
+    if (zCloseBtn) zCloseBtn.addEventListener('click', function () {
+      var panel = document.getElementById('reZonePanel');
+      if (panel) panel.hidden = true;
+      if (poly.layer) poly.layer.eachLayer(function (l) { if (l._zone) l.setStyle(polyStyle(l._zone, false)); });
+      poly.selected = null;
+      updateMapLabels();
+    });
+    var zCalcBtn = document.getElementById('reZCalc');
+    if (zCalcBtn) zCalcBtn.addEventListener('click', function () {
+      if (poly.selected) openCalcForZone(poly.selected);
+    });
+    /* 전체화면 */
+    var fullBtn = document.getElementById('reFullBtn');
+    var mapCard = document.getElementById('reMapCard');
+    function isFullscreen() { return !!(mapCard && mapCard.classList.contains('is-full')); }
+    function setFullscreen(on) {
+      if (!mapCard) return;
+      on = !!on;
+      mapCard.classList.toggle('is-full', on);
+      document.body.classList.toggle('re-map-fs', on);
+      if (fullBtn) {
+        fullBtn.textContent = on ? '✕ 전체화면 닫기' : '⛶ 전체화면';
+        fullBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
+      if (on) ensureMap();
+      setTimeout(function () {
+        if (map) { map.invalidateSize(); updateZoneLabels(); updateMapLabels(); }
+      }, 60);
+      setTimeout(function () { if (map) map.invalidateSize(); }, 320);
+    }
+    if (fullBtn) fullBtn.addEventListener('click', function () { setFullscreen(!isFullscreen()); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' || e.key === 'Esc') {
+        if (sugBox && !sugBox.hidden) sugBox.hidden = true;
+        if (isFullscreen()) { e.preventDefault(); setFullscreen(false); }
+      }
+    });
+    updatePolyUi();
+
     function updateChipCounts() {
       var all = cards.length;
       var pick = cards.filter(function (c) { return /(^|\s)추천(\s|$)/.test(c.tags); }).length;
@@ -3784,7 +4438,7 @@
     readCards();
     updateChipCounts();
 
-    Array.prototype.slice.call(sec.querySelectorAll('.re-map-chip')).forEach(function (b) {
+    Array.prototype.slice.call(sec.querySelectorAll('.re-map-chip[data-map-filter]')).forEach(function (b) {
       b.addEventListener('click', function () {
         ensureMap();
         if (!map) return;
@@ -3797,7 +4451,8 @@
       if (!map) return;
       filter = 'all';
       applyFilter('all', false);
-      fitAll(true);
+      if (poly.on) map.flyToBounds(SEOUL_BOUNDS, { duration: .7 });
+      else fitAll(true);
     });
     Array.prototype.slice.call(sec.querySelectorAll('.re-layer-btn')).forEach(function (b) {
       b.addEventListener('click', function () {
