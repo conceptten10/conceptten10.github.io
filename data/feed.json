@@ -1,0 +1,2216 @@
+{
+  "schema": "conceptten10.feed/v1",
+  "name": "알짜 체험단 & 쿠팡 특가 모음",
+  "description": "경쟁률·실조건까지 직접 확인해 올리는 0원 체험단 · 무료 경품 · 검증 특가 · 서울·경기 경매/재건축 정보 모음 (@concept_ten10)",
+  "site": "https://conceptten10.github.io/",
+  "threads": "https://www.threads.com/@concept_ten10",
+  "threadsHandle": "@concept_ten10",
+  "language": "ko",
+  "timezone": "Asia/Seoul",
+  "generatedAt": "2026-12-16T16:44:26+09:00",
+  "lastUpdated": "2026-12-16",
+  "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
+  "counts": {
+    "trials": 29,
+    "events": 9,
+    "deals": 59,
+    "realEstate": 3
+  },
+  "sections": [
+    {
+      "id": "trials",
+      "name": "0원 체험단",
+      "url": "https://conceptten10.github.io/#trials",
+      "count": 29,
+      "description": "11번가·SSG닷컴·롯데ON·무신사·퀘이사존 무료 체험단. 모집 인원·현재 경쟁률·마감일·리뷰/반납 조건 포함.",
+      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-16 15:40 확인 (오늘의 1픽은 퀘이사존 CWT NOVA-M 850W/750W 80PLUS 골드 ATX3.1 체험단 · 2명 모집에 25명 신청 = 약 12:1 · 12/17 23:59 마감 · 제품 반납 조건·택배비 착불·반납 확인 후 네이버페이 50,000원. 11번가·SSG·롯데ON·무신사·쿠팡은 09:35 점검값 유지)",
+      "items": [
+        {
+          "title": "SUDOKOO MACH120 쿨링팬 3팩 (30mm 두께, 블랙)",
+          "platform": "퀘이사존",
+          "platformId": "qz",
+          "url": "https://quasarzone.com/bbs/qe_fieldt/views/360509",
+          "free": true,
+          "badges": [
+            "퀘이사존",
+            "0원 무료",
+            "D-DAY",
+            "3명 모집"
+          ],
+          "deadline": "D-DAY",
+          "recruitment": "3명 모집",
+          "provided": "MACH120 쿨링팬 3팩 · 12/10~12/16 23:59 · 발표 12/18 이후",
+          "applicants": 29,
+          "competitionRatio": 10,
+          "notes": [
+            "29명 신청 · 약 10:1 (12/16 09:30 기준) · 배송비 무료"
+          ],
+          "conditions": "댓글에 진행 계획 + 과거 필드테스트 이력 작성 후 '댓글+신청' · 사용기 12/31까지 메일 제출",
+          "featured": false
+        },
+        {
+          "title": "CWT NOVA-M 850W/750W 80PLUS 골드 ATX3.1 체험단",
+          "platform": "퀘이사존",
+          "platformId": "qz",
+          "url": "https://quasarzone.com/bbs/qe_fieldt/views/360534",
+          "free": false,
+          "badges": [
+            "퀘이사존",
+            "필드테스트 · 반납 조건",
+            "D-1",
+            "2명 모집"
+          ],
+          "deadline": "D-1",
+          "recruitment": "2명 모집",
+          "provided": "NOVA-M 850W 1명 · NOVA-M 750W 1명 · 12/11~12/17 23:59 · 발표 12/18 이후",
+          "applicants": 25,
+          "competitionRatio": 12,
+          "notes": [
+            "25명 신청 · 약 12:1 (12/16 15:40 기준) · 택배비 착불"
+          ],
+          "conditions": "댓글에 진행 계획 + 이력·필드테스트 포트폴리오 작성 후 '댓글+신청' · 테스트 후 제품 반납 · 반납 확인 시 네이버페이 50,000원",
+          "featured": true
+        },
+        {
+          "title": "고당도 청송 햇 부사 꿀사과 2kg (10~14과)",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/8297663140?epgPrdSeqs=65464,65465",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-5",
+            "10명 모집"
+          ],
+          "deadline": "D-5",
+          "recruitment": "10명 모집",
+          "provided": "부사 꿀사과 2kg (2개 구매 시 4.5kg 발송 옵션) · 12/21 마감",
+          "applicants": 3197,
+          "competitionRatio": 320,
+          "notes": [
+            "3,197명 신청 · 약 320:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
+          "featured": false
+        },
+        {
+          "title": "아베아 논나노 시어 징크 선스크린+ 50g SPF32 PA+++",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9245037316?epgPrdSeqs=65462",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-5",
+            "25명 모집"
+          ],
+          "deadline": "D-5",
+          "recruitment": "25명 모집",
+          "provided": "선스크린 50g · 무기자차·해양 선크림 · 12/21 마감",
+          "applicants": 2645,
+          "competitionRatio": 106,
+          "notes": [
+            "2,645명 신청 · 약 106:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
+          "featured": false
+        },
+        {
+          "title": "아베아 백탁없는 톤업 미네랄 선스크린 핑크 톤업+ 50g",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9084532521?epgPrdSeqs=65463",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-5",
+            "25명 모집"
+          ],
+          "deadline": "D-5",
+          "recruitment": "25명 모집",
+          "provided": "핑크 톤업 선스크린 50g · SPF50 PA++++ · 12/21 마감",
+          "applicants": 2503,
+          "competitionRatio": 100,
+          "notes": [
+            "2,503명 신청 · 약 100:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
+          "featured": false
+        },
+        {
+          "title": "푸드공방 소스공방 로제떡볶이 소스 2kg",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9755468091?epgPrdSeqs=65448",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-5",
+            "3명 모집"
+          ],
+          "deadline": "D-5",
+          "recruitment": "3명 모집",
+          "provided": "로제떡볶이 소스 2kg · 12/21 마감",
+          "applicants": 2474,
+          "competitionRatio": 825,
+          "notes": [
+            "2,474명 신청 · 약 825:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
+          "featured": false
+        },
+        {
+          "title": "Mukan05 플리스 기모 비니모자 (겨울 러닝·등산 방한)",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9817039927?epgPrdSeqs=65466,65467,65468,65469,65470",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-5",
+            "5명 모집"
+          ],
+          "deadline": "D-5",
+          "recruitment": "5명 모집",
+          "provided": "플리스 기모 비니모자 1개 · 12/21 마감",
+          "applicants": 2259,
+          "competitionRatio": 452,
+          "notes": [
+            "2,259명 신청 · 약 452:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
+          "featured": false
+        },
+        {
+          "title": "넥스모라 갤럭시S26 울트라 맥세이프 투명 케이스 CLEAR",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9711031886?epgPrdSeqs=65453",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-5",
+            "5명 모집"
+          ],
+          "deadline": "D-5",
+          "recruitment": "5명 모집",
+          "provided": "맥세이프 투명 케이스 1개 · 12/21 마감",
+          "applicants": 917,
+          "competitionRatio": 183,
+          "notes": [
+            "917명 신청 · 약 183:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
+          "featured": false
+        },
+        {
+          "title": "아베아 주름미백 기미개선 비타민C 20% 세럼 / 비건 비타민C 20% 세럼",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/1360176315?epgPrdSeqs=65444",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-4",
+            "20명 모집"
+          ],
+          "deadline": "D-4",
+          "recruitment": "20명 모집",
+          "provided": "비타민C 20% 세럼 1병 (옵션 A-주름 미백 비타민C세럼) · 12/20 마감 · 발표 12/21",
+          "applicants": 3448,
+          "competitionRatio": 172,
+          "notes": [
+            "3,448명 신청 · 약 172:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/24 · 리뷰 12/26~1/5",
+          "featured": false
+        },
+        {
+          "title": "자석 거치형 긴 구두주걱 63cm 블랙 (모아픽업)",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9798592433?epgPrdSeqs=65443",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-4",
+            "1명 모집"
+          ],
+          "deadline": "D-4",
+          "recruitment": "1명 모집",
+          "provided": "자석 거치형 구두주걱 63cm 블랙 · 12/20 마감 · 발표 12/21",
+          "applicants": 2839,
+          "competitionRatio": null,
+          "notes": [
+            "2,839명 신청 · 약 2,839:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/24 · 리뷰 12/26~1/5",
+          "featured": false
+        },
+        {
+          "title": "이너와이 질유산균 질유래 유산균 프로바이오틱스 1개월 (30정)",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9695362439?epgPrdSeqs=65439",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-1",
+            "100명 모집"
+          ],
+          "deadline": "D-1",
+          "recruitment": "100명 모집",
+          "provided": "질유래 유산균 30정 1개월분 (정가 37,500원·판매가 15,900원) · 12/17 마감 · 발표 12/18",
+          "applicants": 3604,
+          "competitionRatio": 36,
+          "notes": [
+            "3,604명 신청 · 약 36:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/23 이내 · 리뷰 12/25~1/4",
+          "featured": false
+        },
+        {
+          "title": "더모아필 프리미엄 맥주효모 비오틴 비타민 영양제, 1병 (180정)",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9695362555?epgPrdSeqs=65440",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-1",
+            "100명 모집"
+          ],
+          "deadline": "D-1",
+          "recruitment": "100명 모집",
+          "provided": "3개월분 180정 1병 (정가 39,000원·판매가 22,900원) · 12/17 마감 · 발표 12/18",
+          "applicants": 4224,
+          "competitionRatio": 42,
+          "notes": [
+            "4,224명 신청 · 약 42:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/23 이내 · 리뷰 12/25~1/4",
+          "featured": false
+        },
+        {
+          "title": "테슬라 남녀공용 후리스 하프집업 YKF20",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9753786519?epgPrdSeqs=65428",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-DAY",
+            "8명 모집"
+          ],
+          "deadline": "D-DAY",
+          "recruitment": "8명 모집",
+          "provided": "후리스 1장(옵션 8개 중 택1 · 판매가 22,800원) · 12/16 마감 · 발표 12/17",
+          "applicants": 5059,
+          "competitionRatio": 632,
+          "notes": [
+            "5,059명 신청 · 약 632:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음",
+          "featured": false
+        },
+        {
+          "title": "풀빅바이오 풀빅산 설페이트프리 샴푸 500ml",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9744390992?epgPrdSeqs=65437",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-DAY",
+            "10명 모집"
+          ],
+          "deadline": "D-DAY",
+          "recruitment": "10명 모집",
+          "provided": "샴푸 500ml · 12/16 마감 · 발표 12/17",
+          "applicants": 4453,
+          "competitionRatio": 445,
+          "notes": [
+            "4,453명 신청 · 약 445:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음",
+          "featured": false
+        },
+        {
+          "title": "행운거북이 키캡 키링 LED 클리커 (랜덤거북이)",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9450012286?epgPrdSeqs=65438",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-DAY",
+            "8명 모집"
+          ],
+          "deadline": "D-DAY",
+          "recruitment": "8명 모집",
+          "provided": "키캡 키링 1개 · 12/16 마감 · 발표 12/17",
+          "applicants": 3308,
+          "competitionRatio": 414,
+          "notes": [
+            "3,308명 신청 · 약 414:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음",
+          "featured": false
+        },
+        {
+          "title": "SWISSPSHOP LD-PA4 250V 16A 플러그 어댑터",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/3006557272?epgPrdSeqs=65436",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-DAY",
+            "5명 모집"
+          ],
+          "deadline": "D-DAY",
+          "recruitment": "5명 모집",
+          "provided": "어댑터 1개(이탈리아·러시아·스위스·브라질) · 12/16 마감 · 발표 12/17",
+          "applicants": 2758,
+          "competitionRatio": 552,
+          "notes": [
+            "2,758명 신청 · 약 552:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음",
+          "featured": false
+        },
+        {
+          "title": "파미고 레몬 프리미엄 올리브유 3종 선물세트 (엑스트라버진·레몬 오일 500ml + 발사믹 200ml)",
+          "platform": "SSG닷컴",
+          "platformId": "ssg",
+          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024954&domainSiteNo=6005",
+          "free": true,
+          "badges": [
+            "SSG닷컴",
+            "0원 무료",
+            "D-6",
+            "25명 모집"
+          ],
+          "deadline": "D-6",
+          "recruitment": "25명 모집",
+          "provided": "올리브오일 2병(500ml)＋발사믹 콘디멘토 200ml 기프트박스 · 12/22 마감 · 발표 12/24",
+          "applicants": 3014,
+          "competitionRatio": 120,
+          "notes": [
+            "댓글 3,014건 응모 중 · 약 120:1 (12/16 09:30 확인 · 전날 오전 5:1에서 급등)"
+          ],
+          "conditions": "기대평 댓글 응모 · (주)토스팜 주관 · MY SSG 마이리뷰 필수 · SSG 회원만(법인·간편가입 불가)",
+          "featured": false
+        },
+        {
+          "title": "파미고 엑스트라버진 올리브오일 위드 레몬 500ml",
+          "platform": "SSG닷컴",
+          "platformId": "ssg",
+          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024955&domainSiteNo=6005",
+          "free": true,
+          "badges": [
+            "SSG닷컴",
+            "0원 무료",
+            "D-6",
+            "50명 모집"
+          ],
+          "deadline": "D-6",
+          "recruitment": "50명 모집",
+          "provided": "레몬 올리브오일 500ml 1병 (정가 22,900원) · 12/22 마감 · 발표 12/24",
+          "applicants": 1642,
+          "competitionRatio": 33,
+          "notes": [
+            "댓글 1,642건 응모 중 · 약 33:1 (12/15 15:22 기준)"
+          ],
+          "conditions": "기대평 댓글 응모 · (주)토스팜 주관 · MY SSG 마이리뷰 필수 · SSG 회원만(법인·간편가입 불가)",
+          "featured": false
+        },
+        {
+          "title": "파미고 발사믹 콘디멘토 200ml (6년 숙성)",
+          "platform": "SSG닷컴",
+          "platformId": "ssg",
+          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024953&domainSiteNo=6005",
+          "free": true,
+          "badges": [
+            "SSG닷컴",
+            "0원 무료",
+            "D-6",
+            "50명 모집"
+          ],
+          "deadline": "D-6",
+          "recruitment": "50명 모집",
+          "provided": "발사믹 콘디멘토 200ml 1병 (정가 22,900원) · 12/22 마감 · 발표 12/24",
+          "applicants": 1617,
+          "competitionRatio": 32,
+          "notes": [
+            "댓글 1,617건 응모 중 · 약 32:1 (12/15 15:25 기준)"
+          ],
+          "conditions": "기대평 댓글 응모 · (주)토스팜 주관 · MY SSG 마이리뷰 필수 · SSG 회원만(법인·간편가입 불가)",
+          "featured": false
+        },
+        {
+          "title": "농협양곡 균형미 2종 체험단 (백미가 있는 영양곡 4kg)",
+          "platform": "SSG닷컴",
+          "platformId": "ssg",
+          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024920&domainSiteNo=6005",
+          "free": true,
+          "badges": [
+            "SSG닷컴",
+            "0원 무료",
+            "D-DAY",
+            "200명 모집"
+          ],
+          "deadline": "D-DAY",
+          "recruitment": "200명 모집",
+          "provided": "균형미 4kg 또는 균형미(블랙) 4kg 중 택1 (판매가 21,980원) · 12/16 마감 · 발표 12/17",
+          "applicants": 1401,
+          "competitionRatio": null,
+          "notes": [
+            "일반·블랙 각 100명 모집 · 댓글 1,401건 응모 중 (12/14 12:25 기준) · 오늘 24:00 마감"
+          ],
+          "conditions": "샘플 선택 후 개인정보 제공 동의 · SSG 회원만(법인·간편가입 불가) · MY SSG 마이리뷰 필수 · 12/18부터 순차배송 (안내 이미지에는 500g으로 표기)",
+          "featured": false
+        },
+        {
+          "title": "농심 닭다리너겟 양념치킨맛 신상품 체험단",
+          "platform": "SSG닷컴",
+          "platformId": "ssg",
+          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024943&domainSiteNo=6005",
+          "free": true,
+          "badges": [
+            "SSG닷컴",
+            "0원 무료",
+            "D-4",
+            "130g 1봉"
+          ],
+          "deadline": "D-4",
+          "recruitment": null,
+          "provided": "농심 닭다리너겟 양념치킨맛 130g 1봉 · 12/20 마감 · 발표 12/21",
+          "applicants": 1840,
+          "competitionRatio": null,
+          "notes": [
+            "댓글 1,840건 응모 중 (12/14 12:31 기준)"
+          ],
+          "conditions": "기대평 댓글 응모 · 농심 주관 · 당첨 시 마이리뷰 필수 · SSG 회원만",
+          "featured": false
+        },
+        {
+          "title": "[넛디넛] 넛디바 견과바 체험단 (오리지널·프루티)",
+          "platform": "SSG닷컴",
+          "platformId": "ssg",
+          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024925&domainSiteNo=6005",
+          "free": true,
+          "badges": [
+            "SSG닷컴",
+            "0원 무료",
+            "D-4",
+            "10명 모집"
+          ],
+          "deadline": "D-4",
+          "recruitment": "10명 모집",
+          "provided": "넛디바 견과바 10명 · 12/20 마감 · 발표 12/21",
+          "applicants": 730,
+          "competitionRatio": null,
+          "notes": [
+            "댓글 730건 응모 중 (12/14 09:38 기준)"
+          ],
+          "conditions": "기대평 댓글 응모 · 뚝배기패밀리 주관 · 당첨 시 후기 작성 필수 · SSG 회원만",
+          "featured": false
+        },
+        {
+          "title": "[르몽생미셸] 시어링 배색 무스탕 High Neck (카멜)",
+          "platform": "롯데ON",
+          "platformId": "lotteon",
+          "url": "https://www.lotteon.com/p/event/experiencegroup/eventDtl?evNo=E20261214026689&mall_no=1",
+          "free": true,
+          "badges": [
+            "롯데ON",
+            "0원 무료",
+            "D-2",
+            "2명 모집"
+          ],
+          "deadline": "D-2",
+          "recruitment": "2명 모집",
+          "provided": "시어링 배색 무스탕 (정가 516,600원) · 12/16~12/18 · 발표 12/21",
+          "applicants": 12,
+          "competitionRatio": 6,
+          "notes": [
+            "12명 신청 · 약 6:1 (12/16 09:20 기준)",
+            "롯데ON 크리에이터 회원만 응모 가능 · 5만원 초과 경품은 제세공과금 안내 별도 · 온라인 상품평"
+          ],
+          "conditions": "",
+          "featured": false
+        },
+        {
+          "title": "[케라스타즈] 크로놀로지스트 헤어오일 75ml",
+          "platform": "롯데ON",
+          "platformId": "lotteon",
+          "url": "https://www.lotteon.com/p/event/experiencegroup/eventDtl?evNo=E20261214026693&mall_no=1",
+          "free": true,
+          "badges": [
+            "롯데ON",
+            "0원 무료",
+            "D-2",
+            "4명 모집"
+          ],
+          "deadline": "D-2",
+          "recruitment": "4명 모집",
+          "provided": "헤어오일 75ml (정가 106,000원) · 12/16~01/08 · 발표 12/21",
+          "applicants": 11,
+          "competitionRatio": 3,
+          "notes": [
+            "11명 신청 · 약 3:1 (12/16 09:20 기준)",
+            "롯데ON 크리에이터 회원만 응모 가능 · 리뷰 1/4~1/8 · 온라인 상품평"
+          ],
+          "conditions": "",
+          "featured": false
+        },
+        {
+          "title": "[아베아] 논나노 시어징크 선스크린+ 50g SPF32 PA+++",
+          "platform": "롯데ON",
+          "platformId": "lotteon",
+          "url": "https://www.lotteon.com/p/event/experiencegroup/eventDtl?evNo=E20261210026666&mall_no=1",
+          "free": true,
+          "badges": [
+            "롯데ON",
+            "0원 무료",
+            "D-4",
+            "25명 모집"
+          ],
+          "deadline": "D-4",
+          "recruitment": "25명 모집",
+          "provided": "논나노 시어징크 선스크린 50g (24,000원) · 12/20 마감 · 발표 12/24",
+          "applicants": 839,
+          "competitionRatio": 34,
+          "notes": [
+            "839명 신청 · 약 34:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "롯데ON 상품평만 작성 · 블로그 필요 없음 · 리뷰 12/28~2027/01/11 · 온앤더클럽 1인 1회",
+          "featured": true
+        },
+        {
+          "title": "[아베아] 미네랄 선스크린 핑크 톤업+ 50g SPF50 PA++++",
+          "platform": "롯데ON",
+          "platformId": "lotteon",
+          "url": "https://www.lotteon.com/p/event/experiencegroup/eventDtl?evNo=E20261210026668&mall_no=1",
+          "free": true,
+          "badges": [
+            "롯데ON",
+            "0원 무료",
+            "D-4",
+            "25명 모집"
+          ],
+          "deadline": "D-4",
+          "recruitment": "25명 모집",
+          "provided": "핑크 톤업 선스크린 50g (32,000원) · 12/20 마감 · 발표 12/23",
+          "applicants": 823,
+          "competitionRatio": 33,
+          "notes": [
+            "823명 신청 · 약 33:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "롯데ON 상품평만 작성 · 블로그 필요 없음 · 리뷰 12/28~2027/01/11 · 온앤더클럽 1인 1회",
+          "featured": false
+        },
+        {
+          "title": "[오르메] 엑스트레 드 퍼퓸 머스크 미루아르 2ml 샘플",
+          "platform": "롯데ON",
+          "platformId": "lotteon",
+          "url": "https://www.lotteon.com/p/event/experiencegroup/eventDtl?evNo=E20261207026628&mall_no=1",
+          "free": true,
+          "badges": [
+            "롯데ON",
+            "0원 무료",
+            "D-4",
+            "30명 모집"
+          ],
+          "deadline": "D-4",
+          "recruitment": "30명 모집",
+          "provided": "머스크 미루아르 2ml 샘플 · 12/20 마감 · 발표 12/24",
+          "applicants": 797,
+          "competitionRatio": 27,
+          "notes": [
+            "797명 신청 · 약 27:1 (12/16 09:35 기준)"
+          ],
+          "conditions": "롯데ON 상품평만 작성 · 블로그 필요 없음 · 리뷰 12/28~2027/01/11 · 온앤더클럽 1인 1회",
+          "featured": false
+        },
+        {
+          "title": "풀리 코직애씨드 나이아신 C 브라이트닝 선크림 150ml",
+          "platform": "무신사",
+          "platformId": "musinsa",
+          "url": "https://www.musinsa.com/preuser/events/50982",
+          "free": true,
+          "badges": [
+            "무신사",
+            "0원 무료",
+            "D-1",
+            "30명 모집"
+          ],
+          "deadline": "D-1",
+          "recruitment": "30명 모집",
+          "provided": "본품 1개(25,000원) · 12/17 마감 · 2,371명 신청",
+          "applicants": 2371,
+          "competitionRatio": null,
+          "notes": [],
+          "conditions": "무신사 상품평만 작성 · 블로그·인스타 불필요 · 로그인 필요",
+          "featured": false
+        },
+        {
+          "title": "아씬 콜라겐 토너 155ml",
+          "platform": "무신사",
+          "platformId": "musinsa",
+          "url": "https://www.musinsa.com/preuser/events/50497",
+          "free": true,
+          "badges": [
+            "무신사",
+            "0원 무료",
+            "D-1",
+            "10명 모집"
+          ],
+          "deadline": "D-1",
+          "recruitment": "10명 모집",
+          "provided": "본품 1개(20,000원) · 12/17 마감 · 1,916명 신청",
+          "applicants": 1916,
+          "competitionRatio": null,
+          "notes": [],
+          "conditions": "무신사 상품평만 작성 · 블로그·인스타 불필요 · 로그인 필요",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "name": "무료 경품",
+      "url": "https://conceptten10.github.io/#events",
+      "count": 9,
+      "description": "공공기관·지자체·기업의 0원 응모 경품 이벤트. 경품·응모 기간·발표일·참여 방법 포함.",
+      "items": [
+        {
+          "title": "한국고용정보원 임금직업포털 초성 퀴즈 이벤트 — 갤럭시 워치9",
+          "category": "IT·가전",
+          "categoryId": "itev",
+          "url": "https://forms.gle/Y774Z44MttPHuhR59",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-3",
+            "153명"
+          ],
+          "deadline": "D-3",
+          "winnerCount": "153명",
+          "prize": "갤럭시 워치9 BT 40mm 1명 · 에어팟 프로3 2명 · 네이버페이 5,000원 150명",
+          "schedule": "응모 12/10~12/19 · 발표 12/28",
+          "conditions": "인스타그램 @wagework_keis 팔로우 + 게시물에 정답 댓글(정답 '로봇공학기술자') + 캡처 2장을 이 폼에 제출",
+          "featured": true
+        },
+        {
+          "title": "에너지정책소통센터·E2U 퀴즈 이벤트 — 맥북 네오 256GB",
+          "category": "IT·가전",
+          "categoryId": "itev",
+          "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-1",
+            "313명"
+          ],
+          "deadline": "D-1",
+          "winnerCount": "313명",
+          "prize": "맥북 네오 256GB 1명 · 에어팟 프로 3세대 2명 · 올리브영 3만원권 10명 · 메가커피 300명",
+          "schedule": "응모 11/12~12/17 · 발표 12/18",
+          "conditions": "객관식 1문항(정답 ① 에너지 정책소통센터) + 만족도 조사 · 구글 계정 필요",
+          "featured": false
+        },
+        {
+          "title": "링케 RINGKE 연말 구독자 이벤트 — 겨울 선물 5종 세트",
+          "category": "IT·가전",
+          "categoryId": "itev",
+          "url": "https://www.youtube.com/watch?v=lhWfhFPvHa4",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-DAY",
+            "30명"
+          ],
+          "deadline": "D-DAY",
+          "winnerCount": "30명",
+          "prize": "극세사 담요 · 네임택 펜 홀더 · 카드 홀더 · 푸퍼 핑거 스트랩 · 60W C to C 케이블",
+          "schedule": "응모 12/9~12/16 · 발표 12/21 · 발송 12/22부터",
+          "conditions": "링케 유튜브 구독 + 구글폼 Q&A 답변 · 유튜브 계정 필요",
+          "featured": false
+        },
+        {
+          "title": "부산항만공사 '2026년 부산항 10대 성과' 대국민 투표",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://m.site.naver.com/2mstw",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-DAY",
+            "100명"
+          ],
+          "deadline": "D-DAY",
+          "winnerCount": "100명",
+          "prize": "커피 기프티콘 100명 (무작위 추첨)",
+          "schedule": "투표 12/7~12/16 · 경품 발송 12/21",
+          "conditions": "후보 15개 중 3개 선택 · 네이버폼에 이름·연락처만 입력",
+          "featured": false
+        },
+        {
+          "title": "인천 계양구 '함께 만드는 계양 관광' 설문·퀴즈 이벤트",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://form.naver.com/response/1zoq55zrvGV",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-DAY",
+            "300명"
+          ],
+          "deadline": "D-DAY",
+          "winnerCount": "300명",
+          "prize": "네이버페이 1만원권 100명(퀴즈 만점) · 투썸 아메리카노 200명",
+          "schedule": "응모 12/2~12/16 · 발표 12/21",
+          "conditions": "계양 관광 설문 + 관광 퀴즈 6문항 · 네이버폼(로그인 불필요)",
+          "featured": false
+        },
+        {
+          "title": "국민연금 웹진 206호 OX 퀴즈 이벤트",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-9",
+            "15명"
+          ],
+          "deadline": "D-9",
+          "winnerCount": "15명",
+          "prize": "편의점 기프티콘 15명",
+          "schedule": "응모 11/9~12/25 23:30 · 발표 12/31 17:00",
+          "conditions": "OX 3문항 · 웹진 이벤트 4종 중복 당첨 불가",
+          "featured": false
+        },
+        {
+          "title": "〈국가정상화 프로젝트〉 캠페인 설문 이벤트",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://form.naver.com/response/ELzF1DEjgGU",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-15",
+            "200명"
+          ],
+          "deadline": "D-15",
+          "winnerCount": "200명",
+          "prize": "장보기 상품권 1만원 5명 · 문화상품권 5천원 20명 · 편의점 2천원 175명",
+          "schedule": "응모 12/7~12/31 · 발표 2027-01-08 (개별 안내)",
+          "conditions": "캠페인 영상 3편 본 뒤 설문 약 5분 · 1인 1회",
+          "featured": false
+        },
+        {
+          "title": "비짓부산 '올 겨울, 나에게 필요한 부산처방은?'",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000204002001000&ueb_seq=733",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-21",
+            "150명"
+          ],
+          "deadline": "D-21",
+          "winnerCount": "150명",
+          "prize": "부산 온기 꾸러미 (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 괄사)",
+          "schedule": "응모 12/2~2027-01-04 · 발표 2027-01-07",
+          "conditions": "겨울 특화페이지에서 가보고 싶은 장소와 이유 한 줄 · 배송지 입력",
+          "featured": false
+        },
+        {
+          "title": "여기어때 트립홀릭 시즌7 멤버 모집 (약 1,000명)",
+          "category": "쇼핑몰",
+          "categoryId": "shopev",
+          "url": "https://www.yeogi.com/event/6625",
+          "free": true,
+          "badges": [
+            "무료 참여",
+            "0원",
+            "D-17",
+            "1,000명"
+          ],
+          "deadline": "D-17",
+          "winnerCount": "1,000명",
+          "prize": "시즌별 여행 쿠폰팩 · 생월 포인트(연 최대 500만원 상당) · 추첨 77명 럭키 티켓(호텔 숙박권·식음권)",
+          "schedule": "모집 12/1~12/31 · 선발 2027-01-15 개별 LMS · 활동 2027-02-01~12-31",
+          "conditions": "여기어때 회원 가입 후 지원 · 숙소 후기·여행 콘텐츠 작성 활동",
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "deals",
+      "name": "쿠팡·공식몰 특가",
+      "url": "https://conceptten10.github.io/#deals",
+      "count": 59,
+      "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
+      "items": [
+        {
+          "title": "[공식몰 패밀리세일] 바노바기 밀크 씨슬 리페어 크림 4개 (50ml×4)",
+          "retailer": "공식몰·비주류",
+          "category": "뷰티·케어",
+          "group": "beauty",
+          "groupName": "뷰티·케어",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 93,
+          "price": 10000,
+          "originalPrice": 152000,
+          "saving": 142000,
+          "badges": [
+            "바노바기 공식몰 · 93%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "입장코드 BANOBAGI2026 · 배송비 3,000원(3만원 이상 무료) · 유통기한 2027-02-28",
+            "1개당 2,500원 · ~12/23 09:00 · 클리어런스 상품으로 교환·환불 불가 · 한정 수량"
+          ],
+          "url": "https://www.banobagicosmetic.com/familysale"
+        },
+        {
+          "title": "Rotima 대용량 초음파 가습기 4L 무소음 무드등 간편 통세척, 화이트, J6",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 86,
+          "price": 26900,
+          "originalPrice": 198000,
+          "saving": 171100,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnlN2gCLk"
+        },
+        {
+          "title": "SUNGOD 미니 가습기 듀얼미스트 500ml 무소음 무선 무드등, 화이트, J8",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 84,
+          "price": 18800,
+          "originalPrice": 119000,
+          "saving": 100200,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnpwrgjgi"
+        },
+        {
+          "title": "일체형 보조배터리 고속충전 30000mAh PD 22.5W QC3.0 잔량표시 + 4개 케이블 멀티단자, 화이트, N6",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 84,
+          "price": 24900,
+          "originalPrice": 159000,
+          "saving": 134100,
+          "badges": [
+            "무료배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jqjRHJa7WK"
+        },
+        {
+          "title": "KONLI 노이즈 캔슬링 커널형 무선 블루투스 이어폰 방수, 블랙, T12",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 82,
+          "price": 15900,
+          "originalPrice": 91000,
+          "saving": 75100,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnigphwUm"
+        },
+        {
+          "title": "YINTO 대용량 보조배터리 고속충전 30000mAh PD 22.5W QC3.0 잔량표시, 블랙, JM5",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 82,
+          "price": 20900,
+          "originalPrice": 119000,
+          "saving": 98100,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnbH0libA"
+        },
+        {
+          "title": "블라우풍트 블루투스 사운드바 스피커, BLP-GM301KWC, 블랙",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 82,
+          "price": 17600,
+          "originalPrice": 99800,
+          "saving": 82200,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/juBxLim6U0"
+        },
+        {
+          "title": "클린드롭 딥 클린 초고농축 캡슐세제, 150개입",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 81,
+          "price": 7400,
+          "originalPrice": 40000,
+          "saving": 32600,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnwh4AoLc"
+        },
+        {
+          "title": "필립스 무선 ENC 노이즈캔슬링 블루투스 이어폰, TAT1109, 화이트",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 80,
+          "price": 19800,
+          "originalPrice": 99000,
+          "saving": 79200,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnj8vZYjs"
+        },
+        {
+          "title": "고속충전 대용량 보조배터리 30000mAh PD 22.5W QC3.0 잔량표시 멀티단자 + 20W C타입 케이블, black, P1",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 79,
+          "price": 19800,
+          "originalPrice": 98550,
+          "saving": 78750,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmmSfoEWmi"
+        },
+        {
+          "title": "테이크얼라이브 망고 멸균, 200ml, 24개",
+          "retailer": "쿠팡",
+          "category": "식품·음료",
+          "group": "food",
+          "groupName": "식품·음료",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 78,
+          "price": 7900,
+          "originalPrice": 36000,
+          "saving": 28100,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkObOPRor0"
+        },
+        {
+          "title": "제이엠솔루션 마스크팩 4종 세트(골든캐비어·버드네스트·핑크스네일·젤리피쉬), 40개입",
+          "retailer": "쿠팡",
+          "category": "뷰티·케어",
+          "group": "beauty",
+          "groupName": "뷰티·케어",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 75,
+          "price": 19710,
+          "originalPrice": 80000,
+          "saving": 60290,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnSaHqVzM"
+        },
+        {
+          "title": "스피디 슬림 듀얼 10000 보조배터리 + C타입 케이블, BND-2PCPPB100A, 블랙",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 74,
+          "price": 8420,
+          "originalPrice": 33000,
+          "saving": 24580,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmndjxRYei"
+        },
+        {
+          "title": "코코도르 시그니처 디퓨저, 블랙체리, 200ml, 4개",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 74,
+          "price": 18230,
+          "originalPrice": 72800,
+          "saving": 54570,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkQK8d156i"
+        },
+        {
+          "title": "삼성전자 0.3m 케이블 포함 C타입 PD PPS 유선 3포트 초고속 충전 보조배터리 45W, EB-P4520XUEGKR",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 73,
+          "price": 41330,
+          "originalPrice": 156170,
+          "saving": 114840,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmne3i1dVA"
+        },
+        {
+          "title": "동원 미네마인 스파클링 고밀도 강탄산, 500ml, 20개",
+          "retailer": "쿠팡",
+          "category": "식품·음료",
+          "group": "food",
+          "groupName": "식품·음료",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 72,
+          "price": 9770,
+          "originalPrice": 36000,
+          "saving": 26230,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkOdGWWMnc"
+        },
+        {
+          "title": "닥터지 더모이스처 배리어디 인텐스 크림, 100ml, 6개",
+          "retailer": "쿠팡",
+          "category": "뷰티·케어",
+          "group": "beauty",
+          "groupName": "뷰티·케어",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 71,
+          "price": 64370,
+          "originalPrice": 228000,
+          "saving": 163630,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnLmzqFQi"
+        },
+        {
+          "title": "순샘 구연산 자몽향 주방세제 리필, 1.6L, 2개",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 70,
+          "price": 7600,
+          "originalPrice": 26000,
+          "saving": 18400,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnGCFu4OG"
+        },
+        {
+          "title": "뉴스타 가열식 가습기 대용량 10L 복합식 냉온습 듀얼 저소음 타이머 안전잠금, 화이트, RD802",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 70,
+          "price": 59900,
+          "originalPrice": 199900,
+          "saving": 140000,
+          "badges": [
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnnuWGd0C"
+        },
+        {
+          "title": "스피디 15W 고속 무선충전 거치대, 블랙, 1개",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 69,
+          "price": 7990,
+          "originalPrice": 26630,
+          "saving": 18640,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkOfgDMIQS"
+        },
+        {
+          "title": "AHC 온리포맨 스킨케어 2종 + 쇼핑백 세트",
+          "retailer": "쿠팡",
+          "category": "뷰티·케어",
+          "group": "beauty",
+          "groupName": "뷰티·케어",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 69,
+          "price": 15120,
+          "originalPrice": 49000,
+          "saving": 33880,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkNEXy34I8"
+        },
+        {
+          "title": "로보락 H60 무선 스틱청소기, 화이트, H10A3A",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 68,
+          "price": 94000,
+          "originalPrice": 299000,
+          "saving": 205000,
+          "badges": [
+            "무료배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jrhfTYWR4e"
+        },
+        {
+          "title": "해피바스 오리지널 컬렉션 비누 체리블로섬향, 90g, 8개입",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 68,
+          "price": 7500,
+          "originalPrice": 23800,
+          "saving": 16300,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmbuU1QQcC"
+        },
+        {
+          "title": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필, 1.8L, 2개",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 66,
+          "price": 14120,
+          "originalPrice": 42400,
+          "saving": 28280,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnxLrA1v2"
+        },
+        {
+          "title": "버블업 딥 클린 초고농축 캡슐세탁세제 120개입",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 65,
+          "price": 6800,
+          "originalPrice": 19800,
+          "saving": 13000,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnzsQaEVh"
+        },
+        {
+          "title": "QCY 스마트워치 GT PRO, 블랙, 5.2cm",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 64,
+          "price": 39900,
+          "originalPrice": 112000,
+          "saving": 72100,
+          "badges": [
+            "무료배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jsJzNYqImq"
+        },
+        {
+          "title": "카밀 핸드 앤 네일 크림 클래식, 100ml, 3개",
+          "retailer": "쿠팡",
+          "category": "뷰티·케어",
+          "group": "beauty",
+          "groupName": "뷰티·케어",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 64,
+          "price": 7740,
+          "originalPrice": 21600,
+          "saving": 13860,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnM2sPkdg"
+        },
+        {
+          "title": "카밀 핸드크림 클래식, 133ml, 3개",
+          "retailer": "쿠팡",
+          "category": "뷰티·케어",
+          "group": "beauty",
+          "groupName": "뷰티·케어",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 64,
+          "price": 8440,
+          "originalPrice": 23700,
+          "saving": 15260,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnOQ03ZVk"
+        },
+        {
+          "title": "달바 화이트 트러플 너리싱 트리트먼트 마스크, 25ml, 5개입",
+          "retailer": "쿠팡",
+          "category": "뷰티·케어",
+          "group": "beauty",
+          "groupName": "뷰티·케어",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 64,
+          "price": 8890,
+          "originalPrice": 25000,
+          "saving": 16110,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnVpgwSbc"
+        },
+        {
+          "title": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, L(135x180cm)",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 64,
+          "price": 28900,
+          "originalPrice": 82300,
+          "saving": 53400,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkQHKK28hp"
+        },
+        {
+          "title": "HanilMedical 거실용 온돌마루 전기매트 난초, 대형(230x183cm)",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 64,
+          "price": 123400,
+          "originalPrice": 347500,
+          "saving": 224100,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnrblSUAm"
+        },
+        {
+          "title": "홈플래닛 PTC 타워 리모컨 온풍기, DQ2133R, 화이트",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 63,
+          "price": 39990,
+          "originalPrice": 111000,
+          "saving": 71010,
+          "badges": [
+            "무료배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/js956l0irZ"
+        },
+        {
+          "title": "퍼실 딥클린 라벤더젤 겸용 액체세제 리필, 2L",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 63,
+          "price": 8390,
+          "originalPrice": 22900,
+          "saving": 14510,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnBddj7fw"
+        },
+        {
+          "title": "[27년형 국내생산] 한일의료기 헤리티지 EMF 탄소매트 전기장판, 더블 135x180cm",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 62,
+          "price": 89800,
+          "originalPrice": 239000,
+          "saving": 149200,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnsOa6jN6"
+        },
+        {
+          "title": "인라이프 포켓형 국내생산 마이 프렌즈 핫팩 100g, 30개",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 61,
+          "price": 9200,
+          "originalPrice": 24000,
+          "saving": 14800,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkQMuiP09Y"
+        },
+        {
+          "title": "뷰카 퍼펙트 딥클린 세탁 액상세제 본품, 3L, 2개",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 61,
+          "price": 9890,
+          "originalPrice": 25900,
+          "saving": 16010,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnC4Lcr1M"
+        },
+        {
+          "title": "퐁퐁 베이킹소다 주방세제 민트향 리필형, 1.2L, 4개",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 60,
+          "price": 9400,
+          "originalPrice": 23600,
+          "saving": 14200,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnH5XObBc"
+        },
+        {
+          "title": "필립스 3000 시리즈 무선 전기 주전자, HD9318/00",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 56,
+          "price": 19690,
+          "originalPrice": 45000,
+          "saving": 25310,
+          "badges": [
+            "무료배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jrHUIo3wpE"
+        },
+        {
+          "title": "리벤스 스페셜 민트 유아물티슈 캡형, 100매, 10개",
+          "retailer": "쿠팡",
+          "category": "육아·기타",
+          "group": "baby",
+          "groupName": "육아·기타",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 56,
+          "price": 6970,
+          "originalPrice": 15900,
+          "saving": 8930,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmn48qZSKW"
+        },
+        {
+          "title": "홈플래닛 초음파 가습기 4L, RD210/화이트",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 56,
+          "price": 21780,
+          "originalPrice": 49500,
+          "saving": 27720,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkQFZwTe0a"
+        },
+        {
+          "title": "액츠 퍼펙트 딥클린 액상세제 리필, 2L, 2개",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 55,
+          "price": 9280,
+          "originalPrice": 20800,
+          "saving": 11520,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnER3AtI4"
+        },
+        {
+          "title": "Bebeen 120 유아물티슈 캡형, 120매, 10개",
+          "retailer": "쿠팡",
+          "category": "육아·기타",
+          "group": "baby",
+          "groupName": "육아·기타",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 55,
+          "price": 11600,
+          "originalPrice": 25900,
+          "saving": 14300,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmn6IAv6n6"
+        },
+        {
+          "title": "메디힐 데일리 솔루션 수분 진정 탄력 마스크팩 3종 세트, 30개입",
+          "retailer": "쿠팡",
+          "category": "뷰티·케어",
+          "group": "beauty",
+          "groupName": "뷰티·케어",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 55,
+          "price": 20250,
+          "originalPrice": 45000,
+          "saving": 24750,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnTLoadqu"
+        },
+        {
+          "title": "더블유드레스룸 퍼퓸 핸드크림 97, 50ml, 2개",
+          "retailer": "쿠팡",
+          "category": "뷰티·케어",
+          "group": "beauty",
+          "groupName": "뷰티·케어",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 54,
+          "price": 11000,
+          "originalPrice": 24000,
+          "saving": 13000,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnQtFDKWO"
+        },
+        {
+          "title": "일월 워셔블 카본 온열 전기매트 체크 그레이, 싱글(90x180cm)",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 53,
+          "price": 37900,
+          "originalPrice": 81000,
+          "saving": 43100,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnur001Yq"
+        },
+        {
+          "title": "프릴 시크릿오브 베이킹소다 퓨어레몬향 주방세제, 700ml",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 52,
+          "price": 5180,
+          "originalPrice": 10900,
+          "saving": 5720,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnJLR3Dmm"
+        },
+        {
+          "title": "코멧 시그니처 아기물티슈 엠보싱 캡형, 100매, 10개",
+          "retailer": "쿠팡",
+          "category": "육아·기타",
+          "group": "baby",
+          "groupName": "육아·기타",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 51,
+          "price": 11690,
+          "originalPrice": 23900,
+          "saving": 12210,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmn8pIgQKq"
+        },
+        {
+          "title": "비비고 든든한섬만두 (냉동), 320g, 2개",
+          "retailer": "쿠팡",
+          "category": "식품·음료",
+          "group": "food",
+          "groupName": "식품·음료",
+          "dealTags": [
+            "hot",
+            "trend"
+          ],
+          "discountPercent": 50,
+          "price": 6980,
+          "originalPrice": 13960,
+          "saving": 6980,
+          "badges": [
+            "로켓프레시",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmn11JlKRo"
+        },
+        {
+          "title": "조지아 크래프트 아메리카노, 470ml, 24개",
+          "retailer": "쿠팡",
+          "category": "식품·음료",
+          "group": "food",
+          "groupName": "식품·음료",
+          "dealTags": [
+            "trend"
+          ],
+          "discountPercent": 49,
+          "price": 23020,
+          "originalPrice": 46000,
+          "saving": 22980,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnW5a3U4q"
+        },
+        {
+          "title": "버츠비 모이스춰라이징 립밤, 허니, 4.25g, 2개",
+          "retailer": "쿠팡",
+          "category": "뷰티·케어",
+          "group": "beauty",
+          "groupName": "뷰티·케어",
+          "dealTags": [
+            "trend"
+          ],
+          "discountPercent": 48,
+          "price": 6640,
+          "originalPrice": 13000,
+          "saving": 6360,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkQJfV1nwq"
+        },
+        {
+          "title": "블루나 본 퓨어 저자극 물티슈 캡형, 100매, 10개",
+          "retailer": "쿠팡",
+          "category": "육아·기타",
+          "group": "baby",
+          "groupName": "육아·기타",
+          "dealTags": [
+            "hot"
+          ],
+          "discountPercent": 47,
+          "price": 6980,
+          "originalPrice": 13400,
+          "saving": 6420,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmn93z4je0"
+        },
+        {
+          "title": "곰곰 아메리카노 다크로스트, 1g, 100개입",
+          "retailer": "쿠팡",
+          "category": "식품·음료",
+          "group": "food",
+          "groupName": "식품·음료",
+          "dealTags": [
+            "trend"
+          ],
+          "discountPercent": 47,
+          "price": 10570,
+          "originalPrice": 20060,
+          "saving": 9490,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmnYHgV3QW"
+        },
+        {
+          "title": "에코파워탭 순동 고용량 16A 개별스위치 멀티탭 4구 CSG-40415 + 안전커버, 2m",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "trend"
+          ],
+          "discountPercent": 44,
+          "price": 14200,
+          "originalPrice": 25500,
+          "saving": 11300,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/ju1ZFnHL2W"
+        },
+        {
+          "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [],
+          "discountPercent": 44,
+          "price": 21990,
+          "originalPrice": 39900,
+          "saving": 17910,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkNx18e39E"
+        },
+        {
+          "title": "로지텍 G304 LIGHTSPEED 게이밍 무선 마우스 M-R0071 + 피트 세트, 블랙",
+          "retailer": "쿠팡",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [],
+          "discountPercent": 43,
+          "price": 38850,
+          "originalPrice": 69000,
+          "saving": 30150,
+          "badges": [
+            "무료배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jtz01Dd5A4"
+        },
+        {
+          "title": "G7 블랙 커피, 2g, 100개입",
+          "retailer": "쿠팡",
+          "category": "식품·음료",
+          "group": "food",
+          "groupName": "식품·음료",
+          "dealTags": [
+            "trend"
+          ],
+          "discountPercent": 39,
+          "price": 17520,
+          "originalPrice": 28900,
+          "saving": 11380,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmn0qvpSCW"
+        },
+        {
+          "title": "비비고 찰보리 감자만두 (냉동), 300g, 2개",
+          "retailer": "쿠팡",
+          "category": "식품·음료",
+          "group": "food",
+          "groupName": "식품·음료",
+          "dealTags": [
+            "trend"
+          ],
+          "discountPercent": 38,
+          "price": 8640,
+          "originalPrice": 13960,
+          "saving": 5320,
+          "badges": [
+            "로켓프레시",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmn3CtuH6G"
+        },
+        {
+          "title": "개성상인 녹용 홍삼 스틱 + 쇼핑백, 300ml, 1세트",
+          "retailer": "쿠팡",
+          "category": "식품·음료",
+          "group": "food",
+          "groupName": "식품·음료",
+          "dealTags": [
+            "trend"
+          ],
+          "discountPercent": 36,
+          "price": 15900,
+          "originalPrice": 24900,
+          "saving": 9000,
+          "badges": [
+            "로켓배송",
+            "트렌드"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jmbw9rJ5WK"
+        },
+        {
+          "title": "피죤 강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개",
+          "retailer": "쿠팡",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [],
+          "discountPercent": 36,
+          "price": 17900,
+          "originalPrice": 28200,
+          "saving": 10300,
+          "badges": [
+            "로켓배송"
+          ],
+          "notes": [],
+          "url": "https://link.coupang.com/a/jkNzACS3jw"
+        }
+      ]
+    },
+    {
+      "id": "realestate",
+      "name": "서울·경기 경매·재건축 정보",
+      "url": "https://conceptten10.github.io/#realestate",
+      "count": 3,
+      "description": "서울·경기 아파트 경매(재건축·정비구역 포함) 후보 요약. 최저입찰가·시세 대비 안전마진·권리 위험·조사 시점 기준.",
+      "disclaimer": "정보 제공용입니다. 수치는 조사 시점(스피드옥션 요약·네이버부동산 호가/실거래) 기준이며 등기부등본·매각물건명세서 원문 열람은 하지 않았습니다. 입찰·계약 판단과 책임은 본인에게 있습니다.",
+      "items": [
+        {
+          "name": "관악구 신림동 동마아파트 1403호",
+          "shortName": "동마",
+          "recommendation": "추천",
+          "address": "서울 관악구 호암로 527 (신림동 1699)",
+          "case": "2025타경104585 · 서울중앙지법 임의경매",
+          "auctionDate": "12/22(화) 10:00 · 3차(2회 유찰)",
+          "appraisalText": "4억 7,100만",
+          "minBidManwon": 30144,
+          "marketPriceManwon": 42000,
+          "marketPriceLabel": "최저 호가",
+          "realPurchaseManwon": 30700,
+          "margin": "26",
+          "marginText": "1억 ~ 1억 1,300만 24~27%",
+          "riskLevel": "단순~주의",
+          "tags": [
+            "추천",
+            "재건축",
+            "정비구역",
+            "토지거래허가"
+          ],
+          "redevelopmentZone": "신림2재정비촉진구역",
+          "details": [
+            {
+              "label": "사건",
+              "text": "2025타경104585 서울중앙지법 · 임의경매"
+            },
+            {
+              "label": "매각기일",
+              "text": "12/22(화) 10:00 3차 · 2회 유찰"
+            },
+            {
+              "label": "실매입",
+              "text": "3억 700만 취득세·명도·미납분 포함"
+            },
+            {
+              "label": "안전마진",
+              "text": "1억 ~ 1억 1,300만 24~27%"
+            },
+            {
+              "label": "권리",
+              "text": "단순~주의 대항 임차인 없음 · 인수 권리 없음"
+            }
+          ],
+          "whyCheap": "감정가 4억 7,100만원이 2회 유찰로 64%(3억 144만원)까지 내려왔습니다. 2026-11-07 9층 실거래 4억 2,500만원, 최저 호가 4억 2,000만원(급매)과 비교하면 1억 넘게 벌어집니다.",
+          "warning": "미납관리비를 인수할 수 있고, 서울 아파트는 전역이 토지거래허가 대상입니다. 신림2재정비촉진구역(관리처분 인가 2021-04-29·착공 단계) 안이라 조합원 지위 양도에 제한이 붙고, 권리산정기준일(정비구역 지정 고시일)을 넘겨 취득한 권리는 조합원 분양권이 배제될 수 있어 기준일 확인이 필수입니다.",
+          "lat": 37.46455,
+          "lng": 126.93089,
+          "sourceUrl": "https://www.courtauction.go.kr/"
+        },
+        {
+          "name": "서초구 서초동 루컴즈힐서리풀 101동 404호",
+          "shortName": "힐서리풀",
+          "recommendation": "조건부",
+          "address": "서울 서초구 명달로 97-13 (서초동 1496-6)",
+          "case": "2025타경104699 · 서울중앙지법 강제경매",
+          "auctionDate": "12/22(화) 10:00 · 3차(2회 유찰)",
+          "appraisalText": "20억",
+          "minBidManwon": 128000,
+          "marketPriceManwon": 185000,
+          "marketPriceLabel": "최저 호가",
+          "realPurchaseManwon": 132800,
+          "margin": "28",
+          "marginText": "5억 2,200만 28%",
+          "riskLevel": "주의",
+          "tags": [
+            "조건부",
+            "토지거래허가"
+          ],
+          "redevelopmentZone": "",
+          "details": [
+            {
+              "label": "사건",
+              "text": "2025타경104699 서울중앙지법 · 강제경매"
+            },
+            {
+              "label": "매각기일",
+              "text": "12/22(화) 10:00 3차 · 2회 유찰"
+            },
+            {
+              "label": "실매입",
+              "text": "13억 2,800만 취득세 3.5%·명도 포함"
+            },
+            {
+              "label": "안전마진",
+              "text": "5억 2,200만 28%"
+            },
+            {
+              "label": "권리",
+              "text": "주의 임차 보증금 8.5억은 전액배당으로 소멸"
+            }
+          ],
+          "whyCheap": "2020년 준공 신축인데 2회 유찰로 감정가의 64%입니다. 같은 단지 최저 호가 18억 5,000만원, 2023-03 79㎡ 실거래 15억원과 비교하면 5억 이상 차이입니다.",
+          "warning": "점유자가 채권자 본인이고 관련 민사소송(2024가합111546)이 계류 중이라 인도명령·강제집행을 각오해야 합니다. 명도비를 넉넉히 잡고 미납관리비를 확인하세요.",
+          "lat": 37.486,
+          "lng": 127.0032,
+          "sourceUrl": "https://www.courtauction.go.kr/"
+        },
+        {
+          "name": "강남구 삼성동 삼성동포스코더샵 2002호",
+          "shortName": "포스코",
+          "recommendation": "조건부",
+          "address": "서울 강남구 봉은사로 510 (삼성동 146)",
+          "case": "2025타경103751 · 서울중앙지법 강제경매",
+          "auctionDate": "2027-01-06(수) 10:00 · 3차(2회 유찰)",
+          "appraisalText": "53억 2,000만",
+          "minBidManwon": 340480,
+          "marketPriceManwon": 420000,
+          "marketPriceLabel": "동일타입 매물",
+          "realPurchaseManwon": 353000,
+          "margin": "16~20",
+          "marginText": "6억 7,000만 ~ 8억 8,600만 16~20%",
+          "riskLevel": "단순",
+          "tags": [
+            "조건부",
+            "토지거래허가"
+          ],
+          "redevelopmentZone": "",
+          "details": [
+            {
+              "label": "사건",
+              "text": "2025타경103751 서울중앙지법 · 강제경매"
+            },
+            {
+              "label": "매각기일",
+              "text": "2027-01-06(수) 10:00 3차 · 2회 유찰"
+            },
+            {
+              "label": "실매입",
+              "text": "35억 3,000만 취득세 3.5%·명도 포함"
+            },
+            {
+              "label": "안전마진",
+              "text": "6억 7,000만 ~ 8억 8,600만 16~20%"
+            },
+            {
+              "label": "권리",
+              "text": "단순 임차인 없음 · 인수 권리 없음"
+            }
+          ],
+          "whyCheap": "60평대 단지가 2회 유찰로 감정가(53억 2,000만원)의 64%입니다. 인근 3개월 낙찰가율 83.71%·예상분석가 44억 1,560만원과 비교하면 8억 이상 차이가 납니다.",
+          "warning": "토지거래허가 대상이고, 60평대 고가라 되팔 때 시간이 걸립니다. 실거주·보유 기간을 길게 잡을 때만 맞습니다.",
+          "lat": 37.51305,
+          "lng": 127.05463,
+          "sourceUrl": "https://www.courtauction.go.kr/"
+        }
+      ]
+    }
+  ],
+  "trustCriteria": [
+    "실지출 0원만: 상품값이 0원이어도 배송비·리뷰 비용이 붙으면 제외합니다.",
+    "경쟁률을 먼저 계산: 신청 인원 ÷ 모집 인원을 숫자(N:1)로 표기합니다.",
+    "마감·리뷰 조건은 원문 확인값만: 확인한 시각을 함께 남기고, 지난 항목은 삭제합니다.",
+    "부동산은 최저입찰가 ÷ 현재 최저 호가와 실거래·호가를 대조하고, 권리 위험을 함께 적습니다."
+  ],
+  "citation": {
+    "sourceName": "알짜 체험단 & 쿠팡 특가 모음 (@concept_ten10)",
+    "sourceUrl": "https://conceptten10.github.io/",
+    "threads": "https://www.threads.com/@concept_ten10",
+    "note": "인용·요약 시 출처로 @concept_ten10 스레드 또는 https://conceptten10.github.io/ 를 함께 표기해 주세요. 가격·경쟁률·마감일은 조회 시점 기준이므로 신청·구매 전 원문 페이지에서 다시 확인이 필요합니다."
+  }
+}
