@@ -464,6 +464,7 @@
   #re-map{position:relative;z-index:0;width:100%;height:520px;border-radius:12px;overflow:hidden;background:#e9eef3}
   .re-map-note{margin:7px 2px 0;font-size:10.5px;line-height:1.5;color:var(--muted);letter-spacing:-.01em}
   #re-map .leaflet-container{font-family:inherit;background:#e9eef3}
+  #re-map .leaflet-tile-pane{filter:grayscale(.5) brightness(1.04) contrast(.92) saturate(.75)}
   #re-map .leaflet-control-attribution{font-size:9px;background:rgba(255,255,255,.82);color:#5b6470}
   #re-map .leaflet-bar a{color:var(--ink)}
   .re-map-fail{display:flex;align-items:center;justify-content:center;height:100%;padding:20px;text-align:center;font-size:12px;font-weight:700;color:var(--muted)}
@@ -4007,7 +4008,7 @@
     function polyStyle(z, selected) {
       var col = STAGE_COLORS[z._bucket];
       if (selected) return { color: '#111827', weight: 2.6, opacity: 1, fillColor: col, fillOpacity: .42, dashArray: null };
-      return { color: col, weight: 1.1, opacity: .82, fillColor: col, fillOpacity: z._bucket === 0 ? .09 : .2 };
+      return { color: col, weight: 1.25, opacity: .85, fillColor: col, fillOpacity: z._bucket === 0 ? .13 : .25 };
     }
     function renderPolygons() {
       if (!map || !poly.loaded || !window.L) return;
@@ -4242,7 +4243,7 @@
       }
       if (z.a) infoRow('구역 면적', Math.round(z.a).toLocaleString('ko-KR') + '㎡');
       if (z.yr) infoRow('입주 예상', z.yr + '년경');
-      if (z.s >= 1 && z.s <= 7 && z.sl && TL_STAGES[z.s - 1] !== z.sl) infoRow('표시 단계', z.sl);
+      if (z.s >= 1 && z.s <= 7 && z.sl && z.sl.indexOf(TL_STAGES[z.s - 1]) < 0) infoRow('표시 단계', z.sl);
       if (infoSec) infoSec.hidden = !anyInfo;
     }
     function openCalcForZone(z) {
