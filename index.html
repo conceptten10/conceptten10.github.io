@@ -215,6 +215,24 @@
   .ev-yeogi{background:linear-gradient(140deg,#22d3ee 0%,#0891b2 100%)}
   .empty{margin:18px 2px 0;text-align:center;font-size:12.5px;color:var(--muted)}
 </style>
+
+<!-- Google Analytics 4 (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1WBSH93VR6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1WBSH93VR6');
+</script>
+
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "ztpg7kpbrz");
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -1570,6 +1588,77 @@
         });
       });
     });
+  })();
+</script>
+
+<script>
+  /* 링크 클릭 추적: GA4 outbound_click + Clarity 태그 */
+  (function () {
+    function clean(s) {
+      return String(s || '').replace(/\s+/g, ' ').trim();
+    }
+    function domainOf(u) {
+      try { return new URL(u, location.href).hostname.replace(/^www\./, ''); } catch (e) { return ''; }
+    }
+    function typeOf(u) {
+      var h = domainOf(u);
+      if (h.indexOf('coupang.com') !== -1) return 'coupang';
+      if (h.indexOf('threads.com') !== -1 || h.indexOf('threads.net') !== -1) return 'threads';
+      if (h.indexOf('instagram.com') !== -1) return 'instagram';
+      if (h.indexOf('naver.com') !== -1 || h.indexOf('naver.me') !== -1) return 'naver';
+      if (h.indexOf('forms.gle') !== -1 || h.indexOf('docs.google.com') !== -1) return 'google_form';
+      if (h.indexOf('musinsa.com') !== -1 || h.indexOf('ssg.com') !== -1 ||
+          h.indexOf('11st.co.kr') !== -1 || h.indexOf('lotteon.com') !== -1) return 'trial_platform';
+      return 'other';
+    }
+    function sectionOf(a) {
+      var sec = a.closest('section');
+      var section = sec ? (sec.id || 'section') : 'footer';
+      if (!sec) {
+        var foot = a.closest('footer');
+        section = foot ? 'footer' : 'other';
+      }
+      var parts = [section];
+      var grp = a.closest('[data-cat]');
+      if (grp) parts.push('cat:' + grp.getAttribute('data-cat'));
+      var deal = a.getAttribute('data-deal');
+      if (deal) parts.push('deal:' + clean(deal).replace(/ /g, '+'));
+      var g2 = a.getAttribute('data-group');
+      if (g2) parts.push('group:' + g2);
+      var badge = a.querySelector('.badge.cat');
+      if (badge) parts.push('item:' + clean(badge.textContent));
+      if (a.classList.contains('pick')) parts.push('pick:1');
+      if (a.classList.contains('cta')) parts.push('cta:1');
+      return parts.join('|');
+    }
+    document.addEventListener('click', function (e) {
+      var target = e.target;
+      if (target && target.nodeType === 3) target = target.parentNode;
+      var a = target && target.closest ? target.closest('a[href]') : null;
+      if (!a) return;
+      var url = a.href;
+      if (!/^https?:/i.test(url)) return;
+      if (domainOf(url) === 'conceptten10.github.io') return;
+      var section = sectionOf(a);
+      var titleEl = a.querySelector('.title');
+      var text = clean(titleEl ? titleEl.textContent : a.textContent).slice(0, 100);
+      var type = typeOf(url);
+      if (typeof gtag === 'function') {
+        gtag('event', 'outbound_click', {
+          link_url: url,
+          link_text: text,
+          link_section: section,
+          link_domain: domainOf(url),
+          link_type: type
+        });
+      }
+      if (typeof clarity === 'function') {
+        clarity('set', 'last_click_section', section);
+        clarity('set', 'last_click_text', text);
+        clarity('set', 'last_click_type', type);
+        clarity('event', 'outbound_click');
+      }
+    }, true);
   })();
 </script>
 </body>
