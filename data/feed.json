@@ -7,47 +7,24 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-16T21:30:12+09:00",
-  "lastUpdated": "2026-12-16",
+  "generatedAt": "2026-12-17T08:41:38+09:00",
+  "lastUpdated": "2026-12-17",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
-    "trials": 29,
-    "events": 12,
+    "trials": 23,
+    "events": 8,
     "deals": 60,
-    "realEstate": 3
+    "realEstate": 5
   },
   "sections": [
     {
       "id": "trials",
       "name": "0원 체험단",
       "url": "https://conceptten10.github.io/#trials",
-      "count": 29,
+      "count": 23,
       "description": "11번가·SSG닷컴·롯데ON·무신사·퀘이사존 무료 체험단. 모집 인원·현재 경쟁률·마감일·리뷰/반납 조건 포함.",
-      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-16 15:40 확인 (오늘의 1픽은 퀘이사존 CWT NOVA-M 850W/750W 80PLUS 골드 ATX3.1 체험단 · 2명 모집에 25명 신청 = 약 12:1 · 12/17 23:59 마감 · 제품 반납 조건·택배비 착불·반납 확인 후 네이버페이 50,000원. 11번가·SSG·롯데ON·무신사·쿠팡은 09:35 점검값 유지)",
+      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-17 08:45 확인 (오늘의 1픽은 퀘이사존 CWT NOVA-M 850W/750W 80PLUS 골드 ATX3.1 체험단 · 2명 모집에 28명 신청 = 약 14:1 · 12/17 23:59 마감 · 제품 반납 조건·택배비 착불·반납 확인 후 네이버페이 50,000원. 12/16 마감된 테슬라 후리스·풀빅 샴푸·행운거북이 키캡·SWISSPSHOP 어댑터·농협양곡 균형미·퀘이사존 SUDOKOO 쿨링팬 6건은 정리. 무신사 2건은 보안 확인(Cloudflare)으로 이날 재확인 못 함)",
       "items": [
-        {
-          "title": "SUDOKOO MACH120 쿨링팬 3팩 (30mm 두께, 블랙)",
-          "platform": "퀘이사존",
-          "platformId": "qz",
-          "url": "https://quasarzone.com/bbs/qe_fieldt/views/360509",
-          "free": true,
-          "badges": [
-            "퀘이사존",
-            "0원 무료",
-            "D-DAY",
-            "3명 모집"
-          ],
-          "deadline": "D-DAY",
-          "recruitment": "3명 모집",
-          "provided": "MACH120 쿨링팬 3팩 · 12/10~12/16 23:59 · 발표 12/18 이후",
-          "applicants": 29,
-          "competitionRatio": 10,
-          "notes": [
-            "29명 신청 · 약 10:1 (12/16 09:30 기준) · 배송비 무료"
-          ],
-          "conditions": "댓글에 진행 계획 + 과거 필드테스트 이력 작성 후 '댓글+신청' · 사용기 12/31까지 메일 제출",
-          "featured": false
-        },
         {
           "title": "CWT NOVA-M 850W/750W 80PLUS 골드 ATX3.1 체험단",
           "platform": "퀘이사존",
@@ -57,16 +34,16 @@
           "badges": [
             "퀘이사존",
             "필드테스트 · 반납 조건",
-            "D-1",
+            "D-DAY",
             "2명 모집"
           ],
-          "deadline": "D-1",
+          "deadline": "D-DAY",
           "recruitment": "2명 모집",
           "provided": "NOVA-M 850W 1명 · NOVA-M 750W 1명 · 12/11~12/17 23:59 · 발표 12/18 이후",
-          "applicants": 25,
-          "competitionRatio": 12,
+          "applicants": 28,
+          "competitionRatio": 14,
           "notes": [
-            "25명 신청 · 약 12:1 (12/16 15:40 기준) · 택배비 착불"
+            "28명 신청 · 약 14:1 (12/17 08:40 기준) · 택배비 착불"
           ],
           "conditions": "댓글에 진행 계획 + 이력·필드테스트 포트폴리오 작성 후 '댓글+신청' · 테스트 후 제품 반납 · 반납 확인 시 네이버페이 50,000원",
           "featured": true
@@ -80,16 +57,16 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-5",
+            "D-4",
             "10명 모집"
           ],
-          "deadline": "D-5",
+          "deadline": "D-4",
           "recruitment": "10명 모집",
           "provided": "부사 꿀사과 2kg (2개 구매 시 4.5kg 발송 옵션) · 12/21 마감",
-          "applicants": 3197,
-          "competitionRatio": 320,
+          "applicants": 4170,
+          "competitionRatio": 417,
           "notes": [
-            "3,197명 신청 · 약 320:1 (12/16 09:35 기준)"
+            "4,170명 신청 · 약 417:1 (12/17 08:45 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -103,16 +80,16 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-5",
+            "D-4",
             "25명 모집"
           ],
-          "deadline": "D-5",
+          "deadline": "D-4",
           "recruitment": "25명 모집",
           "provided": "선스크린 50g · 무기자차·해양 선크림 · 12/21 마감",
-          "applicants": 2645,
-          "competitionRatio": 106,
+          "applicants": 3410,
+          "competitionRatio": 136,
           "notes": [
-            "2,645명 신청 · 약 106:1 (12/16 09:35 기준)"
+            "3,410명 신청 · 약 136:1 (12/17 08:45 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -126,16 +103,16 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-5",
+            "D-4",
             "25명 모집"
           ],
-          "deadline": "D-5",
+          "deadline": "D-4",
           "recruitment": "25명 모집",
           "provided": "핑크 톤업 선스크린 50g · SPF50 PA++++ · 12/21 마감",
-          "applicants": 2503,
-          "competitionRatio": 100,
+          "applicants": 3237,
+          "competitionRatio": 129,
           "notes": [
-            "2,503명 신청 · 약 100:1 (12/16 09:35 기준)"
+            "3,237명 신청 · 약 129:1 (12/17 08:45 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -149,16 +126,16 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-5",
+            "D-4",
             "3명 모집"
           ],
-          "deadline": "D-5",
+          "deadline": "D-4",
           "recruitment": "3명 모집",
           "provided": "로제떡볶이 소스 2kg · 12/21 마감",
-          "applicants": 2474,
-          "competitionRatio": 825,
+          "applicants": 3236,
+          "competitionRatio": null,
           "notes": [
-            "2,474명 신청 · 약 825:1 (12/16 09:35 기준)"
+            "3,236명 신청 · 약 1,079:1 (12/17 08:45 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -172,16 +149,16 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-5",
+            "D-4",
             "5명 모집"
           ],
-          "deadline": "D-5",
+          "deadline": "D-4",
           "recruitment": "5명 모집",
           "provided": "플리스 기모 비니모자 1개 · 12/21 마감",
-          "applicants": 2259,
-          "competitionRatio": 452,
+          "applicants": 2899,
+          "competitionRatio": 580,
           "notes": [
-            "2,259명 신청 · 약 452:1 (12/16 09:35 기준)"
+            "2,899명 신청 · 약 580:1 (12/17 08:45 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -195,16 +172,16 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-5",
+            "D-4",
             "5명 모집"
           ],
-          "deadline": "D-5",
+          "deadline": "D-4",
           "recruitment": "5명 모집",
           "provided": "맥세이프 투명 케이스 1개 · 12/21 마감",
-          "applicants": 917,
-          "competitionRatio": 183,
+          "applicants": 1202,
+          "competitionRatio": 240,
           "notes": [
-            "917명 신청 · 약 183:1 (12/16 09:35 기준)"
+            "1,202명 신청 · 약 240:1 (12/17 08:45 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -218,16 +195,16 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-4",
+            "D-3",
             "20명 모집"
           ],
-          "deadline": "D-4",
+          "deadline": "D-3",
           "recruitment": "20명 모집",
           "provided": "비타민C 20% 세럼 1병 (옵션 A-주름 미백 비타민C세럼) · 12/20 마감 · 발표 12/21",
-          "applicants": 3448,
-          "competitionRatio": 172,
+          "applicants": 3932,
+          "competitionRatio": 197,
           "notes": [
-            "3,448명 신청 · 약 172:1 (12/16 09:35 기준)"
+            "3,932명 신청 · 약 197:1 (12/17 08:45 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/24 · 리뷰 12/26~1/5",
           "featured": false
@@ -241,16 +218,16 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-4",
+            "D-3",
             "1명 모집"
           ],
-          "deadline": "D-4",
+          "deadline": "D-3",
           "recruitment": "1명 모집",
           "provided": "자석 거치형 구두주걱 63cm 블랙 · 12/20 마감 · 발표 12/21",
-          "applicants": 2839,
+          "applicants": 3232,
           "competitionRatio": null,
           "notes": [
-            "2,839명 신청 · 약 2,839:1 (12/16 09:35 기준)"
+            "3,232명 신청 · 약 3,232:1 (12/17 08:45 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/24 · 리뷰 12/26~1/5",
           "featured": false
@@ -264,16 +241,16 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-1",
+            "D-DAY",
             "100명 모집"
           ],
-          "deadline": "D-1",
+          "deadline": "D-DAY",
           "recruitment": "100명 모집",
           "provided": "질유래 유산균 30정 1개월분 (정가 37,500원·판매가 15,900원) · 12/17 마감 · 발표 12/18",
-          "applicants": 3604,
-          "competitionRatio": 36,
+          "applicants": 3948,
+          "competitionRatio": 39,
           "notes": [
-            "3,604명 신청 · 약 36:1 (12/16 09:35 기준)"
+            "3,948명 신청 · 약 39:1 (12/17 08:45 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/23 이내 · 리뷰 12/25~1/4",
           "featured": false
@@ -287,110 +264,18 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-1",
+            "D-DAY",
             "100명 모집"
           ],
-          "deadline": "D-1",
+          "deadline": "D-DAY",
           "recruitment": "100명 모집",
           "provided": "3개월분 180정 1병 (정가 39,000원·판매가 22,900원) · 12/17 마감 · 발표 12/18",
-          "applicants": 4224,
-          "competitionRatio": 42,
+          "applicants": 4623,
+          "competitionRatio": 46,
           "notes": [
-            "4,224명 신청 · 약 42:1 (12/16 09:35 기준)"
+            "4,623명 신청 · 약 46:1 (12/17 08:45 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/23 이내 · 리뷰 12/25~1/4",
-          "featured": false
-        },
-        {
-          "title": "테슬라 남녀공용 후리스 하프집업 YKF20",
-          "platform": "11번가",
-          "platformId": "11st",
-          "url": "https://m.11st.co.kr/trials/products/9753786519?epgPrdSeqs=65428",
-          "free": true,
-          "badges": [
-            "11번가",
-            "0원 무료",
-            "D-DAY",
-            "8명 모집"
-          ],
-          "deadline": "D-DAY",
-          "recruitment": "8명 모집",
-          "provided": "후리스 1장(옵션 8개 중 택1 · 판매가 22,800원) · 12/16 마감 · 발표 12/17",
-          "applicants": 5059,
-          "competitionRatio": 632,
-          "notes": [
-            "5,059명 신청 · 약 632:1 (12/16 09:35 기준)"
-          ],
-          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음",
-          "featured": false
-        },
-        {
-          "title": "풀빅바이오 풀빅산 설페이트프리 샴푸 500ml",
-          "platform": "11번가",
-          "platformId": "11st",
-          "url": "https://m.11st.co.kr/trials/products/9744390992?epgPrdSeqs=65437",
-          "free": true,
-          "badges": [
-            "11번가",
-            "0원 무료",
-            "D-DAY",
-            "10명 모집"
-          ],
-          "deadline": "D-DAY",
-          "recruitment": "10명 모집",
-          "provided": "샴푸 500ml · 12/16 마감 · 발표 12/17",
-          "applicants": 4453,
-          "competitionRatio": 445,
-          "notes": [
-            "4,453명 신청 · 약 445:1 (12/16 09:35 기준)"
-          ],
-          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음",
-          "featured": false
-        },
-        {
-          "title": "행운거북이 키캡 키링 LED 클리커 (랜덤거북이)",
-          "platform": "11번가",
-          "platformId": "11st",
-          "url": "https://m.11st.co.kr/trials/products/9450012286?epgPrdSeqs=65438",
-          "free": true,
-          "badges": [
-            "11번가",
-            "0원 무료",
-            "D-DAY",
-            "8명 모집"
-          ],
-          "deadline": "D-DAY",
-          "recruitment": "8명 모집",
-          "provided": "키캡 키링 1개 · 12/16 마감 · 발표 12/17",
-          "applicants": 3308,
-          "competitionRatio": 414,
-          "notes": [
-            "3,308명 신청 · 약 414:1 (12/16 09:35 기준)"
-          ],
-          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음",
-          "featured": false
-        },
-        {
-          "title": "SWISSPSHOP LD-PA4 250V 16A 플러그 어댑터",
-          "platform": "11번가",
-          "platformId": "11st",
-          "url": "https://m.11st.co.kr/trials/products/3006557272?epgPrdSeqs=65436",
-          "free": true,
-          "badges": [
-            "11번가",
-            "0원 무료",
-            "D-DAY",
-            "5명 모집"
-          ],
-          "deadline": "D-DAY",
-          "recruitment": "5명 모집",
-          "provided": "어댑터 1개(이탈리아·러시아·스위스·브라질) · 12/16 마감 · 발표 12/17",
-          "applicants": 2758,
-          "competitionRatio": 552,
-          "notes": [
-            "2,758명 신청 · 약 552:1 (12/16 09:35 기준)"
-          ],
-          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음",
           "featured": false
         },
         {
@@ -402,10 +287,10 @@
           "badges": [
             "SSG닷컴",
             "0원 무료",
-            "D-6",
+            "D-5",
             "25명 모집"
           ],
-          "deadline": "D-6",
+          "deadline": "D-5",
           "recruitment": "25명 모집",
           "provided": "올리브오일 2병(500ml)＋발사믹 콘디멘토 200ml 기프트박스 · 12/22 마감 · 발표 12/24",
           "applicants": 3014,
@@ -425,10 +310,10 @@
           "badges": [
             "SSG닷컴",
             "0원 무료",
-            "D-6",
+            "D-5",
             "50명 모집"
           ],
-          "deadline": "D-6",
+          "deadline": "D-5",
           "recruitment": "50명 모집",
           "provided": "레몬 올리브오일 500ml 1병 (정가 22,900원) · 12/22 마감 · 발표 12/24",
           "applicants": 1642,
@@ -448,10 +333,10 @@
           "badges": [
             "SSG닷컴",
             "0원 무료",
-            "D-6",
+            "D-5",
             "50명 모집"
           ],
-          "deadline": "D-6",
+          "deadline": "D-5",
           "recruitment": "50명 모집",
           "provided": "발사믹 콘디멘토 200ml 1병 (정가 22,900원) · 12/22 마감 · 발표 12/24",
           "applicants": 1617,
@@ -463,29 +348,6 @@
           "featured": false
         },
         {
-          "title": "농협양곡 균형미 2종 체험단 (백미가 있는 영양곡 4kg)",
-          "platform": "SSG닷컴",
-          "platformId": "ssg",
-          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024920&domainSiteNo=6005",
-          "free": true,
-          "badges": [
-            "SSG닷컴",
-            "0원 무료",
-            "D-DAY",
-            "200명 모집"
-          ],
-          "deadline": "D-DAY",
-          "recruitment": "200명 모집",
-          "provided": "균형미 4kg 또는 균형미(블랙) 4kg 중 택1 (판매가 21,980원) · 12/16 마감 · 발표 12/17",
-          "applicants": 1401,
-          "competitionRatio": null,
-          "notes": [
-            "일반·블랙 각 100명 모집 · 댓글 1,401건 응모 중 (12/14 12:25 기준) · 오늘 24:00 마감"
-          ],
-          "conditions": "샘플 선택 후 개인정보 제공 동의 · SSG 회원만(법인·간편가입 불가) · MY SSG 마이리뷰 필수 · 12/18부터 순차배송 (안내 이미지에는 500g으로 표기)",
-          "featured": false
-        },
-        {
           "title": "농심 닭다리너겟 양념치킨맛 신상품 체험단",
           "platform": "SSG닷컴",
           "platformId": "ssg",
@@ -494,10 +356,10 @@
           "badges": [
             "SSG닷컴",
             "0원 무료",
-            "D-4",
+            "D-3",
             "130g 1봉"
           ],
-          "deadline": "D-4",
+          "deadline": "D-3",
           "recruitment": null,
           "provided": "농심 닭다리너겟 양념치킨맛 130g 1봉 · 12/20 마감 · 발표 12/21",
           "applicants": 1840,
@@ -517,10 +379,10 @@
           "badges": [
             "SSG닷컴",
             "0원 무료",
-            "D-4",
+            "D-3",
             "10명 모집"
           ],
-          "deadline": "D-4",
+          "deadline": "D-3",
           "recruitment": "10명 모집",
           "provided": "넛디바 견과바 10명 · 12/20 마감 · 발표 12/21",
           "applicants": 730,
@@ -540,16 +402,16 @@
           "badges": [
             "롯데ON",
             "0원 무료",
-            "D-2",
+            "D-1",
             "2명 모집"
           ],
-          "deadline": "D-2",
+          "deadline": "D-1",
           "recruitment": "2명 모집",
           "provided": "시어링 배색 무스탕 (정가 516,600원) · 12/16~12/18 · 발표 12/21",
-          "applicants": 12,
-          "competitionRatio": 6,
+          "applicants": 81,
+          "competitionRatio": 40,
           "notes": [
-            "12명 신청 · 약 6:1 (12/16 09:20 기준)",
+            "81명 신청 · 약 40:1 (12/17 08:36 기준)",
             "롯데ON 크리에이터 회원만 응모 가능 · 5만원 초과 경품은 제세공과금 안내 별도 · 온라인 상품평"
           ],
           "conditions": "",
@@ -564,10 +426,10 @@
           "badges": [
             "롯데ON",
             "0원 무료",
-            "D-2",
+            "D-22",
             "4명 모집"
           ],
-          "deadline": "D-2",
+          "deadline": "D-22",
           "recruitment": "4명 모집",
           "provided": "헤어오일 75ml (정가 106,000원) · 12/16~01/08 · 발표 12/21",
           "applicants": 11,
@@ -588,10 +450,10 @@
           "badges": [
             "롯데ON",
             "0원 무료",
-            "D-4",
+            "D-3",
             "25명 모집"
           ],
-          "deadline": "D-4",
+          "deadline": "D-3",
           "recruitment": "25명 모집",
           "provided": "논나노 시어징크 선스크린 50g (24,000원) · 12/20 마감 · 발표 12/24",
           "applicants": 839,
@@ -611,10 +473,10 @@
           "badges": [
             "롯데ON",
             "0원 무료",
-            "D-4",
+            "D-3",
             "25명 모집"
           ],
-          "deadline": "D-4",
+          "deadline": "D-3",
           "recruitment": "25명 모집",
           "provided": "핑크 톤업 선스크린 50g (32,000원) · 12/20 마감 · 발표 12/23",
           "applicants": 823,
@@ -634,10 +496,10 @@
           "badges": [
             "롯데ON",
             "0원 무료",
-            "D-4",
+            "D-3",
             "30명 모집"
           ],
-          "deadline": "D-4",
+          "deadline": "D-3",
           "recruitment": "30명 모집",
           "provided": "머스크 미루아르 2ml 샘플 · 12/20 마감 · 발표 12/24",
           "applicants": 797,
@@ -657,10 +519,10 @@
           "badges": [
             "무신사",
             "0원 무료",
-            "D-1",
+            "D-DAY",
             "30명 모집"
           ],
-          "deadline": "D-1",
+          "deadline": "D-DAY",
           "recruitment": "30명 모집",
           "provided": "본품 1개(25,000원) · 12/17 마감 · 2,371명 신청",
           "applicants": 2371,
@@ -678,10 +540,10 @@
           "badges": [
             "무신사",
             "0원 무료",
-            "D-1",
+            "D-DAY",
             "10명 모집"
           ],
-          "deadline": "D-1",
+          "deadline": "D-DAY",
           "recruitment": "10명 모집",
           "provided": "본품 1개(20,000원) · 12/17 마감 · 1,916명 신청",
           "applicants": 1916,
@@ -696,7 +558,7 @@
       "id": "events",
       "name": "무료 경품",
       "url": "https://conceptten10.github.io/#events",
-      "count": 12,
+      "count": 8,
       "description": "공공기관·지자체·기업의 0원 응모 경품 이벤트. 경품·응모 기간·발표일·참여 방법 포함.",
       "items": [
         {
@@ -708,10 +570,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-3",
+            "D-2",
             "153명"
           ],
-          "deadline": "D-3",
+          "deadline": "D-2",
           "winnerCount": "153명",
           "prize": "갤럭시 워치9 BT 40mm 1명 · 에어팟 프로3 2명 · 네이버페이 5,000원 150명",
           "schedule": "응모 12/10~12/19 · 발표 12/28",
@@ -727,33 +589,14 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-1",
+            "D-DAY",
             "313명"
           ],
-          "deadline": "D-1",
+          "deadline": "D-DAY",
           "winnerCount": "313명",
           "prize": "맥북 네오 256GB 1명 · 에어팟 프로 3세대 2명 · 올리브영 3만원권 10명 · 메가커피 300명",
           "schedule": "응모 11/12~12/17 · 발표 12/18",
           "conditions": "객관식 1문항(정답 ① 에너지 정책소통센터) + 만족도 조사 · 구글 계정 필요",
-          "featured": false
-        },
-        {
-          "title": "링케 RINGKE 연말 구독자 이벤트 — 겨울 선물 5종 세트",
-          "category": "IT·가전",
-          "categoryId": "itev",
-          "url": "https://www.youtube.com/watch?v=lhWfhFPvHa4",
-          "free": true,
-          "badges": [
-            "경품 이벤트",
-            "0원 응모",
-            "D-DAY",
-            "30명"
-          ],
-          "deadline": "D-DAY",
-          "winnerCount": "30명",
-          "prize": "극세사 담요 · 네임택 펜 홀더 · 카드 홀더 · 푸퍼 핑거 스트랩 · 60W C to C 케이블",
-          "schedule": "응모 12/9~12/16 · 발표 12/21 · 발송 12/22부터",
-          "conditions": "링케 유튜브 구독 + 구글폼 Q&A 답변 · 유튜브 계정 필요",
           "featured": false
         },
         {
@@ -765,10 +608,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-4",
+            "D-3",
             "100명"
           ],
-          "deadline": "D-4",
+          "deadline": "D-3",
           "winnerCount": "100명",
           "prize": "이디야커피 딸기주스 L 기프티콘 100명 (정답자 중 추첨)",
           "schedule": "응모 12/4~12/20 (폼 응답 12/21 00:00까지) · 발표 2027-01-08 · 당첨 후 7일 내 회신",
@@ -784,10 +627,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-4",
+            "D-3",
             "1,000명"
           ],
-          "deadline": "D-4",
+          "deadline": "D-3",
           "winnerCount": "1,000명",
           "prize": "투썸플레이스 아메리카노 기프티콘 — 동작 한마디 500명 · 삼행시 500명",
           "schedule": "응모 12/1~12/20 23:30 · 대상 누구나 · 당첨 개별 문자",
@@ -803,52 +646,14 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-8",
+            "D-7",
             "200명"
           ],
-          "deadline": "D-8",
+          "deadline": "D-7",
           "winnerCount": "200명",
           "prize": "네이버페이 포인트 5,000원권 200명 (추첨)",
           "schedule": "응모 12/11~12/24 · 발표 12/30 경륜경정 공식 SNS",
           "conditions": "20문항 선택형 설문(3~5분) + 이름·연락처 · 로그인 불필요 · 1인 1회 · 개인정보 동의 안 하면 추첨 제외",
-          "featured": false
-        },
-        {
-          "title": "부산항만공사 '2026년 부산항 10대 성과' 대국민 투표",
-          "category": "공공·지자체",
-          "categoryId": "govev",
-          "url": "https://m.site.naver.com/2mstw",
-          "free": true,
-          "badges": [
-            "경품 이벤트",
-            "0원 응모",
-            "D-DAY",
-            "100명"
-          ],
-          "deadline": "D-DAY",
-          "winnerCount": "100명",
-          "prize": "커피 기프티콘 100명 (무작위 추첨)",
-          "schedule": "투표 12/7~12/16 · 경품 발송 12/21",
-          "conditions": "후보 15개 중 3개 선택 · 네이버폼에 이름·연락처만 입력",
-          "featured": false
-        },
-        {
-          "title": "인천 계양구 '함께 만드는 계양 관광' 설문·퀴즈 이벤트",
-          "category": "공공·지자체",
-          "categoryId": "govev",
-          "url": "https://form.naver.com/response/1zoq55zrvGV",
-          "free": true,
-          "badges": [
-            "경품 이벤트",
-            "0원 응모",
-            "D-DAY",
-            "300명"
-          ],
-          "deadline": "D-DAY",
-          "winnerCount": "300명",
-          "prize": "네이버페이 1만원권 100명(퀴즈 만점) · 투썸 아메리카노 200명",
-          "schedule": "응모 12/2~12/16 · 발표 12/21",
-          "conditions": "계양 관광 설문 + 관광 퀴즈 6문항 · 네이버폼(로그인 불필요)",
           "featured": false
         },
         {
@@ -860,10 +665,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-9",
+            "D-8",
             "15명"
           ],
-          "deadline": "D-9",
+          "deadline": "D-8",
           "winnerCount": "15명",
           "prize": "편의점 기프티콘 15명",
           "schedule": "응모 11/9~12/25 23:30 · 발표 12/31 17:00",
@@ -879,10 +684,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-15",
+            "D-14",
             "200명"
           ],
-          "deadline": "D-15",
+          "deadline": "D-14",
           "winnerCount": "200명",
           "prize": "장보기 상품권 1만원 5명 · 문화상품권 5천원 20명 · 편의점 2천원 175명",
           "schedule": "응모 12/7~12/31 · 발표 2027-01-08 (개별 안내)",
@@ -898,33 +703,14 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-19",
+            "D-18",
             "150명"
           ],
-          "deadline": "D-19",
+          "deadline": "D-18",
           "winnerCount": "150명",
           "prize": "부산 온기 꾸러미 (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 괄사)",
           "schedule": "응모 12/2~2027-01-04 · 발표 2027-01-07",
           "conditions": "겨울 특화페이지에서 가보고 싶은 장소와 이유 한 줄 · 배송지 입력",
-          "featured": false
-        },
-        {
-          "title": "여기어때 트립홀릭 시즌7 멤버 모집 (약 1,000명)",
-          "category": "쇼핑몰",
-          "categoryId": "shopev",
-          "url": "https://www.yeogi.com/event/6625",
-          "free": true,
-          "badges": [
-            "무료 참여",
-            "0원",
-            "D-15",
-            "1,000명"
-          ],
-          "deadline": "D-15",
-          "winnerCount": "1,000명",
-          "prize": "시즌별 여행 쿠폰팩 · 생월 포인트(연 최대 500만원 상당) · 추첨 77명 럭키 티켓(호텔 숙박권·식음권)",
-          "schedule": "모집 12/1~12/31 · 선발 2027-01-15 개별 LMS · 활동 2027-02-01~12-31",
-          "conditions": "여기어때 회원 가입 후 지원 · 숙소 후기·여행 콘텐츠 작성 활동",
           "featured": false
         }
       ]
@@ -2128,7 +1914,7 @@
       "id": "realestate",
       "name": "서울·경기 경매·재건축 정보",
       "url": "https://conceptten10.github.io/#realestate",
-      "count": 3,
+      "count": 5,
       "description": "서울·경기 아파트 경매(재건축·정비구역 포함) 후보 요약. 최저입찰가·시세 대비 안전마진·권리 위험·조사 시점 기준.",
       "disclaimer": "정보 제공용입니다. 수치는 조사 시점(스피드옥션 요약·네이버부동산 호가/실거래) 기준이며 등기부등본·매각물건명세서 원문 열람은 하지 않았습니다. 입찰·계약 판단과 책임은 본인에게 있습니다.",
       "items": [
@@ -2276,6 +2062,104 @@
           "warning": "토지거래허가 대상이고, 60평대 고가라 되팔 때 시간이 걸립니다. 실거주·보유 기간을 길게 잡을 때만 맞습니다.",
           "lat": 37.51305,
           "lng": 127.05463,
+          "sourceUrl": "https://www.courtauction.go.kr/"
+        },
+        {
+          "name": "의정부 가능동 가능역하우스토리리버블리스 101동 505호",
+          "shortName": "리버블리스",
+          "recommendation": "추천",
+          "address": "경기 의정부시 가능동 862 (평화로658번길 28-12)",
+          "case": "2026타경70705 · 의정부지법 임의경매",
+          "auctionDate": "12/29(화) 10:30 · 4차(3회 유찰)",
+          "appraisalText": "3억 8,600만",
+          "minBidManwon": 13240,
+          "marketPriceManwon": 24500,
+          "marketPriceLabel": "최저 호가",
+          "realPurchaseManwon": 13600,
+          "margin": "44",
+          "marginText": "1억 900만 44%",
+          "riskLevel": "단순",
+          "tags": [
+            "추천",
+            "신축",
+            "미분양"
+          ],
+          "redevelopmentZone": "",
+          "details": [
+            {
+              "label": "사건",
+              "text": "2026타경70705 의정부지법 · 임의경매"
+            },
+            {
+              "label": "매각기일",
+              "text": "12/29(화) 10:30 4차 · 3회 유찰"
+            },
+            {
+              "label": "실매입",
+              "text": "1억 3,600만 취득세 1.1%·명도 포함"
+            },
+            {
+              "label": "안전마진",
+              "text": "1억 900만 44%"
+            },
+            {
+              "label": "권리",
+              "text": "단순 임차인 없음 · 인수 권리 없음"
+            }
+          ],
+          "whyCheap": "2025년 준공 신축인데 3회 유찰로 감정가(3억 8,600만원)의 34%까지 내려왔습니다. 같은 54.99㎡ 최저 호가 2억 4,500만원, 같은 사건 2차(11/24) 낙찰가 2억 600~2억 6,000만원대와 비교하면 1억 넘게 벌어집니다.",
+          "warning": "미납관리비(공용)를 인수할 수 있습니다. 2026년 1월 전세 2억 5,000만원이 지금 매매 최저 호가와 비슷해 전세가율 100% 수준이라, 호가가 급매로 내려온 것인지 KB·네이버에서 재확인하세요. 같은 건물 5개 호실이 함께 진행되며 13층 1305호(최저 1억 3,514만원)가 층·가격 모두 유리합니다.",
+          "lat": 37.75136,
+          "lng": 127.04652,
+          "sourceUrl": "https://www.courtauction.go.kr/"
+        },
+        {
+          "name": "부천 심곡동 루트하임 601호",
+          "shortName": "루트하임",
+          "recommendation": "추천",
+          "address": "경기 부천시 원미구 심곡동 327-34",
+          "case": "2026타경85 · 부천지원 임의경매",
+          "auctionDate": "12/22(화) 10:00 · 3차(2회 유찰)",
+          "appraisalText": "4억 7,200만",
+          "minBidManwon": 23128,
+          "marketPriceManwon": 38000,
+          "marketPriceLabel": "실거래",
+          "realPurchaseManwon": 24200,
+          "margin": "36",
+          "marginText": "1억 3,800만 36%",
+          "riskLevel": "단순 추정",
+          "tags": [
+            "추천",
+            "기일임박",
+            "주상복합"
+          ],
+          "redevelopmentZone": "",
+          "details": [
+            {
+              "label": "사건",
+              "text": "2026타경85 부천지원 · 임의경매"
+            },
+            {
+              "label": "매각기일",
+              "text": "12/22(화) 10:00 3차 · 2회 유찰"
+            },
+            {
+              "label": "실매입",
+              "text": "2억 4,200만 취득세 3.5%·명도 포함"
+            },
+            {
+              "label": "안전마진",
+              "text": "1억 3,800만 36%"
+            },
+            {
+              "label": "권리",
+              "text": "단순 추정 목록 특수정보 태그 없음"
+            }
+          ],
+          "whyCheap": "감정가(4억 7,200만원)가 실거래(3억 8,000만~3억 9,120만원)보다 20% 이상 높게 잡혀 2회 유찰됐고, 3차 최저가는 시세의 61%입니다. KB 일반가 3억 6,400만원과 비교해도 1억 2,000만원 이상 차이입니다.",
+          "warning": "매각물건명세서의 임차인·점유자 상세를 아직 열람하지 못해 명도 필요 여부를 확인해야 합니다. 주상복합이라 보유 주택 수에 따라 취득세율이 달라지고(1.1~3.5%), 매매 호가가 없어 실거래를 기준가로 썼습니다. 입찰 5일 전입니다.",
+          "lat": 37.49065,
+          "lng": 126.77656,
           "sourceUrl": "https://www.courtauction.go.kr/"
         }
       ]
