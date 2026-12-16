@@ -449,7 +449,7 @@
   .re-links.small .re-link{padding:9px 10px}
   .re-links.small .re-link b{font-size:11px}
 
-  /* ===== 2026-12-16 🗺️ 경매 매물 인터랙티브 지도 (Leaflet + CARTO Voyager) ===== */
+  /* ===== 2026-12-16 🗺️ 경매 매물 인터랙티브 지도 (Leaflet + OpenStreetMap 타일) ===== */
   .re-map-card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;margin:14px 0 4px}
   .re-map-bar{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:8px}
   .re-map-chip,.re-map-reset{font-family:inherit;cursor:pointer;font-size:10.5px;font-weight:800;letter-spacing:-.02em;border-radius:999px;padding:6px 9px;line-height:1.2;white-space:nowrap}
@@ -3033,7 +3033,7 @@
 <!-- Leaflet 1.9.4 (API 키·도메인 제한 없음) -->
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="anonymous" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH"></script>
 <script>
-  /* ===== 2026-12-16: 🏠 부동산 정보 — 경매 매물 인터랙티브 지도 (Leaflet + CARTO Voyager) ===== */
+  /* ===== 2026-12-16: 🏠 부동산 정보 — 경매 매물 인터랙티브 지도 (Leaflet + OpenStreetMap 타일) ===== */
   (function () {
     'use strict';
     var sec = document.getElementById('realestate');
@@ -3041,8 +3041,8 @@
     if (!sec || !mapEl) return;
 
     var FALLBACK_SRC = 'https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js';
-    var TILE_URL = 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
-    var TILE_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>';
+    var TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+    var TILE_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
     var SEOUL_BOUNDS = [[37.44, 126.78], [37.70, 127.20]];
 
     var map = null;
@@ -3277,7 +3277,6 @@
       });
       map.attributionControl.setPrefix('');
       L.tileLayer(TILE_URL, {
-        subdomains: 'abcd',
         maxZoom: 19,
         attribution: TILE_ATTR
       }).addTo(map);
