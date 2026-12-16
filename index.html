@@ -341,6 +341,133 @@
   .more::after{content:"\25BE";font-size:11px;line-height:1;margin-top:1px;color:var(--muted)}
   .more.is-open::after{content:"\25B4"}
   .item.is-limit{display:none!important}
+
+  /* ===== 2026-12-16 🏠 부동산 정보 탭 (jaeview.com 구조 분석 기반) ===== */
+  .re-intro{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:14px}
+  .re-intro b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:6px}
+  .re-intro p{margin:0;font-size:12px;line-height:1.65;color:var(--sub);letter-spacing:-.01em}
+  .re-intro .meta{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px}
+  .re-tag{font-size:10.5px;font-weight:800;color:var(--sub);background:#f4f5f7;border-radius:999px;padding:3px 8px;letter-spacing:-.01em}
+  .re-tag.hot{background:#fff0ee;color:var(--red)}
+  .re-sub{display:flex;align-items:baseline;gap:8px;margin:24px 0 8px}
+  .re-sub h3{margin:0;font-size:14px;letter-spacing:-.02em;font-weight:800}
+  .re-sub .c{font-size:11px;font-weight:700;color:var(--muted);margin-left:auto}
+  .re-note{margin:0 0 10px;font-size:11px;line-height:1.55;color:var(--muted);letter-spacing:-.01em}
+
+  /* 매물 카드 */
+  .re-card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:14px;margin-bottom:10px}
+  .re-card .top{display:flex;align-items:flex-start;gap:8px}
+  .re-card .nm{flex:1 1 auto;min-width:0}
+  .re-card .nm b{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
+  .re-card .nm span{display:block;font-size:11px;color:var(--muted);margin-top:3px;letter-spacing:-.01em}
+  .re-badge{flex:0 0 auto;font-size:10.5px;font-weight:800;border-radius:8px;padding:4px 7px;letter-spacing:-.02em;white-space:nowrap}
+  .re-badge.safe{background:var(--mint-bg);color:var(--mint)}
+  .re-badge.warn{background:#fff5e6;color:#b4690e}
+  .re-badge.danger{background:#fdecea;color:#c0281a}
+  .re-price{display:flex;gap:6px;margin-top:11px;background:#f7f8fa;border-radius:12px;padding:9px 8px}
+  .re-price div{flex:1 1 0;min-width:0;text-align:center}
+  .re-price .k{display:block;font-size:10px;font-weight:700;color:var(--muted)}
+  .re-price .v{display:block;font-size:12px;font-weight:800;letter-spacing:-.02em;margin-top:2px;white-space:nowrap}
+  .re-price .v.hi{color:var(--red)}
+  .re-kv{display:flex;flex-direction:column;gap:5px;margin-top:10px}
+  .re-kv div{display:flex;align-items:baseline;gap:6px;font-size:11.5px;line-height:1.5}
+  .re-kv .k{flex:0 0 58px;color:var(--muted);font-weight:700}
+  .re-kv .v{flex:1 1 auto;font-weight:800;letter-spacing:-.01em;min-width:0}
+  .re-kv .v small{font-weight:600;color:var(--muted);font-size:10.5px;margin-left:3px}
+  .re-warn{margin-top:10px;background:#fffafa;border:1px solid #f6d9d3;border-radius:11px;padding:9px 10px}
+  .re-warn b{display:block;font-size:10.5px;font-weight:800;color:#c0281a;margin-bottom:3px}
+  .re-warn p{margin:0;font-size:11px;line-height:1.55;color:var(--sub);letter-spacing:-.01em}
+  .re-why{margin-top:8px;font-size:11px;line-height:1.55;color:var(--sub);letter-spacing:-.01em}
+  .re-why b{color:var(--ink)}
+  .re-cta2{display:flex;gap:6px;margin-top:11px}
+  .re-cta2 button,.re-cta2 a{flex:1 1 0;font-family:inherit;cursor:pointer;text-align:center;text-decoration:none;font-size:11.5px;font-weight:800;letter-spacing:-.02em;border-radius:10px;padding:9px 6px;box-shadow:var(--shadow)}
+  .re-cta2 button{border:1px solid var(--line);background:#fff;color:var(--sub)}
+  .re-cta2 button:active{background:#f7f8fa}
+  .re-cta2 a{border:1px solid var(--ink);background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center}
+
+  /* 계산기 */
+  .re-box{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:14px}
+  .re-modes{display:flex;gap:6px}
+  .re-mode{flex:1 1 0;font-family:inherit;cursor:pointer;font-size:12px;font-weight:800;letter-spacing:-.02em;border:1px solid var(--line);background:#fff;color:var(--sub);border-radius:11px;padding:9px 4px}
+  .re-mode.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .re-presets{display:flex;gap:5px;margin-top:9px;flex-wrap:wrap}
+  .re-preset{font-family:inherit;cursor:pointer;font-size:10.5px;font-weight:800;letter-spacing:-.01em;border:1px dashed #cfd4da;background:#fbfbfc;color:var(--sub);border-radius:999px;padding:4px 9px}
+  .re-preset:active{background:#f1f3f6}
+  .re-form{display:flex;flex-direction:column;gap:8px;margin-top:11px}
+  .re-row{display:flex;align-items:center;gap:8px}
+  .re-row>label{flex:1 1 auto;min-width:0;font-size:12px;font-weight:700;color:var(--sub);letter-spacing:-.01em}
+  .re-row>label small{display:block;font-weight:600;color:var(--muted);font-size:10px;margin-top:2px;line-height:1.35}
+  .re-in{flex:0 0 128px;display:flex;align-items:center;gap:3px;border:1px solid var(--line);border-radius:10px;background:#fbfbfc;padding:7px 9px}
+  .re-in input,.re-in select{flex:1 1 auto;min-width:0;width:100%;border:0;background:transparent;font-family:inherit;font-size:13px;font-weight:800;color:var(--ink);text-align:right;outline:none;-moz-appearance:textfield}
+  .re-in input::-webkit-outer-spin-button,.re-in input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+  .re-in select{text-align:right;font-size:12px;font-weight:800;cursor:pointer;direction:rtl}
+  .re-in span{flex:0 0 auto;font-size:10.5px;font-weight:700;color:var(--muted)}
+  .re-in:focus-within{border-color:#b9c0c8;background:#fff}
+  .re-out{margin-top:13px;border:1px solid var(--line);border-radius:14px;background:#fbfbfc;padding:12px}
+  .re-out .lead{display:flex;align-items:center;gap:8px;margin-bottom:9px}
+  .re-out .lead .k{font-size:11px;font-weight:800;color:var(--muted)}
+  .re-out .lead .g{margin-left:auto;font-size:10.5px;font-weight:800;border-radius:8px;padding:4px 8px;white-space:nowrap}
+  .re-out .big{font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.2}
+  .re-out .bigsub{font-size:11px;font-weight:700;color:var(--muted);margin-top:3px}
+  .re-duo{display:flex;gap:8px;margin-top:11px}
+  .re-duo div{flex:1 1 0;min-width:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 9px}
+  .re-duo .k{display:block;font-size:10px;font-weight:700;color:var(--muted)}
+  .re-duo .v{display:block;font-size:12.5px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+  .re-bars{display:flex;flex-direction:column;gap:7px;margin-top:11px}
+  .re-barrow{font-size:10px;font-weight:800;color:var(--muted);display:flex;justify-content:space-between;margin-bottom:3px}
+  .re-bar{position:relative;height:11px;border-radius:6px;background:#e9ecf0;overflow:hidden}
+  .re-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--ink);transition:width .18s ease}
+  .re-bar.b2 i{background:#98a1ab}
+  .re-tick{position:relative;height:14px;margin-top:2px}
+  .re-tick s{position:absolute;top:2px;bottom:2px;width:1px;background:#c0281a;text-decoration:none}
+  .re-tick s b{position:absolute;top:-1px;left:3px;font-size:9px;font-weight:800;color:#c0281a;white-space:nowrap}
+  .re-mini{margin-top:10px;display:flex;gap:6px}
+  .re-mini div{flex:1 1 0;min-width:0;text-align:center;font-size:10.5px;font-weight:700;color:var(--muted);border-radius:9px;background:#fff;border:1px solid var(--line);padding:6px 4px}
+  .re-mini div b{display:block;font-size:11.5px;font-weight:800;color:var(--ink);margin-top:2px}
+  .re-fine{margin:10px 0 0;font-size:10.5px;line-height:1.55;color:var(--muted);letter-spacing:-.01em}
+
+  /* 체크리스트 */
+  .re-check{display:flex;flex-direction:column;gap:6px}
+  .re-ck{display:flex;gap:9px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 11px;cursor:pointer;box-shadow:var(--shadow)}
+  .re-ck input{flex:0 0 auto;width:17px;height:17px;margin:1px 0 0;accent-color:var(--red)}
+  .re-ck .tx{flex:1 1 auto;min-width:0}
+  .re-ck .tx b{display:block;font-size:12px;font-weight:800;letter-spacing:-.01em;line-height:1.45}
+  .re-ck .tx small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);margin-top:2px;line-height:1.45}
+  .re-ck.on{border-color:#f5c4bd;background:#fffafa}
+  .re-res{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:#fff;padding:13px;box-shadow:var(--shadow)}
+  .re-res .hd{display:flex;align-items:center;gap:8px}
+  .re-res .hd b{font-size:13.5px;font-weight:800;letter-spacing:-.02em}
+  .re-res .desc{margin:8px 0 0;font-size:11.5px;line-height:1.6;color:var(--sub);letter-spacing:-.01em}
+  .re-res .th{margin:12px 0 5px;font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.02em;text-transform:uppercase}
+  .re-res ul{margin:0;padding:0 0 0 15px}
+  .re-res li{font-size:11.5px;line-height:1.6;color:var(--sub);margin-bottom:5px;letter-spacing:-.01em}
+  .re-res li b{color:var(--ink)}
+
+  /* 공공 링크 */
+  .re-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .re-link{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px;box-shadow:var(--shadow)}
+  .re-link:active{background:#fbfbfc}
+  .re-link b{display:block;font-size:12px;font-weight:800;letter-spacing:-.02em}
+  .re-link span{display:block;font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.45;letter-spacing:-.01em}
+  .re-link em{display:block;font-style:normal;font-size:9.5px;font-weight:800;color:var(--mint);margin-top:5px}
+  .re-links.small{margin-top:8px;grid-template-columns:1fr 1fr}
+  .re-links.small .re-link{padding:9px 10px}
+  .re-links.small .re-link b{font-size:11px}
+
+  /* 4번째 탭: 좁은 화면에서는 짧은 라벨로 바꾸고 카운트 배지는 유지 */
+  .mtab .lb.s{display:none}
+  @media (max-width:410px){
+    .mtab{padding:9px 4px;gap:3px}
+    .mtab .em{font-size:13px}
+    .mtab .lb{font-size:10px;letter-spacing:-.04em}
+    .mtab .lb.f{display:none}
+    .mtab .lb.s{display:inline}
+    .mtab .n{font-size:9.5px;padding:1px 3px}
+    .re-in{flex-basis:112px}
+  }
+  @media (max-width:345px){
+    .mtab .n{display:none}
+  }
 </style>
 
 <!-- Google Analytics 4 (GA4) -->
@@ -411,13 +538,16 @@
     <!-- ============ 상단 메인 탭 ============ -->
     <nav class="maintabs" id="mainTabs" role="tablist" aria-label="전체 분류">
       <button class="mtab on" type="button" role="tab" id="mtab-trials" aria-controls="trials" aria-selected="true" data-main="trials">
-        <span class="em">🎁</span><span class="lb">무료 체험단</span><span class="n" data-tabn="trials">29</span>
+        <span class="em">🎁</span><span class="lb f">무료 체험단</span><span class="lb s">체험단</span><span class="n" data-tabn="trials">29</span>
       </button>
       <button class="mtab" type="button" role="tab" id="mtab-events" aria-controls="events" aria-selected="false" data-main="events">
-        <span class="em">🎯</span><span class="lb">무료 경품</span><span class="n" data-tabn="events">9</span>
+        <span class="em">🎯</span><span class="lb f">무료 경품</span><span class="lb s">경품</span><span class="n" data-tabn="events">9</span>
       </button>
       <button class="mtab" type="button" role="tab" id="mtab-deals" aria-controls="coupang" aria-selected="false" data-main="deals">
-        <span class="em">🔥</span><span class="lb">쿠팡 특가</span><span class="n" data-tabn="deals">58</span>
+        <span class="em">🔥</span><span class="lb f">쿠팡 특가</span><span class="lb s">쿠팡</span><span class="n" data-tabn="deals">58</span>
+      </button>
+      <button class="mtab" type="button" role="tab" id="mtab-realestate" aria-controls="realestate" aria-selected="false" data-main="realestate">
+        <span class="em">🏠</span><span class="lb f">부동산 정보</span><span class="lb s">부동산</span><span class="n" data-tabn="realestate">3</span>
       </button>
     </nav>
 
@@ -1766,6 +1896,213 @@
       <p class="disclosure">이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.</p>
     </section>
 
+    <!-- ============ 섹션 4: 🏠 부동산 정보 (경매·재건축) ============ -->
+    <section id="realestate" class="pane" role="tabpanel" aria-labelledby="mtab-realestate" hidden>
+      <div class="sec-head">
+        <h2>🏠 부동산 정보</h2>
+        <span class="count">경매 · 재건축</span>
+      </div>
+      <p class="sec-note">서울 아파트 경매 알짜 물건과 실매입가·분담금 계산기 · 기준 2026-12-16</p>
+
+      <div class="re-intro">
+        <b>물건은 검증해서, 판단은 직접</b>
+        <p>① 사건번호·감정가·유찰·권리까지 확인한 매물 ② 최저입찰가로 실매입가와 안전마진 계산 ③ 내 물건이 단순·주의·위험인지 자가진단. 계산과 진단은 이 브라우저 안에서 돌아가서 느린 회선에서도 바로 됩니다.</p>
+        <div class="meta">
+          <span class="re-tag hot">입찰·결제는 직접</span>
+          <span class="re-tag">조사·검증만 대행</span>
+          <span class="re-tag">2026-12-16 조사분</span>
+        </div>
+      </div>
+
+      <div class="re-sub"><h3>① 알짜 매물 카드</h3><span class="c" id="reCount">3건</span></div>
+      <p class="re-note">권리·시세를 확인한 건만 올립니다 · 등기부·매각물건명세서 원문은 입찰 전 직접 열람하세요</p>
+
+      <!-- REALESTATE_START :: 새벽 경매 조사가 이 사이 카드만 교체합니다 -->
+      <article class="re-card" data-estate="1">
+        <div class="top">
+          <div class="nm"><b>관악구 신림동 동마아파트 1403호</b><span>전용 59.99㎡(18.15평) · 1995년 · 14/14층 · 서울대벤처타운역 도보 15분</span></div>
+          <span class="re-badge safe">추천</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">4억 7,100만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">3억 144만</span></div>
+          <div><span class="k">최저 호가</span><span class="v">4억 2,000만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2025타경104585 <small>서울중앙지법 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">12/22(화) 10:00 <small>3차 · 2회 유찰</small></span></div>
+          <div><span class="k">실매입</span><span class="v">3억 700만 <small>취득세·명도·미납분 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">1억 ~ 1억 1,300만 <small>24~27%</small></span></div>
+          <div><span class="k">권리</span><span class="v">단순~주의 <small>대항 임차인 없음 · 인수 권리 없음</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 4억 7,100만원이 2회 유찰로 64%(3억 144만원)까지 내려왔습니다. 2026-11-07 9층 실거래 4억 2,500만원, 최저 호가 4억 2,000만원(급매)과 비교하면 1억 넘게 벌어집니다.</p>
+        <div class="re-warn"><b>주의</b><p>미납관리비를 인수할 수 있고, 서울 아파트는 전역이 토지거래허가 대상입니다. 신림2재정비촉진구역(관리처분 인가 2021-04-29) 안이라 조합원 지위 양도에는 제한이 붙습니다.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="1">이 값으로 계산하기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
+      <article class="re-card" data-estate="2">
+        <div class="top">
+          <div class="nm"><b>서초구 서초동 루컴즈힐서리풀 101동 404호</b><span>전용 83.92㎡ · 2020년 준공 · 7층 중 4층 · 서초역 도보 23분</span></div>
+          <span class="re-badge warn">조건부</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">20억</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">12억 8,000만</span></div>
+          <div><span class="k">최저 호가</span><span class="v">18억 5,000만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2025타경104699 <small>서울중앙지법 · 강제경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">12/22(화) 10:00 <small>3차 · 2회 유찰</small></span></div>
+          <div><span class="k">실매입</span><span class="v">13억 2,800만 <small>취득세 3.5%·명도 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">5억 2,200만 <small>28%</small></span></div>
+          <div><span class="k">권리</span><span class="v">주의 <small>임차 보증금 8.5억은 전액배당으로 소멸</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 2020년 준공 신축인데 2회 유찰로 감정가의 64%입니다. 같은 단지 최저 호가 18억 5,000만원, 2023-03 79㎡ 실거래 15억원과 비교하면 5억 이상 차이입니다.</p>
+        <div class="re-warn"><b>주의</b><p>점유자가 채권자 본인이고 관련 민사소송(2024가합111546)이 계류 중이라 인도명령·강제집행을 각오해야 합니다. 명도비를 넉넉히 잡고 미납관리비를 확인하세요.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="2">이 값으로 계산하기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
+      <article class="re-card" data-estate="3">
+        <div class="top">
+          <div class="nm"><b>강남구 삼성동 삼성동포스코더샵 2002호</b><span>전용 199.20㎡(60.26평) · 2003년 · 22층 중 20층 · 봉은사역 도보 9분</span></div>
+          <span class="re-badge warn">조건부</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">53억 2,000만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">34억 480만</span></div>
+          <div><span class="k">동일타입 매물</span><span class="v">42억</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2025타경103751 <small>서울중앙지법 · 강제경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-06(수) 10:00 <small>3차 · 2회 유찰</small></span></div>
+          <div><span class="k">실매입</span><span class="v">35억 3,000만 <small>취득세 3.5%·명도 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">6억 7,000만 ~ 8억 8,600만 <small>16~20%</small></span></div>
+          <div><span class="k">권리</span><span class="v">단순 <small>임차인 없음 · 인수 권리 없음</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 60평대 단지가 2회 유찰로 감정가(53억 2,000만원)의 64%입니다. 인근 3개월 낙찰가율 83.71%·예상분석가 44억 1,560만원과 비교하면 8억 이상 차이가 납니다.</p>
+        <div class="re-warn"><b>주의</b><p>토지거래허가 대상이고, 60평대 고가라 되팔 때 시간이 걸립니다. 실거주·보유 기간을 길게 잡을 때만 맞습니다.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="3">이 값으로 계산하기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+      <!-- REALESTATE_END -->
+
+      <div class="re-sub"><h3>② 실매입가 · 분담금 계산기</h3><span class="c">입력 즉시 계산</span></div>
+      <p class="re-note">경매는 '실매입가·안전마진', 재건축은 '총투자금·예상 차익'으로 나눠 계산합니다</p>
+      <div class="re-box">
+        <div class="re-modes" role="tablist" aria-label="계산 모드">
+          <button class="re-mode on" type="button" role="tab" id="reModeAuction" data-re-mode="auction" aria-selected="true">경매 마진</button>
+          <button class="re-mode" type="button" role="tab" id="reModeRebuild" data-re-mode="rebuild" aria-selected="false">재건축 분담금</button>
+        </div>
+
+        <div id="rePanelAuction">
+          <div class="re-presets">
+            <button class="re-preset" type="button" data-preset="1">동마아파트 1403</button>
+            <button class="re-preset" type="button" data-preset="2">힐서리풀 404</button>
+            <button class="re-preset" type="button" data-preset="3">포스코더샵 2002</button>
+          </div>
+          <div class="re-form">
+            <div class="re-row"><label for="reBid">최저입찰가<small>만원 단위 · 예상 입찰가로 바꿔도 됩니다</small></label><div class="re-in"><input id="reBid" type="number" inputmode="numeric" step="1" min="0" value="30144"><span>만원</span></div></div>
+            <div class="re-row"><label for="reTax">취득세율<small>6억 이하 1.1% · 6~9억 2.2% · 9억 초과 3.5%</small></label><div class="re-in"><select id="reTax"><option value="1.1">1.1%</option><option value="2.2">2.2%</option><option value="3.5">3.5%</option><option value="8">8.0%</option></select></div></div>
+            <div class="re-row"><label for="reClean">명도 · 이사비<small>인도명령·강제집행 비용 포함</small></label><div class="re-in"><input id="reClean" type="number" inputmode="numeric" step="10" min="0" value="200"><span>만원</span></div></div>
+            <div class="re-row"><label for="reFee">미납관리비<small>매수인이 인수하는 금액만</small></label><div class="re-in"><input id="reFee" type="number" inputmode="numeric" step="10" min="0" value="300"><span>만원</span></div></div>
+            <div class="re-row"><label for="reMarket">현재 최저 호가<small>같은 단지·면적 급매 기준</small></label><div class="re-in"><input id="reMarket" type="number" inputmode="numeric" step="10" min="0" value="42000"><span>만원</span></div></div>
+          </div>
+          <div class="re-out">
+            <div class="lead"><span class="k">예상 실매입가</span><span class="re-badge g safe" id="reGrade">추천</span></div>
+            <div class="big" id="reTotal">3억 700만원</div>
+            <div class="bigsub" id="reTotalSub">최저입찰가 + 취득세 + 명도비</div>
+            <div class="re-duo">
+              <div><span class="k">시세 대비 절약</span><span class="v" id="reSave">1억 1,300만원</span></div>
+              <div><span class="k">안전마진율</span><span class="v" id="reMargin">26.9%</span></div>
+            </div>
+            <div class="re-bars">
+              <div>
+                <div class="re-barrow"><span>실매입가</span><span id="reBarA">73%</span></div>
+                <div class="re-bar"><i id="reBarAi" style="width:73%"></i></div>
+                <div class="re-tick" id="reTicks"><s style="left:85%"><b>15%</b></s><s style="left:90%"><b>10%</b></s></div>
+              </div>
+              <div><div class="re-barrow"><span>최저 호가</span><span>100%</span></div><div class="re-bar b2"><i style="width:100%"></i></div></div>
+            </div>
+            <p class="re-fine">등급 기준 — 시세 대비 안전마진 15% 이상 <b>추천</b>, 10~15% <b>보류</b>, 10% 미만 <b>비추</b>. 취득세는 지방교육세·농특세를 포함한 단순 가정이고, 실제 세율은 보유 주택 수와 면적에 따라 달라집니다.</p>
+          </div>
+        </div>
+
+        <div id="rePanelRebuild" hidden>
+          <div class="re-form">
+            <div class="re-row"><label for="reOld">종전자산 감정가<small>공시가격이 아니라 감정평가액</small></label><div class="re-in"><input id="reOld" type="number" inputmode="numeric" step="100" min="0" value="40000"><span>만원</span></div></div>
+            <div class="re-row"><label for="reRatio">비례율<small>관리처분계획 기준 · 모르면 100%</small></label><div class="re-in"><input id="reRatio" type="number" inputmode="decimal" step="0.1" value="100"><span>%</span></div></div>
+            <div class="re-row"><label for="reSale">조합원 분양가<small>받고 싶은 평형 기준</small></label><div class="re-in"><input id="reSale" type="number" inputmode="numeric" step="100" min="0" value="96200"><span>만원</span></div></div>
+            <div class="re-row"><label for="reBuy">매입가<small>프리미엄 포함 · 소유자는 감정가 그대로</small></label><div class="re-in"><input id="reBuy" type="number" inputmode="numeric" step="100" min="0" value="40000"><span>만원</span></div></div>
+            <div class="re-row"><label for="reFuture">준공 후 예상 시세<small>같은 입지 신축 같은 평형 실거래</small></label><div class="re-in"><input id="reFuture" type="number" inputmode="numeric" step="100" min="0" value="125000"><span>만원</span></div></div>
+            <div class="re-row"><label for="reEtc">기타 비용<small>이주비 이자·취득세·중도금</small></label><div class="re-in"><input id="reEtc" type="number" inputmode="numeric" step="100" min="0" value="0"><span>만원</span></div></div>
+          </div>
+          <div class="re-out">
+            <div class="lead"><span class="k">예상 차익</span><span class="re-badge g safe" id="rbGrade">양호</span></div>
+            <div class="big" id="rbProfit">2억 8,800만원</div>
+            <div class="bigsub" id="rbProfitSub">준공 후 예상 시세 − 총투자금</div>
+            <div class="re-duo">
+              <div><span class="k">총투자금</span><span class="v" id="rbTotal">9억 6,200만원</span></div>
+              <div><span class="k">수익률</span><span class="v" id="rbRate">29.9%</span></div>
+            </div>
+            <div class="re-kv" style="margin-top:11px">
+              <div><span class="k">권리가액</span><span class="v"><span id="rbRightV">4억원</span> <small>= 감정가 × 비례율</small></span></div>
+              <div><span class="k">추가부담금</span><span class="v"><span id="rbDuesV">5억 6,200만원</span> <small>= 분양가 − 권리가액</small></span></div>
+            </div>
+            <div class="re-mini">
+              <div><span id="rbL1">비례율 95%</span><b id="rbV1">—</b></div>
+              <div><span id="rbL2">비례율 100%</span><b id="rbV2">—</b></div>
+              <div><span id="rbL3">비례율 105%</span><b id="rbV3">—</b></div>
+            </div>
+            <p class="re-fine">권리가액 = 감정가 × 비례율 · 추가부담금 = 조합원분양가 − 권리가액 · 총투자금 = 매입가 + 추가부담금 + 기타. 비례율은 조합마다 다르고(서울 평균 90~105%) 확정 전에는 추정값입니다. 취득세·중도금 이자는 구역별로 달라 직접 넣어야 합니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="re-sub"><h3>③ 권리분석 · 재건축 지위 자가진단</h3><span class="c">체크하면 바로 판정</span></div>
+      <p class="re-note">해당되는 항목만 체크하세요 · 매각물건명세서와 등기부등본을 보면서 체크하면 정확합니다</p>
+      <div class="re-check" id="reCheckList">
+        <label class="re-ck"><input type="checkbox" data-re-w="3" data-re-key="prior"><span class="tx"><b>말소기준권리보다 앞선 등기·가압류가 있다</b><small>등기부 갑구에서 말소기준권리 이전 접수분 — 있으면 매수인이 그대로 인수합니다</small></span></label>
+        <label class="re-ck"><input type="checkbox" data-re-w="3" data-re-key="tenant"><span class="tx"><b>대항력 있는 임차인이 있다</b><small>전입신고 + 확정일자가 모두 말소기준권리 이전이면 보증금을 떠안습니다</small></span></label>
+        <label class="re-ck"><input type="checkbox" data-re-w="3" data-re-key="deposit"><span class="tx"><b>임차인 보증금을 인수해야 한다</b><small>매각물건명세서에 '매수인 인수'로 적힌 보증금이 있는 경우</small></span></label>
+        <label class="re-ck"><input type="checkbox" data-re-w="2" data-re-key="rebuild"><span class="tx"><b>재건축·재개발 조합설립인가 이후 물건이다</b><small>조합원 지위 양도 제한 · 금융기관 임의경매는 예외라는 판례가 있지만 확인이 필요합니다</small></span></label>
+        <label class="re-ck"><input type="checkbox" data-re-w="2" data-re-key="suit"><span class="tx"><b>점유자와 소송이 계류 중이거나 유치권·법정지상권이 주장된다</b><small>인도까지 몇 달~몇 년 걸릴 수 있어 자금 회전이 막힙니다</small></span></label>
+        <label class="re-ck"><input type="checkbox" data-re-w="1" data-re-key="land"><span class="tx"><b>토지거래허가구역이다</b><small>서울 아파트는 전역이 허가 대상('25.10.20~'26.12.31) · 허가 불허 시 매각대금만 돌려받고 낙찰이 풀립니다</small></span></label>
+        <label class="re-ck"><input type="checkbox" data-re-w="1" data-re-key="unpaid"><span class="tx"><b>미납관리비·체납 공과금이 있다</b><small>경매로 소멸하지 않고 매수인에게 넘어오는 항목입니다</small></span></label>
+        <label class="re-ck"><input type="checkbox" data-re-w="1" data-re-key="special"><span class="tx"><b>지분매각 · 대지권 미등기 · 위반건축물 · 공유물분할 중 하나다</b><small>단독으로 처분할 수 없거나 대출·보증이 어려운 유형입니다</small></span></label>
+      </div>
+      <div class="re-res">
+        <div class="hd"><b id="rcTitle">권리 난이도</b><span class="re-badge g safe" id="rcGrade">단순</span></div>
+        <p class="desc" id="rcDesc">해당 항목이 없습니다. 권리관계가 단순한 편이지만, 명세서 원문과 미납관리비·토지거래허가는 그대로 확인하세요.</p>
+        <div class="th">입찰 전 필수 확인</div>
+        <ul id="rcNotes"><li>매각물건명세서 · 현황조사서 · 등기부등본 원문 열람</li><li>잔금기일 전 점유이전(명도) 확인 후 잔금 지급</li><li>미납관리비 · 공과금 정산 주체를 계약서에 명시</li></ul>
+      </div>
+
+      <div class="re-sub"><h3>④ 공공 정보 바로가기</h3><span class="c">원문 확인용</span></div>
+      <p class="re-note">카드의 숫자는 모두 여기서 교차 확인할 수 있는 원문이 있습니다</p>
+      <div class="re-links">
+        <a class="re-link" href="https://cleanup.seoul.go.kr/" target="_blank" rel="noopener"><b>서울시 정비사업 정보몽땅</b><span>구역 단계·조합 공지·총회 자료</span><em>재건축 필수</em></a>
+        <a class="re-link" href="https://www.courtauction.go.kr/" target="_blank" rel="noopener"><b>대법원 경매정보</b><span>매각공고·물건명세서·기일</span><em>경매 필수</em></a>
+        <a class="re-link" href="https://rt.molit.go.kr/" target="_blank" rel="noopener"><b>국토부 실거래가</b><span>아파트·연립 실거래로 시세 검증</span><em>시세 검증</em></a>
+        <a class="re-link" href="https://www.eum.go.kr/" target="_blank" rel="noopener"><b>토지이음</b><span>용도지역·토지이용계획·고시</span><em>규제 확인</em></a>
+        <a class="re-link" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%8F%84%EC%8B%9C%EB%B0%8F%EC%A3%BC%EA%B1%B0%ED%99%98%EA%B2%BD%EC%A0%95%EB%B9%84%EB%B2%95" target="_blank" rel="noopener"><b>법제처 도시정비법</b><span>조합원 지위양도·비례율 근거</span><em>법령 원문</em></a>
+        <a class="re-link" href="https://data.seoul.go.kr/" target="_blank" rel="noopener"><b>서울 열린데이터광장</b><span>정비사업 추진현황 원본 데이터</span><em>데이터</em></a>
+      </div>
+      <div class="re-links small">
+        <a class="re-link" href="https://urban.seoul.go.kr/view/new/main.html" target="_blank" rel="noopener"><b>서울도시공간포털</b><span>고시·공고 교차 조회</span></a>
+        <a class="re-link" href="https://www.reb.or.kr/" target="_blank" rel="noopener"><b>부동산원 청약홈</b><span>분양가·청약 경쟁률</span></a>
+      </div>
+
+      <p class="re-fine" style="margin-top:14px">※ 이 탭은 정보 제공용입니다. 매물 수치는 2026-12-16 조사 시점(스피드옥션 요약 · 네이버부동산 호가/실거래) 기준이고, 등기부등본·매각물건명세서 원문 열람은 하지 않았습니다. 입찰·계약 판단과 책임은 본인에게 있습니다.</p>
+    </section>
+
     </div><!-- /panes -->
 
     <!-- ============ 이렇게 골라요 (정적 섹션) ============ -->
@@ -1846,8 +2183,8 @@
   (function () {
     'use strict';
     var LIMIT = 9;
-    var PANE = { trials: 'trials', events: 'events', deals: 'coupang' };
-    var HASH = { '#deals': 'deals', '#coupang': 'deals', '#events': 'events', '#trials': 'trials' };
+    var PANE = { trials: 'trials', events: 'events', deals: 'coupang', realestate: 'realestate' };
+    var HASH = { '#deals': 'deals', '#coupang': 'deals', '#events': 'events', '#trials': 'trials', '#realestate': 'realestate', '#estate': 'realestate' };
 
     function qs(sel, root) { return (root || document).querySelector(sel); }
     function qsa(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
@@ -2110,8 +2447,8 @@
     function refreshCounts(trials, events, deals) {
       var counts = { trials: trials.cards.length, events: events.cards.length, deals: deals.cards.length };
       qsa('.mtab').forEach(function (b) {
-        var s = qs('.n', b);
-        if (s) s.textContent = counts[b.getAttribute('data-main')];
+        var s = qs('.n', b), v = counts[b.getAttribute('data-main')];
+        if (s && v != null) s.textContent = v;
       });
       [['trials', trials.cards.length], ['events', events.cards.length], ['coupang', deals.cards.length]].forEach(function (pair) {
         var el = qs('#' + pair[0] + ' .sec-head .count');
@@ -2389,6 +2726,231 @@
         clarity('event', 'outbound_click');
       }
     }, true);
+  })();
+</script>
+
+<script>
+  /* ===== 2026-12-16: 🏠 부동산 정보 — 경매 마진·재건축 분담금 계산기 / 권리분석 자가진단 ===== */
+  (function () {
+    'use strict';
+    function $(s, r) { return (r || document).querySelector(s); }
+    function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+    function el(id) { return document.getElementById(id); }
+    function num(id) {
+      var e = el(id);
+      if (!e) return 0;
+      var v = parseFloat(String(e.value).replace(/[^0-9.\-]/g, ''));
+      return isFinite(v) ? v : 0;
+    }
+    function put(id, v) { var e = el(id); if (e) e.textContent = v; }
+    function won(man) {
+      if (!isFinite(man)) return '—';
+      var n = Math.round(man), sign = n < 0 ? '-' : '';
+      n = Math.abs(n);
+      if (n < 10000) return sign + n.toLocaleString('ko-KR') + '만원';
+      var eok = Math.floor(n / 10000), rest = n % 10000;
+      return sign + eok + '억' + (rest ? ' ' + rest.toLocaleString('ko-KR') + '만원' : '원');
+    }
+    function grade(id, txt, cls) {
+      var g = el(id);
+      if (!g) return;
+      g.className = 're-badge g ' + cls;
+      g.textContent = txt;
+    }
+
+    /* 원문 확인 없이도 바로 푸는 매물 기본값 (경매 리포트 3건) */
+    var PRESETS = {
+      '1': { bid: 30144, tax: '1.1', clean: 200, fee: 300, market: 42000, label: '동마아파트' },
+      '2': { bid: 128000, tax: '3.5', clean: 300, fee: 0, market: 185000, label: '힐서리풀' },
+      '3': { bid: 340480, tax: '3.5', clean: 500, fee: 0, market: 420000, label: '포스코더샵' }
+    };
+
+    /* ---------- 경매 마진 ---------- */
+    function calcAuction() {
+      var bid = num('reBid');
+      var ts = el('reTax');
+      var rate = ts ? (parseFloat(ts.value) || 0) : 0;
+      var clean = num('reClean'), fee = num('reFee'), mkt = num('reMarket');
+      var tax = bid * rate / 100;
+      var total = bid + tax + clean + fee;
+      var save = mkt - total;
+      var margin = mkt > 0 ? (save / mkt) * 100 : 0;
+
+      var g = '비추', cls = 'danger';
+      if (mkt <= 0) { g = '시세 입력'; cls = 'warn'; }
+      else if (margin >= 15) { g = '추천'; cls = 'safe'; }
+      else if (margin >= 10) { g = '보류'; cls = 'warn'; }
+
+      put('reTotal', won(total));
+      var sub = '최저입찰가 ' + won(bid) + ' + 취득세 ' + won(tax);
+      if (clean) sub += ' + 명도 ' + won(clean);
+      if (fee) sub += ' + 미납관리 ' + won(fee);
+      put('reTotalSub', sub);
+      put('reSave', won(save));
+      put('reMargin', mkt > 0 ? margin.toFixed(1) + '%' : '—');
+      grade('reGrade', g, cls);
+
+      var w = mkt > 0 ? Math.max(0, Math.min(100, (total / mkt) * 100)) : 0;
+      var bar = el('reBarAi');
+      if (bar) bar.style.width = w + '%';
+      put('reBarA', mkt > 0 ? w.toFixed(0) + '%' : '—');
+      var sv = el('reSave');
+      if (sv) sv.style.color = save < 0 ? '#c0281a' : '';
+      var tt = el('reTotal');
+      if (tt) tt.style.color = save < 0 ? '#c0281a' : '';
+    }
+
+    /* ---------- 재건축 분담금 ---------- */
+    function calcRebuild() {
+      var oldV = num('reOld'), ratio = num('reRatio'), sale = num('reSale');
+      var buy = num('reBuy'), future = num('reFuture'), etc = num('reEtc');
+      var right = oldV * ratio / 100;
+      var dues = sale - right;
+      var total = buy + dues + etc;
+      var profit = future - total;
+      var rate = total > 0 ? (profit / total) * 100 : 0;
+
+      put('rbRightV', won(right));
+      put('rbDuesV', won(dues));
+      put('rbTotal', won(total));
+      put('rbProfit', won(profit));
+      put('rbRate', total > 0 ? rate.toFixed(1) + '%' : '—');
+
+      var g = '역마진', cls = 'danger';
+      if (profit > 0 && rate >= 20) { g = '양호'; cls = 'safe'; }
+      else if (profit > 0) { g = '보통'; cls = 'warn'; }
+      grade('rbGrade', g, cls);
+
+      [-5, 0, 5].forEach(function (d, i) {
+        var r = ratio + d;
+        put('rbL' + (i + 1), '비례율 ' + (Math.round(r * 10) / 10) + '%');
+        put('rbV' + (i + 1), won(sale - oldV * r / 100));
+      });
+
+      var pf = el('rbProfit');
+      if (pf) pf.style.color = profit < 0 ? '#c0281a' : '';
+      var dq = el('rbDuesV');
+      if (dq) dq.style.color = dues < 0 ? 'var(--mint)' : '';
+    }
+
+    /* ---------- 권리분석 자가진단 ---------- */
+    var NOTES = {
+      prior: '말소기준권리보다 앞선 등기·가압류는 그대로 인수됩니다. 등기부 갑구와 배당요구 내역을 대조하고 인수 금액을 입찰가에서 빼고 계산하세요.',
+      tenant: '대항력 있는 임차인은 보증금을 인수합니다. 전입·확정일자·배당 여부를 확인하고, 배당받지 못하는 금액까지 계산해야 합니다.',
+      deposit: '인수 보증금은 즉시 현금으로 나가는 돈입니다. 점유자와 반환·명도 협의를 먼저 하고, 인도명령 기간(3~8개월)을 자금 계획에 넣으세요.',
+      rebuild: '조합설립인가 이후에는 조합원 지위 양도가 원칙적으로 제한됩니다. 금융기관 임의경매 등 예외에 해당하는지 조합·구청에 확인하고, 미동의·추가분담금 부과 가능성도 함께 보세요.',
+      suit: '소송이 붙으면 명도까지 수개월~수년이 걸립니다. 사건번호와 쟁점을 확인하고, 유치권은 성립 요건(점유·견련성)부터 다투게 됩니다.',
+      land: '토지거래허가를 못 받으면 낙찰이 취소되고 매각대금만 돌려받습니다. 허가 기준(실거주·보유기간)을 미리 확인하고 낙찰 전 허가 가능성을 문의하세요.',
+      unpaid: '미납관리비·체납 공과금은 경매로 소멸하지 않습니다. 관리사무소에 연체 내역을 요청해 금액을 확정하고 입찰가에 넣으세요.',
+      special: '지분매각은 단독 처분이 안 되고, 대지권 미등기는 대출이 어렵고, 위반건축물은 이행강제금이 붙습니다. 공유물분할은 소송으로 이어집니다.'
+    };
+    var BASE = [
+      '매각물건명세서 · 현황조사서 · 등기부등본 원문 열람',
+      '잔금기일 전 점유이전(명도) 확인 후 잔금 지급',
+      '미납관리비 · 공과금 정산 주체를 계약서에 명시',
+      '낙찰 후 인도명령 · 배당기일 일정 미리 확인'
+    ];
+
+    function calcCheck() {
+      var score = 0, keys = [];
+      $$('#reCheckList input[type="checkbox"]').forEach(function (c) {
+        var row = c.closest('.re-ck');
+        if (row) row.classList.toggle('on', c.checked);
+        if (!c.checked) return;
+        score += parseInt(c.getAttribute('data-re-w'), 10) || 1;
+        keys.push(c.getAttribute('data-re-key'));
+      });
+
+      var g = '단순', cls = 'safe';
+      var desc = '해당 항목이 없습니다. 권리관계가 단순한 편이지만, 명세서 원문과 미납관리비·토지거래허가는 그대로 확인하세요.';
+      if (score >= 3) {
+        g = '위험'; cls = 'danger';
+        desc = '돈이 나가는 권리나 분쟁이 붙은 물건입니다. 인수 금액과 명도 기간을 입찰가에 넣고, 진행하려면 변호사·법무사 검토를 먼저 받으세요.';
+      } else if (score >= 1) {
+        g = '주의'; cls = 'warn';
+        desc = '확인이 필요한 권리가 있습니다. 아래 항목을 원문으로 확인하고 비용을 입찰가에 반영하세요.';
+      }
+      grade('rcGrade', g, cls);
+      put('rcTitle', score ? '권리 난이도 · ' + score + '점' : '권리 난이도');
+      put('rcDesc', desc);
+
+      var out = BASE.map(function (t) { return t; });
+      keys.forEach(function (k) { if (NOTES[k]) out.push(NOTES[k]); });
+      var ul = el('rcNotes');
+      if (!ul) return;
+      ul.innerHTML = '';
+      out.slice(0, 9).forEach(function (t) {
+        var li = document.createElement('li');
+        li.textContent = t;
+        ul.appendChild(li);
+      });
+    }
+
+    /* ---------- 모드 전환 · 프리셋 ---------- */
+    function setMode(m) {
+      $$('[data-re-mode]').forEach(function (x) {
+        var on = x.getAttribute('data-re-mode') === m;
+        x.classList.toggle('on', on);
+        x.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      var pa = el('rePanelAuction'), pr = el('rePanelRebuild');
+      if (pa) pa.hidden = m !== 'auction';
+      if (pr) pr.hidden = m !== 'rebuild';
+    }
+
+    function applyPreset(k) {
+      var p = PRESETS[k];
+      if (!p) return;
+      var b = el('reBid'); if (b) b.value = p.bid;
+      var t = el('reTax'); if (t) t.value = p.tax;
+      var c = el('reClean'); if (c) c.value = p.clean;
+      var f = el('reFee'); if (f) f.value = p.fee;
+      var m = el('reMarket'); if (m) m.value = p.market;
+      setMode('auction');
+      calcAuction();
+      var anchor = $('#realestate .re-box');
+      if (anchor && anchor.scrollIntoView) anchor.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      $$('.re-preset').forEach(function (x) {
+        if (x.getAttribute('data-preset') !== k) return;
+        if (x._orig == null) x._orig = x.textContent;
+        x.textContent = '✓ ' + p.label + ' 값 넣음';
+        setTimeout(function () { x.textContent = x._orig; }, 1600);
+      });
+    }
+
+    /* ---------- 초기화 ---------- */
+    $$('[data-re-mode]').forEach(function (b) {
+      b.addEventListener('click', function () { setMode(b.getAttribute('data-re-mode')); });
+    });
+    document.addEventListener('click', function (e) {
+      var t = e.target && e.target.closest ? e.target.closest('[data-preset]') : null;
+      if (!t) return;
+      e.preventDefault();
+      applyPreset(t.getAttribute('data-preset'));
+    });
+
+    ['reBid', 'reTax', 'reClean', 'reFee', 'reMarket'].forEach(function (id) {
+      var e = el(id); if (!e) return;
+      e.addEventListener('input', calcAuction);
+      e.addEventListener('change', calcAuction);
+    });
+    ['reOld', 'reRatio', 'reSale', 'reBuy', 'reFuture', 'reEtc'].forEach(function (id) {
+      var e = el(id); if (!e) return;
+      e.addEventListener('input', calcRebuild);
+      e.addEventListener('change', calcRebuild);
+    });
+    $$('#reCheckList input').forEach(function (c) { c.addEventListener('change', calcCheck); });
+
+    var cnt = $$('#realestate [data-estate]').length;
+    if (cnt) {
+      put('reCount', cnt + '건');
+      var tn = $('[data-tabn="realestate"]');
+      if (tn) tn.textContent = cnt;
+    }
+
+    calcAuction();
+    calcRebuild();
+    calcCheck();
   })();
 </script>
 </body>
