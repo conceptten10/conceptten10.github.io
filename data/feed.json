@@ -7,12 +7,12 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-16T18:42:20+09:00",
+  "generatedAt": "2026-12-16T21:30:12+09:00",
   "lastUpdated": "2026-12-16",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
     "trials": 29,
-    "events": 9,
+    "events": 12,
     "deals": 60,
     "realEstate": 3
   },
@@ -696,7 +696,7 @@
       "id": "events",
       "name": "무료 경품",
       "url": "https://conceptten10.github.io/#events",
-      "count": 9,
+      "count": 12,
       "description": "공공기관·지자체·기업의 0원 응모 경품 이벤트. 경품·응모 기간·발표일·참여 방법 포함.",
       "items": [
         {
@@ -716,7 +716,7 @@
           "prize": "갤럭시 워치9 BT 40mm 1명 · 에어팟 프로3 2명 · 네이버페이 5,000원 150명",
           "schedule": "응모 12/10~12/19 · 발표 12/28",
           "conditions": "인스타그램 @wagework_keis 팔로우 + 게시물에 정답 댓글(정답 '로봇공학기술자') + 캡처 2장을 이 폼에 제출",
-          "featured": true
+          "featured": false
         },
         {
           "title": "에너지정책소통센터·E2U 퀴즈 이벤트 — 맥북 네오 256GB",
@@ -754,6 +754,63 @@
           "prize": "극세사 담요 · 네임택 펜 홀더 · 카드 홀더 · 푸퍼 핑거 스트랩 · 60W C to C 케이블",
           "schedule": "응모 12/9~12/16 · 발표 12/21 · 발송 12/22부터",
           "conditions": "링케 유튜브 구독 + 구글폼 Q&A 답변 · 유튜브 계정 필요",
+          "featured": false
+        },
+        {
+          "title": "하나자산운용 1Q 200커버드콜액티브 ETF 신규 상장 퀴즈",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://form.naver.com/response/BHYVR6InSQX",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-4",
+            "100명"
+          ],
+          "deadline": "D-4",
+          "winnerCount": "100명",
+          "prize": "이디야커피 딸기주스 L 기프티콘 100명 (정답자 중 추첨)",
+          "schedule": "응모 12/4~12/20 (폼 응답 12/21 00:00까지) · 발표 2027-01-08 · 당첨 후 7일 내 회신",
+          "conditions": "초성 퀴즈 2문항(정답 '주도산업'·'주주환원') + 이름·연락처 · 로그인 불필요 · 두 칸 다 맞혀야 인정",
+          "featured": true
+        },
+        {
+          "title": "서울 중구청 '순신의 동작에 한마디' (충무로프렌즈 출시 기념)",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://form.naver.com/response/1LECB8YvJHR",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-4",
+            "1,000명"
+          ],
+          "deadline": "D-4",
+          "winnerCount": "1,000명",
+          "prize": "투썸플레이스 아메리카노 기프티콘 — 동작 한마디 500명 · 삼행시 500명",
+          "schedule": "응모 12/1~12/20 23:30 · 대상 누구나 · 당첨 개별 문자",
+          "conditions": "동작 6개 중 하나 고르고 말풍선 대사 한 줄 + 이름·연락처 · 로그인 불필요 · 삼행시는 폼 따로",
+          "featured": false
+        },
+        {
+          "title": "국민체육진흥공단 경륜경정 '2026 브랜드 공감도 조사'",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://form.naver.com/response/JrXZLp8092S",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-8",
+            "200명"
+          ],
+          "deadline": "D-8",
+          "winnerCount": "200명",
+          "prize": "네이버페이 포인트 5,000원권 200명 (추첨)",
+          "schedule": "응모 12/11~12/24 · 발표 12/30 경륜경정 공식 SNS",
+          "conditions": "20문항 선택형 설문(3~5분) + 이름·연락처 · 로그인 불필요 · 1인 1회 · 개인정보 동의 안 하면 추첨 제외",
           "featured": false
         },
         {
@@ -841,10 +898,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-21",
+            "D-19",
             "150명"
           ],
-          "deadline": "D-21",
+          "deadline": "D-19",
           "winnerCount": "150명",
           "prize": "부산 온기 꾸러미 (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 괄사)",
           "schedule": "응모 12/2~2027-01-04 · 발표 2027-01-07",
@@ -860,10 +917,10 @@
           "badges": [
             "무료 참여",
             "0원",
-            "D-17",
+            "D-15",
             "1,000명"
           ],
-          "deadline": "D-17",
+          "deadline": "D-15",
           "winnerCount": "1,000명",
           "prize": "시즌별 여행 쿠폰팩 · 생월 포인트(연 최대 500만원 상당) · 추첨 77명 럭키 티켓(호텔 숙박권·식음권)",
           "schedule": "모집 12/1~12/31 · 선발 2027-01-15 개별 LMS · 활동 2027-02-01~12-31",
