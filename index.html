@@ -10,9 +10,13 @@
 <meta property="og:url" content="https://conceptten10.github.io/">
 <meta property="og:title" content="알짜 체험단 &amp; 쿠팡 특가 모음">
 <meta property="og:description" content="플랫폼별 0원 무료 체험단 + 무료 경품 이벤트 + 쿠팡 특가·트렌드 인기템. 매일 오전 10시 업데이트 (@concept_ten10)">
-<meta property="og:image" content="https://conceptten10.github.io/assets/img/11st-9785253397.jpg">
+<meta property="og:image" content="https://conceptten10.github.io/assets/img/og-conceptten10.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="0원 체험단 · 무료 경품 · 쿠팡 특가 모음 (@concept_ten10)">
+<meta name="twitter:image" content="https://conceptten10.github.io/assets/img/og-conceptten10.jpg">
 <link rel="canonical" href="https://conceptten10.github.io/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
 <style>
   *{box-sizing:border-box}
@@ -278,6 +282,88 @@
     display:inline-flex;align-items:center;justify-content:center;gap:6px;box-shadow:var(--shadow);
   }
   .sharebar button:active{background:#f7f8fa}
+
+  /* ===== 2026-12-16 구조 리뉴얼: 핵심 픽 · 메인 탭 · 정렬 · 더보기 ===== */
+  [hidden]{display:none!important}
+
+  /* 오늘의 핵심 픽 */
+  .picks{margin-top:20px}
+  .picks .sec-head{margin-bottom:2px}
+  .picks .sec-note{margin:2px 0 10px}
+  .hlrow{
+    display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;
+    margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none;
+  }
+  .hlrow::-webkit-scrollbar{display:none}
+  .hl{
+    flex:0 0 62%;max-width:228px;scroll-snap-align:start;text-decoration:none;color:inherit;
+    background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;overflow:hidden;
+  }
+  .hl:active{background:#fbfbfc}
+  .hl-top{position:relative;display:block}
+  .hl .thumb{width:100%;height:94px;flex:0 0 auto;border-radius:0;border:0;object-fit:contain;padding:2px}
+  .hl img.thumb{background:#f4f5f7}
+  .hl .thumb.ev{font-size:15px;line-height:1.2;padding:6px}
+  .hl-tag{
+    position:absolute;top:8px;left:8px;background:var(--red);color:#fff;font-size:10px;font-weight:800;
+    letter-spacing:-.01em;padding:3px 7px;border-radius:200px;box-shadow:0 2px 6px rgba(0,0,0,.18);
+  }
+  .hl-body{display:flex;flex-direction:column;gap:4px;padding:9px 11px 11px;flex:1}
+  .hl-title{
+    font-size:12.5px;font-weight:800;line-height:1.35;letter-spacing:-.02em;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:34px;
+  }
+  .hl-foot{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;margin-top:auto}
+  .hl-pct{color:var(--red);font-weight:800;font-size:14px;letter-spacing:-.02em}
+  .hl-price{font-weight:800;font-size:12.5px}
+  .hl-dday{color:var(--red);font-weight:800;font-size:11px;background:#fff0ee;border-radius:6px;padding:2px 6px}
+  .hl-sub{font-size:10.5px;color:var(--muted);font-weight:700}
+
+  /* 상단 메인 탭 (sticky) */
+  .maintabs{
+    position:sticky;top:0;z-index:30;display:flex;gap:6px;
+    margin:0 -16px;padding:8px 16px;
+    background:rgba(245,246,248,.95);
+    -webkit-backdrop-filter:saturate(160%) blur(10px);backdrop-filter:saturate(160%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .mtab{
+    flex:1;min-width:0;font-family:inherit;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;gap:4px;
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:9px 6px;color:var(--sub);box-shadow:var(--shadow);
+  }
+  .mtab .em{font-size:14px;line-height:1}
+  .mtab .lb{font-size:11px;font-weight:800;letter-spacing:-.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mtab .n{font-size:10px;font-weight:800;color:var(--muted);background:#f1f3f6;border-radius:6px;padding:1px 4px;flex:0 0 auto}
+  .mtab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .mtab.on .n{background:rgba(255,255,255,.18);color:#fff}
+
+  .pane{padding-top:16px}
+  #how,#faq{scroll-margin-top:64px}
+
+  /* 정렬 줄 */
+  .sortrow{display:flex;align-items:center;gap:5px;margin:0 0 12px;flex-wrap:wrap}
+  .sortrow .sl{font-size:10.5px;font-weight:800;color:var(--muted);margin-right:1px}
+  .srt{
+    font-family:inherit;cursor:pointer;font-size:11.5px;font-weight:700;letter-spacing:-.01em;
+    border:1px solid var(--line);background:#fff;color:var(--sub);border-radius:999px;padding:5px 10px;
+  }
+  .srt.on{background:var(--black);border-color:var(--black);color:#fff}
+  .sortrow .viewN{margin-left:auto;font-size:11px;font-weight:700;color:var(--muted)}
+
+  /* 더보기 */
+  .more{
+    display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin:12px 0 0;
+    font-family:inherit;cursor:pointer;font-size:12.5px;font-weight:800;letter-spacing:-.01em;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--sub);
+    box-shadow:var(--shadow);
+  }
+  .more:active{background:#f7f8fa}
+  .more::after{content:"\25BE";font-size:11px;line-height:1;margin-top:1px;color:var(--muted)}
+  .more.is-open::after{content:"\25B4"}
+  .item.is-limit{display:none!important}
 </style>
 
 <!-- Google Analytics 4 (GA4) -->
@@ -331,9 +417,36 @@
     </div>
   </header>
 
+
   <main>
+
+    <!-- ============ 오늘의 핵심 픽 (스크립트가 카드에서 뽑아 채운다) ============ -->
+    <section id="picks" class="picks">
+      <div class="sec-head">
+        <h2>🔥 오늘의 핵심 픽</h2>
+        <span class="count">4개</span>
+      </div>
+      <p class="sec-note">지금 가장 급한 마감과 가장 센 할인만 골랐어요 · 옆으로 넘겨 보세요</p>
+      <div class="hlrow" id="picksRow" aria-label="오늘의 핵심 픽"></div>
+      <noscript><p class="empty">핵심 픽은 스크립트가 켜져 있어야 보입니다. 아래 탭에서 전체 목록을 볼 수 있어요.</p></noscript>
+    </section>
+
+    <!-- ============ 상단 메인 탭 ============ -->
+    <nav class="maintabs" id="mainTabs" role="tablist" aria-label="전체 분류">
+      <button class="mtab on" type="button" role="tab" id="mtab-trials" aria-controls="trials" aria-selected="true" data-main="trials">
+        <span class="em">🎁</span><span class="lb">무료 체험단</span><span class="n" data-tabn="trials">29</span>
+      </button>
+      <button class="mtab" type="button" role="tab" id="mtab-events" aria-controls="events" aria-selected="false" data-main="events">
+        <span class="em">🎯</span><span class="lb">무료 경품</span><span class="n" data-tabn="events">9</span>
+      </button>
+      <button class="mtab" type="button" role="tab" id="mtab-deals" aria-controls="coupang" aria-selected="false" data-main="deals">
+        <span class="em">🔥</span><span class="lb">쿠팡 특가</span><span class="n" data-tabn="deals">58</span>
+      </button>
+    </nav>
+
+    <div class="panes" id="panes">
     <!-- ============ 섹션 1: 무료 체험단 (플랫폼별) ============ -->
-    <section id="trials">
+    <section id="trials" class="pane" role="tabpanel" aria-labelledby="mtab-trials">
       <div class="sec-head">
         <h2>오늘의 알짜 무료 체험단</h2>
         <span class="count">29건</span>
@@ -349,6 +462,14 @@
         <button class="tab" data-filter="qz" type="button">퀘이사존<span class="n">2</span></button>
       </div>
 
+      <div class="sortrow" data-sortrow="trials">
+        <span class="sl">정렬</span>
+        <button class="srt on" type="button" data-sort="default">기본순</button>
+        <button class="srt" type="button" data-sort="deadline">마감 임박순</button>
+        <span class="viewN">29건</span>
+      </div>
+
+      <div class="pane-body" id="trialsBody">
       <!-- TRIALS_START -->
       <!-- 퀘이사존 -->
       <div class="group" data-cat="qz">
@@ -875,10 +996,13 @@
         </div>
       </div>
       <!-- TRIALS_END -->
+        <div class="list flat" id="trialsFlat" hidden></div>
+      </div>
+      <button class="more" type="button" data-more="trials" hidden></button>
     </section>
 
     <!-- ============ 섹션 2: 무료 경품·체험 이벤트 ============ -->
-    <section id="events">
+    <section id="events" class="pane" role="tabpanel" aria-labelledby="mtab-events" hidden>
       <div class="sec-head">
         <h2>지금 응모되는 무료 경품 이벤트</h2>
         <span class="count">9건</span>
@@ -892,6 +1016,14 @@
         <button class="tab" data-filter="shopev" type="button">쇼핑몰<span class="n">1</span></button>
       </div>
 
+      <div class="sortrow" data-sortrow="events">
+        <span class="sl">정렬</span>
+        <button class="srt on" type="button" data-sort="default">기본순</button>
+        <button class="srt" type="button" data-sort="deadline">마감 임박순</button>
+        <span class="viewN">9건</span>
+      </div>
+
+      <div class="pane-body" id="eventsBody">
       <!-- EVENTS_START -->
       <!-- IT·가전 -->
       <div class="group" data-cat="itev">
@@ -1071,21 +1203,13 @@
         </div>
       </div>
       <!-- EVENTS_END -->
+        <div class="list flat" id="eventsFlat" hidden></div>
+      </div>
+      <button class="more" type="button" data-more="events" hidden></button>
     </section>
 
-    <!-- ============ 네이버 쇼핑 크리에이터샵 바로가기 ============ -->
-    <a class="shop-banner" href="https://cshop.naver.com/terrience" target="_blank" rel="noopener sponsored">
-      <span class="shop-logo">N</span>
-      <span class="shop-body">
-        <span class="shop-kicker">네이버 쇼핑 크리에이터샵</span>
-        <span class="shop-title">테리언스 · 네이버에서 직접 고른 상품 모음</span>
-        <span class="shop-sub">쿠팡 특가와 함께 네이버 쇼핑 추천템도 한 번에 확인하세요</span>
-      </span>
-      <span class="shop-go">샵 보기</span>
-    </a>
-
     <!-- ============ 섹션 3: 쿠팡 특가 & 트렌드 (이중 필터) ============ -->
-    <section id="coupang">
+    <section id="coupang" class="pane" role="tabpanel" aria-labelledby="mtab-deals" hidden>
       <div class="sec-head">
         <h2>쿠팡 특가 &amp; 지금 뜨는 상품</h2>
         <span class="count" id="cpCount">58건</span>
@@ -1112,6 +1236,14 @@
             <button class="tab" data-filter="baby" type="button">육아·기타<span class="n">4</span></button>
           </div>
         </div>
+      </div>
+
+      <div class="sortrow" data-sortrow="deals">
+        <span class="sl">정렬</span>
+        <button class="srt on" type="button" data-sort="default">기본순</button>
+        <button class="srt" type="button" data-sort="discount">할인율순</button>
+        <button class="srt" type="button" data-sort="price">낮은 가격순</button>
+        <span class="viewN">58건</span>
       </div>
 
       <!-- DEALS_START (쿠팡 카드 목록: data-deal·data-group 속성 유지) -->
@@ -1640,10 +1772,24 @@
           </a>
       </div>
       <!-- DEALS_END -->
+      <button class="more" type="button" data-more="deals" hidden></button>
       <p class="empty" id="cpEmpty" hidden>선택한 조건에 맞는 상품이 없습니다. 필터를 바꿔 보세요.</p>
 
       <p class="disclosure">이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.</p>
     </section>
+
+    </div><!-- /panes -->
+
+  <!-- ============ 네이버 쇼핑 크리에이터샵 바로가기 ============ -->
+  <a class="shop-banner" href="https://cshop.naver.com/terrience" target="_blank" rel="noopener sponsored">
+    <span class="shop-logo">N</span>
+    <span class="shop-body">
+      <span class="shop-kicker">네이버 쇼핑 크리에이터샵</span>
+      <span class="shop-title">테리언스 · 네이버에서 직접 고른 상품 모음</span>
+      <span class="shop-sub">쿠팡 특가와 함께 네이버 쇼핑 추천템도 한 번에 확인하세요</span>
+    </span>
+    <span class="shop-go">샵 보기</span>
+  </a>
 
     <!-- ============ 이렇게 골라요 (정적 섹션) ============ -->
     <section id="how">
@@ -1719,51 +1865,395 @@
 
 </div>
 <script>
+  /* ===== 2026-12-16 리뉴얼: 오늘의 핵심 픽 · 메인 탭 · 해시 딥링크 · 정렬 · 더보기 ===== */
   (function () {
-    /* 무료 체험단·경품 이벤트: 분류 탭 */
-    document.querySelectorAll('#trials, #events').forEach(function (section) {
-      section.querySelectorAll('.tabs').forEach(function (tabs) {
-        tabs.addEventListener('click', function (e) {
-          var btn = e.target.closest('.tab');
-          if (!btn) return;
-          var filter = btn.getAttribute('data-filter');
-          tabs.querySelectorAll('.tab').forEach(function (b) { b.classList.toggle('on', b === btn); });
-          section.querySelectorAll('[data-cat]').forEach(function (el) {
-            el.style.display = (filter === 'all' || el.getAttribute('data-cat') === filter) ? '' : 'none';
-          });
+    'use strict';
+    var LIMIT = 9;
+    var PANE = { trials: 'trials', events: 'events', deals: 'coupang' };
+    var HASH = { '#deals': 'deals', '#coupang': 'deals', '#events': 'events', '#trials': 'trials' };
+
+    function qs(sel, root) { return (root || document).querySelector(sel); }
+    function qsa(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+    function txt(el) { return el ? el.textContent.replace(/\s+/g, ' ').trim() : ''; }
+    function intOf(el) { return parseInt(txt(el).replace(/[^0-9]/g, ''), 10) || 0; }
+    function badgeOf(card, cls) { return qs('.badge.' + cls, card); }
+    function money(n) { return n.toLocaleString('ko-KR') + '원'; }
+
+    function daysLeft(card) {
+      var t = txt(badgeOf(card, 'dday'));
+      if (!t) return 9999;
+      if (/D\s*-\s*DAY/i.test(t)) return 0;
+      var m = t.match(/D\s*-\s*(\d+)/i);
+      return m ? parseInt(m[1], 10) : 9999;
+    }
+    function ratioOf(card) {
+      var m = txt(card).match(/([\d,]+(?:\.\d+)?)\s*:\s*1/);
+      return m ? parseFloat(m[1].replace(/,/g, '')) : 9999;
+    }
+    function ratioLabel(card) {
+      var r = ratioOf(card);
+      if (r === 9999) return '';
+      return '약 ' + (r % 1 ? r.toFixed(1) : r) + ':1';
+    }
+    function pctOf(card) { return intOf(qs('.discount', card)); }
+    function priceOf(card) { return intOf(qs('.price', card)); }
+    function savedOf(card) { var w = intOf(qs('.was', card)), n = priceOf(card); return w > n ? w - n : 0; }
+
+    /* ---------- 체험단 / 경품: 카테고리 필터 + 정렬 + 더보기 ---------- */
+    function setupGroupPane(name) {
+      var sec = document.getElementById(PANE[name]);
+      var body = qs('.pane-body', sec);
+      var cards = qsa('.group .item', body);
+      cards.forEach(function (c, i) {
+        c._home = c.parentElement;
+        c._ord = i;
+        var g = c.parentElement;
+        while (g && g !== body && !g.getAttribute('data-cat')) g = g.parentElement;
+        c._cat = (g && g !== body) ? g.getAttribute('data-cat') : 'all';
+      });
+      return {
+        name: name, sec: sec, body: body, flat: qs('.list.flat', sec),
+        groups: qsa('.group', body), cards: cards,
+        st: { cat: 'all', sort: 'default', expanded: false }
+      };
+    }
+
+    function restoreHomes(p) {
+      var homes = [];
+      p.cards.forEach(function (c) { if (homes.indexOf(c._home) < 0) homes.push(c._home); });
+      var sorted = p.cards.slice().sort(function (a, b) { return a._ord - b._ord; });
+      homes.forEach(function (home) {
+        sorted.forEach(function (c) { if (c._home === home) home.appendChild(c); });
+      });
+    }
+
+    function applyLimit(p, vis) {
+      vis.forEach(function (c, i) { c.classList.toggle('is-limit', !p.st.expanded && i >= LIMIT); });
+      var more = qs('[data-more="' + p.name + '"]', p.sec);
+      var rest = vis.length - LIMIT;
+      if (more) {
+        if (rest <= 0) { more.hidden = true; }
+        else {
+          more.hidden = false;
+          more.classList.toggle('is-open', !!p.st.expanded);
+          more.textContent = p.st.expanded ? '접기' : '더보기 (나머지 ' + rest + '개)';
+        }
+      }
+      var vn = qs('.sortrow .viewN', p.sec);
+      if (vn) vn.textContent = vis.length + '건';
+    }
+
+    function renderGroups(p) {
+      var st = p.st;
+      var vis;
+      if (st.sort === 'deadline') {
+        restoreHomes(p);
+        p.groups.forEach(function (g) { g.style.display = 'none'; });
+        p.flat.hidden = false;
+        p.flat.setAttribute('data-cat', st.cat);
+        vis = p.cards.filter(function (c) { return st.cat === 'all' || c._cat === st.cat; });
+        vis.sort(function (a, b) { return (daysLeft(a) - daysLeft(b)) || (ratioOf(a) - ratioOf(b)); });
+        vis.forEach(function (c) { p.flat.appendChild(c); });
+      } else {
+        p.flat.hidden = true;
+        p.flat.removeAttribute('data-cat');
+        restoreHomes(p);
+        p.groups.forEach(function (g) {
+          g.style.display = (st.cat === 'all' || g.getAttribute('data-cat') === st.cat) ? '' : 'none';
         });
+        vis = p.cards.filter(function (c) { return st.cat === 'all' || c._cat === st.cat; })
+                     .sort(function (a, b) { return a._ord - b._ord; });
+      }
+      applyLimit(p, vis);
+    }
+
+    /* ---------- 쿠팡: 2단 필터 + 정렬 + 더보기 ---------- */
+    function setupDeals() {
+      var sec = document.getElementById('coupang');
+      var list = qs('#cpList', sec);
+      var cards = qsa('.item', list);
+      cards.forEach(function (c, i) { c._ord = i; });
+      return {
+        name: 'deals', sec: sec, list: list, cards: cards,
+        st: { deal: 'all', group: 'all', sort: 'default', expanded: false }
+      };
+    }
+
+    function renderDeals(p) {
+      var st = p.st;
+      var vis = p.cards.filter(function (c) {
+        var deals = (c.getAttribute('data-deal') || '').split(' ');
+        var groups = (c.getAttribute('data-group') || '').split(' ');
+        return (st.deal === 'all' || deals.indexOf(st.deal) >= 0) &&
+               (st.group === 'all' || groups.indexOf(st.group) >= 0);
+      });
+      if (st.sort === 'discount') vis.sort(function (a, b) { return (pctOf(b) - pctOf(a)) || (priceOf(a) - priceOf(b)); });
+      else if (st.sort === 'price') vis.sort(function (a, b) { return (priceOf(a) - priceOf(b)) || (pctOf(b) - pctOf(a)); });
+      else vis.sort(function (a, b) { return a._ord - b._ord; });
+
+      vis.forEach(function (c) { p.list.appendChild(c); });
+      p.cards.forEach(function (c) {
+        var at = vis.indexOf(c);
+        c.style.display = at >= 0 ? '' : 'none';
+        c.classList.toggle('is-limit', at >= 0 && !st.expanded && at >= LIMIT);
+      });
+
+      var empty = qs('#cpEmpty', p.sec);
+      if (empty) empty.hidden = vis.length !== 0;
+      var cnt = qs('#cpCount', p.sec);
+      if (cnt) cnt.textContent = vis.length + '건';
+
+      var more = qs('[data-more="deals"]', p.sec);
+      var rest = vis.length - LIMIT;
+      if (more) {
+        if (rest <= 0) { more.hidden = true; }
+        else {
+          more.hidden = false;
+          more.classList.toggle('is-open', !!st.expanded);
+          more.textContent = st.expanded ? '접기' : '더보기 (나머지 ' + rest + '개)';
+        }
+      }
+      var vn = qs('.sortrow .viewN', p.sec);
+      if (vn) vn.textContent = vis.length + '건';
+    }
+
+    /* ---------- 오늘의 핵심 픽 ---------- */
+    function hlCard(card, label) {
+      var a = document.createElement('a');
+      a.className = 'hl';
+      a.href = card.getAttribute('href');
+      a.target = '_blank';
+      a.rel = card.getAttribute('rel') || 'noopener';
+      ['data-deal', 'data-group'].forEach(function (k) {
+        if (card.hasAttribute(k)) a.setAttribute(k, card.getAttribute(k));
+      });
+
+      var top = document.createElement('span');
+      top.className = 'hl-top';
+      var src = qs('.thumb', card);
+      var thumb;
+      if (src && src.tagName === 'IMG') {
+        thumb = document.createElement('img');
+        thumb.className = 'thumb';
+        thumb.src = src.getAttribute('src');
+        thumb.alt = src.getAttribute('alt') || '';
+        thumb.loading = 'lazy';
+        thumb.width = 200;
+        thumb.height = 94;
+      } else if (src) {
+        thumb = src.cloneNode(true);
+      } else {
+        thumb = document.createElement('span');
+        thumb.className = 'thumb';
+      }
+      var tag = document.createElement('span');
+      tag.className = 'hl-tag';
+      tag.textContent = label;
+      top.appendChild(thumb);
+      top.appendChild(tag);
+
+      var body = document.createElement('span');
+      body.className = 'hl-body';
+      var title = document.createElement('span');
+      title.className = 'hl-title';
+      title.textContent = txt(qs('.title', card));
+      var foot = document.createElement('span');
+      foot.className = 'hl-foot';
+
+      if (qs('.discount', card)) {
+        var pct = document.createElement('span');
+        pct.className = 'hl-pct';
+        pct.textContent = pctOf(card) + '%';
+        var price = document.createElement('span');
+        price.className = 'hl-price';
+        price.textContent = money(priceOf(card));
+        foot.appendChild(pct);
+        foot.appendChild(price);
+        if (savedOf(card)) {
+          var save = document.createElement('span');
+          save.className = 'hl-sub';
+          save.textContent = money(savedOf(card)) + ' 절약';
+          foot.appendChild(save);
+        }
+      } else {
+        var d = daysLeft(card);
+        var dd = document.createElement('span');
+        dd.className = 'hl-dday';
+        dd.textContent = d === 0 ? '오늘 마감' : (d < 9999 ? 'D-' + d : '마감 임박');
+        foot.appendChild(dd);
+        var parts = [];
+        var cnt = txt(badgeOf(card, 'count'));
+        if (cnt) parts.push(cnt);
+        if (ratioLabel(card)) parts.push(ratioLabel(card));
+        if (parts.length) {
+          var sub = document.createElement('span');
+          sub.className = 'hl-sub';
+          sub.textContent = parts.join(' · ');
+          foot.appendChild(sub);
+        }
+      }
+      body.appendChild(title);
+      body.appendChild(foot);
+      a.appendChild(top);
+      a.appendChild(body);
+      a.setAttribute('aria-label', label + ' · ' + txt(qs('.title', card)));
+      return a;
+    }
+
+    function buildPicks(trials, events, deals) {
+      var row = document.getElementById('picksRow');
+      if (!row) return;
+      var out = [];
+      var t = trials.cards.slice().sort(function (a, b) { return (daysLeft(a) - daysLeft(b)) || (ratioOf(a) - ratioOf(b)); });
+      var e = events.cards.slice().sort(function (a, b) { return daysLeft(a) - daysLeft(b); });
+      var byPct = deals.cards.slice().sort(function (a, b) { return (pctOf(b) - pctOf(a)) || (savedOf(b) - savedOf(a)); });
+      var bySave = deals.cards.slice().sort(function (a, b) { return savedOf(b) - savedOf(a); });
+
+      if (t.length) out.push(hlCard(t[0], daysLeft(t[0]) === 0 ? '오늘 마감' : '마감 임박'));
+      if (e.length) out.push(hlCard(e[0], daysLeft(e[0]) === 0 ? '오늘 마감' : '마감 임박'));
+      if (byPct.length) out.push(hlCard(byPct[0], '최대 할인'));
+      if (bySave.length && bySave[0] !== byPct[0]) out.push(hlCard(bySave[0], '최대 절약'));
+      else if (bySave.length > 1) out.push(hlCard(bySave[1], '최대 절약'));
+
+      row.innerHTML = '';
+      out.forEach(function (el) { row.appendChild(el); });
+      var c = qs('#picks .sec-head .count');
+      if (c) c.textContent = out.length + '개';
+    }
+
+    /* ---------- 화면 숫자 새로고침 ---------- */
+    function refreshCounts(trials, events, deals) {
+      var counts = { trials: trials.cards.length, events: events.cards.length, deals: deals.cards.length };
+      qsa('.mtab').forEach(function (b) {
+        var s = qs('.n', b);
+        if (s) s.textContent = counts[b.getAttribute('data-main')];
+      });
+      [['trials', trials.cards.length], ['events', events.cards.length], ['coupang', deals.cards.length]].forEach(function (pair) {
+        var el = qs('#' + pair[0] + ' .sec-head .count');
+        if (el) el.textContent = pair[1] + '건';
+      });
+      qsa('#trials .tabs .tab').forEach(function (b) {
+        var f = b.getAttribute('data-filter'), s = qs('.n', b);
+        if (!s) return;
+        s.textContent = f === 'all' ? trials.cards.length
+          : trials.cards.filter(function (c) { return c._cat === f; }).length;
+      });
+      qsa('#events .tabs .tab').forEach(function (b) {
+        var f = b.getAttribute('data-filter'), s = qs('.n', b);
+        if (!s) return;
+        s.textContent = f === 'all' ? events.cards.length
+          : events.cards.filter(function (c) { return c._cat === f; }).length;
+      });
+      qsa('#coupang .filters .tabs').forEach(function (box) {
+        var key = box.getAttribute('data-filtergroup');
+        qsa('.tab', box).forEach(function (b) {
+          var f = b.getAttribute('data-filter'), s = qs('.n', b);
+          if (!s) return;
+          s.textContent = deals.cards.filter(function (c) {
+            if (f === 'all') return true;
+            if (key === 'deal') return (c.getAttribute('data-deal') || '').split(' ').indexOf(f) >= 0;
+            return (c.getAttribute('data-group') || '').split(' ').indexOf(f) >= 0;
+          }).length;
+        });
+      });
+    }
+
+    /* ---------- 메인 탭 ---------- */
+    function activate(tab) {
+      Object.keys(PANE).forEach(function (k) {
+        var sec = document.getElementById(PANE[k]);
+        if (!sec) return;
+        if (k === tab) sec.removeAttribute('hidden');
+        else sec.setAttribute('hidden', '');
+      });
+      qsa('.mtab').forEach(function (b) {
+        var on = b.getAttribute('data-main') === tab;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+    }
+    function tabFromHash(h) { return HASH[(h || '').toLowerCase()] || null; }
+    function syncHash() {
+      var t = tabFromHash(location.hash);
+      if (t) activate(t);
+    }
+
+    /* ---------- 초기화 ---------- */
+    var trials = setupGroupPane('trials');
+    var events = setupGroupPane('events');
+    var deals = setupDeals();
+
+    [trials, events].forEach(function (p) {
+      qsa('.tabs .tab', p.sec).forEach(function (b) {
+        b.addEventListener('click', function () {
+          qsa('.tabs .tab', p.sec).forEach(function (x) { x.classList.toggle('on', x === b); });
+          p.st.cat = b.getAttribute('data-filter');
+          p.st.expanded = false;
+          renderGroups(p);
+        });
+      });
+      qsa('[data-sortrow="' + p.name + '"] .srt', p.sec).forEach(function (b) {
+        b.addEventListener('click', function () {
+          qsa('[data-sortrow="' + p.name + '"] .srt', p.sec).forEach(function (x) { x.classList.toggle('on', x === b); });
+          p.st.sort = b.getAttribute('data-sort');
+          p.st.expanded = false;
+          renderGroups(p);
+        });
+      });
+      var more = qs('[data-more="' + p.name + '"]', p.sec);
+      if (more) more.addEventListener('click', function () {
+        p.st.expanded = !p.st.expanded;
+        renderGroups(p);
       });
     });
 
-    /* 쿠팡: 핫딜 분류 + 제품군 조합 필터 */
-    document.querySelectorAll('.filters').forEach(function (box) {
-      var list = document.getElementById('cpList');
-      var empty = document.getElementById('cpEmpty');
-      var state = { deal: 'all', group: 'all' };
-      function apply() {
-        var shown = 0;
-        list.querySelectorAll('.item').forEach(function (item) {
-          var deals = (item.getAttribute('data-deal') || '').split(' ');
-          var groups = (item.getAttribute('data-group') || '').split(' ');
-          var okDeal = state.deal === 'all' || deals.indexOf(state.deal) !== -1;
-          var okGroup = state.group === 'all' || groups.indexOf(state.group) !== -1;
-          var show = okDeal && okGroup;
-          item.style.display = show ? '' : 'none';
-          if (show) shown++;
-        });
-        if (empty) empty.hidden = shown !== 0;
-      }
-      box.querySelectorAll('.tabs').forEach(function (tabs) {
-        tabs.addEventListener('click', function (e) {
-          var btn = e.target.closest('.tab');
-          if (!btn) return;
-          var key = tabs.getAttribute('data-filtergroup');
-          tabs.querySelectorAll('.tab').forEach(function (b) { b.classList.toggle('on', b === btn); });
-          state[key] = btn.getAttribute('data-filter');
-          apply();
+    qsa('#coupang .filters .tabs').forEach(function (box) {
+      var key = box.getAttribute('data-filtergroup');
+      qsa('.tab', box).forEach(function (b) {
+        b.addEventListener('click', function () {
+          qsa('.tab', box).forEach(function (x) { x.classList.toggle('on', x === b); });
+          deals.st[key] = b.getAttribute('data-filter');
+          deals.st.expanded = false;
+          renderDeals(deals);
         });
       });
     });
+    qsa('[data-sortrow="deals"] .srt', deals.sec).forEach(function (b) {
+      b.addEventListener('click', function () {
+        qsa('[data-sortrow="deals"] .srt', deals.sec).forEach(function (x) { x.classList.toggle('on', x === b); });
+        deals.st.sort = b.getAttribute('data-sort');
+        deals.st.expanded = false;
+        renderDeals(deals);
+      });
+    });
+    var dMore = qs('[data-more="deals"]', deals.sec);
+    if (dMore) dMore.addEventListener('click', function () {
+      deals.st.expanded = !deals.st.expanded;
+      renderDeals(deals);
+    });
+
+    qsa('.mtab').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var t = b.getAttribute('data-main');
+        activate(t);
+        try { history.replaceState(null, '', '#' + t); } catch (err) {}
+        var nav = document.getElementById('mainTabs');
+        if (nav) {
+          var top = nav.getBoundingClientRect().top;
+          if (top < -1 || top > 10) window.scrollTo({ top: window.pageYOffset + top - 8, behavior: 'smooth' });
+        }
+      });
+    });
+
+    renderGroups(trials);
+    renderGroups(events);
+    renderDeals(deals);
+    refreshCounts(trials, events, deals);
+    buildPicks(trials, events, deals);
+    syncHash();
+
+    window.addEventListener('hashchange', syncHash);
+    document.addEventListener('DOMContentLoaded', syncHash);
   })();
 </script>
 
