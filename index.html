@@ -214,6 +214,70 @@
   .ev-musinsa{background:linear-gradient(140deg,#334155 0%,#111827 100%)}
   .ev-yeogi{background:linear-gradient(140deg,#22d3ee 0%,#0891b2 100%)}
   .empty{margin:18px 2px 0;text-align:center;font-size:12.5px;color:var(--muted)}
+
+  /* 상단 집계 바 */
+  .statbar{
+    margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:12px 13px 11px;box-shadow:var(--shadow);
+  }
+  .sb-row{display:flex;flex-wrap:wrap;gap:6px}
+  .sb-chip{
+    display:inline-flex;align-items:baseline;gap:4px;
+    background:#f6f7f9;border:1px solid #eef0f3;border-radius:9px;padding:5px 8px;
+    font-size:11.5px;font-weight:700;color:var(--sub);letter-spacing:-.01em;
+  }
+  .sb-chip b{font-size:13px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+  .sb-chip.hot{background:#fff0ee;border-color:#ffdcd5;color:#c8371f}
+  .sb-chip.hot b{color:var(--red)}
+  .sb-sub{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:9px;font-size:11px;color:var(--muted);letter-spacing:-.01em}
+  .sb-sub .sep{width:1px;height:9px;background:#e3e6ea}
+  .sb-sub b{color:var(--sub);font-weight:700}
+  #sbLeft{font-variant-numeric:tabular-nums;font-weight:800;color:#c8371f}
+
+  /* 쿠팡 절약액 */
+  .saved{
+    font-size:10.5px;font-weight:800;color:var(--mint);background:var(--mint-bg);
+    border-radius:6px;padding:2px 6px;letter-spacing:-.01em;white-space:nowrap;
+  }
+  .saved::before{content:"▼ ";font-size:9px}
+
+  /* 이렇게 골라요 */
+  .how{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 15px;box-shadow:var(--shadow)}
+  .how ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+  .how li{display:flex;gap:9px;font-size:12.5px;line-height:1.55;color:var(--sub);letter-spacing:-.01em}
+  .how .num{
+    flex:0 0 20px;width:20px;height:20px;border-radius:50%;background:var(--black);color:#fff;
+    font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px;
+  }
+  .how li b{color:var(--ink);font-weight:800}
+  .how-by{
+    display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:13px;padding-top:11px;border-top:1px dashed var(--line);
+    font-size:11.5px;color:var(--muted);letter-spacing:-.01em;
+  }
+  .how-by a{color:var(--sub);font-weight:800;text-decoration:none}
+
+  /* FAQ */
+  .faq{display:flex;flex-direction:column;gap:8px;margin-top:2px}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+  .faq summary{
+    cursor:pointer;list-style:none;padding:12px 13px;font-size:12.5px;font-weight:800;
+    color:var(--ink);letter-spacing:-.02em;display:flex;align-items:center;gap:7px;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{content:"Q";flex:0 0 auto;font-size:11px;font-weight:900;color:var(--red)}
+  .faq summary::after{content:"+";margin-left:auto;font-size:15px;font-weight:700;color:var(--muted);line-height:1}
+  .faq details[open] summary::after{content:"–"}
+  .faq .a{margin:0;padding:0 13px 12px;font-size:12px;line-height:1.62;color:var(--sub);letter-spacing:-.01em}
+  .faq .a b{color:var(--ink)}
+
+  /* 공유·맨 위로 */
+  .sharebar{display:flex;gap:8px;margin-top:14px}
+  .sharebar button{
+    flex:1;font-family:inherit;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--sub);
+    font-size:12px;font-weight:800;letter-spacing:-.01em;padding:11px 10px;border-radius:12px;
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;box-shadow:var(--shadow);
+  }
+  .sharebar button:active{background:#f7f8fa}
 </style>
 
 <!-- Google Analytics 4 (GA4) -->
@@ -247,6 +311,23 @@
         @concept_ten10
       </a>
       <span class="stamp">최종 업데이트 2026-12-16</span>
+    </div>
+
+    <!-- 집계 바: 숫자는 스크립트가 카드 목록에서 다시 계산한다 (정기 갱신 뒤에도 자동 반영) -->
+    <div class="statbar" id="statBar">
+      <div class="sb-row">
+        <span class="sb-chip">0원 체험단 <b id="sbTrials">29</b></span>
+        <span class="sb-chip">무료 경품 <b id="sbEvents">9</b></span>
+        <span class="sb-chip">쿠팡 특가 <b id="sbDeals">58</b></span>
+        <span class="sb-chip hot">오늘 마감 <b id="sbDday">9</b></span>
+      </div>
+      <div class="sb-sub">
+        <span>경쟁률 최저 <b id="sbMin">3</b>대 1 · 평균 <b id="sbAvg">322</b>대 1</span>
+        <span class="sep"></span>
+        <span>기준 <b id="sbStamp">2026-12-16 09:35</b></span>
+        <span class="sep"></span>
+        <span>자정까지 <b id="sbLeft">--:--:--</b></span>
+      </div>
     </div>
   </header>
 
@@ -1563,6 +1644,58 @@
 
       <p class="disclosure">이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.</p>
     </section>
+
+    <!-- ============ 이렇게 골라요 (정적 섹션) ============ -->
+    <section id="how">
+      <div class="sec-head">
+        <h2>이렇게 골라요</h2>
+        <span class="count">선정 기준 3가지</span>
+      </div>
+      <p class="sec-note">아무거나 올리지 않습니다 · 이 세 가지를 통과한 것만 매일 다섯 번 확인해서 올려요</p>
+      <div class="how">
+        <ol>
+          <li><span class="num">1</span><span><b>실지출 0원만</b> — 상품값이 0원이어도 배송비나 리뷰 비용이 붙으면 뺐어요. 카드의 '0원 무료' 배지는 배송비까지 포함해 실제로 내는 돈이 없는 건에만 붙어요.</span></li>
+          <li><span class="num">2</span><span><b>경쟁률을 먼저 계산</b> — 신청 인원을 모집 인원으로 나눠서 카드에 숫자로 적어요. 3명 돌는 곳에 3,000명이 몰리면 1,000대 1이라, 같은 시간을 써도 확률이 다르니까요.</span></li>
+          <li><span class="num">3</span><span><b>마감·리뷰 조건은 원문 확인값만</b> — 마감일과 리뷰 조건(상품평만·블로그 필요 등)은 공고 원문에서 확인한 그대로 적고, 확인한 시각을 함께 남겨요. 지난 건은 지우고 새로 올라온 것만 남깁니다.</span></li>
+        </ol>
+        <div class="how-by">
+          <span>운영</span>
+          <a href="https://www.threads.com/@concept_ten10" target="_blank" rel="noopener">@concept_ten10</a>
+          <span>· 스레드에서 하루 다섯 번 올리고, 전체 목록은 이 페이지에 모아둡니다</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ (정적 섹션) ============ -->
+    <section id="faq">
+      <div class="sec-head">
+        <h2>자주 묻는 것</h2>
+        <span class="count">5개</span>
+      </div>
+      <p class="sec-note">신청 전에 확인하면 좋은 것들만 모았습니다</p>
+      <div class="faq">
+        <details>
+          <summary>경쟁률은 어떻게 계산한 건가요?</summary>
+          <p class="a">공고에 표시된 <b>신청 인원 ÷ 모집 인원</b>입니다. 25명 뽑는 곳에 700명이 신청했으면 약 <b>28대 1</b>이에요. 신청 인원은 계속 늘어나서 카드에 적힌 시각 기준 값이고, 지금 숫자는 그보다 클 수 있어요.</p>
+        </details>
+        <details>
+          <summary>0원 무료인데 제가 내는 돈은 없나요?</summary>
+          <p class="a">상품값은 0원이고, 카드의 <b>'0원 무료' 배지는 배송비까지 포함해 실제 지출이 0원</b>인 건에만 붙입니다. 대신 선정되면 리뷰 작성 조건이 있고, 리뷰는 각 플랫폼 계정에 직접 남기셔야 해요.</p>
+        </details>
+        <details>
+          <summary>쿠팡 링크로 사면 저한테 손해가 있나요?</summary>
+          <p class="a">없습니다. 쿠팡 링크는 <b>쿠팡 파트너스 활동</b>의 일환이라 제가 일정액의 수수료를 받지만, 결제 금액은 쿠팡에서 사는 것과 같아요. 화면에 적힌 금액과 쿠팡 앱의 최종 가격이 다르면 앱 가격이 우선입니다.</p>
+        </details>
+        <details>
+          <summary>가격이나 마감일이 바뀌었는데요?</summary>
+          <p class="a">모든 가격·신청 인원·마감일은 <b>확인한 시점 기준</b>이라 그 뒤에 바뀔 수 있어요. 카드에 적힌 기준 시각을 보고, 신청 전에 공고 원문에서 한 번 더 확인해 주세요.</p>
+        </details>
+        <details>
+          <summary>당첨 발표는 어디서 확인하나요?</summary>
+          <p class="a">각 플랫폼(11번가·SSG닷컴·롯데ON·무신사·퀘이사존)의 체험단 마이페이지나 알림으로 옵니다. 카드의 '발표' 날짜는 공고에 적힌 값이고, 경품 이벤트는 주최 기관 공지에서 확인하시면 돼요.</p>
+        </details>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -1571,11 +1704,17 @@
       @concept_ten10 스레드 팔로우하고 매일 오전 10시 알림 받기
     </a>
     <p class="foot">
-      체험단은 각 플랫폼(11번가·SSG닷컴) 계정으로 신청하고, 당첨 시 리뷰 작성 조건이 있습니다.<br>
+      체험단은 각 플랫폼(11번가·SSG닷컴·롯데ON·무신사·퀘이사존) 계정으로 신청하고, 당첨 시 리뷰 작성 조건이 있습니다.<br>
       경품 이벤트는 주최 기관 공지 기준이고, 응모 시 개인정보는 각 주최처 폼에만 입력합니다.<br>
-      네이버 크리에이터샵·쿠팡 링크는 각각 쇼핑 커넥트·쿠팡 파트너스 활동의 일환으로 수수료를 받을 수 있습니다.<br>
-      신청 인원·가격·기간은 확인 시점 기준이라 바뀔 수 있습니다.
+      쿠팡 링크는 쿠팡 파트너스, 네이버 링크는 쇼핑 커넥트 활동의 일환으로 수수료를 받을 수 있습니다.<br>
+      상품 이미지와 상품 정보의 권리는 각 플랫폼과 판매자에게 있습니다.<br>
+      신청 인원·가격·기간은 확인 시점 기준이라 바뀔 수 있습니다.<br>
+      방문 통계로 Google Analytics와 Microsoft Clarity를 사용하며, 개인을 식별하는 정보는 수집하지 않습니다.
     </p>
+    <div class="sharebar">
+      <button type="button" id="shareBtn">이 페이지 공유하기</button>
+      <button type="button" id="topBtn">맨 위로 ↑</button>
+    </div>
   </footer>
 
 </div>
@@ -1625,6 +1764,85 @@
         });
       });
     });
+  })();
+</script>
+
+<script>
+  /* 집계 바 · 쿠팡 절약액 · 자정 카운트다운 · 공유/맨 위로 (카드 목록에서 다시 계산) */
+  (function () {
+    function txt(el) { return el ? el.textContent.replace(/\s+/g, ' ').trim() : ''; }
+    function num(el) { return parseInt(txt(el).replace(/[^0-9]/g, ''), 10); }
+    function put(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; }
+
+    var trials = document.querySelectorAll('#trials .item').length;
+    var events = document.querySelectorAll('#events .item').length;
+    var deals = document.querySelectorAll('#cpList .item').length;
+
+    var dday = 0;
+    document.querySelectorAll('#trials .badge.dday, #events .badge.dday').forEach(function (b) {
+      if (/D-DAY/i.test(txt(b))) dday++;
+    });
+
+    var ratios = [];
+    document.querySelectorAll('#trials .item').forEach(function (card) {
+      var m = txt(card).match(/([\d,]+(?:\.\d+)?)\s*:\s*1/);
+      if (m) ratios.push(parseFloat(m[1].replace(/,/g, '')));
+    });
+    var minR = ratios.length ? Math.min.apply(null, ratios) : 0;
+    var avgR = ratios.length ? Math.round(ratios.reduce(function (a, b) { return a + b; }, 0) / ratios.length) : 0;
+
+    put('sbTrials', trials);
+    put('sbEvents', events);
+    put('sbDeals', deals);
+    put('sbDday', dday);
+    if (minR) put('sbMin', minR % 1 ? minR.toFixed(1) : minR);
+    if (avgR) put('sbAvg', avgR.toLocaleString('ko-KR'));
+
+    /* 기준 시각: 체험단 머리말의 "YYYY-MM-DD HH:MM 확인" 문구에서 가져온다 */
+    var stamp = txt(document.querySelector('#trials .sec-note')).match(/(\d{4}-\d{2}-\d{2} \d{2}:\d{2})/);
+    if (stamp) put('sbStamp', stamp[1]);
+
+    /* 쿠팡 카드 절약액 = 정가 − 현재가 */
+    document.querySelectorAll('#cpList .item').forEach(function (card) {
+      if (card.querySelector('.saved')) return;
+      var was = num(card.querySelector('.was'));
+      var now = num(card.querySelector('.price'));
+      if (!was || !now || was <= now) return;
+      var span = document.createElement('span');
+      span.className = 'saved';
+      span.textContent = (was - now).toLocaleString('ko-KR') + '원 아껴요';
+      var row = card.querySelector('.price-row');
+      if (row) row.appendChild(span);
+    });
+
+    /* KST 자정까지 남은 시간 */
+    var left = document.getElementById('sbLeft');
+    function tick() {
+      if (!left) return;
+      var now = new Date();
+      var kst = new Date(now.getTime() + 9 * 3600 * 1000);
+      var midnight = Date.UTC(kst.getUTCFullYear(), kst.getUTCMonth(), kst.getUTCDate() + 1) - 9 * 3600 * 1000;
+      var d = Math.max(0, midnight - now.getTime());
+      var h = Math.floor(d / 3600000), m = Math.floor(d % 3600000 / 60000), s = Math.floor(d % 60000 / 1000);
+      left.textContent = (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    /* 공유 · 맨 위로 */
+    var share = document.getElementById('shareBtn');
+    if (share) share.addEventListener('click', function () {
+      var data = { title: document.title, text: '0원 체험단과 쿠팡 특가, 마감 임박한 것부터 모아뒀어요', url: location.href };
+      if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(location.href).then(function () {
+          share.textContent = '링크 복사됨';
+          setTimeout(function () { share.textContent = '이 페이지 공유하기'; }, 1600);
+        }).catch(function () {});
+      }
+    });
+    var toTop = document.getElementById('topBtn');
+    if (toTop) toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
   })();
 </script>
 
