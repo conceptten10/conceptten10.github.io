@@ -516,6 +516,42 @@
   .re-pop-acts a{background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center}
   .re-pop-acts button:active{background:#2a2d33}
   .re-cta2 .re-mapbtn{flex:1.15 1 0}
+
+  /* ===== 2026-12-16 🗺️ 지도 호재 레이어 토글 (GTX·신설노선 / 재개발·재건축 / 개발 호재) ===== */
+  .re-map-layers{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;max-width:100%}
+  .re-map-layers .lbl{font-size:9.5px;font-weight:800;color:var(--muted);letter-spacing:-.01em;margin-right:1px;white-space:nowrap}
+  .re-layer-btn{display:inline-flex;align-items:center;gap:4px;font-family:inherit;cursor:pointer;font-size:10.5px;font-weight:800;letter-spacing:-.02em;border-radius:999px;padding:5px 9px;line-height:1.2;white-space:nowrap;max-width:100%;border:1px solid var(--line);background:#fbfbfc;color:var(--sub)}
+  .re-layer-btn .sw{width:7px;height:7px;border-radius:50%;flex:0 0 auto;background:#9aa3af}
+  .re-layer-btn[data-re-layer="gtx"] .sw{background:linear-gradient(135deg,#6d4aff 0%,#1e9e5a 55%,#e8590c 100%)}
+  .re-layer-btn[data-re-layer="redev"] .sw{background:#e8402a}
+  .re-layer-btn[data-re-layer="dev"] .sw{background:#0f8a5f}
+  .re-layer-btn.on{color:#fff}
+  .re-layer-btn[data-re-layer="gtx"].on{background:#4a37c9;border-color:#4a37c9}
+  .re-layer-btn[data-re-layer="redev"].on{background:#d2361f;border-color:#d2361f}
+  .re-layer-btn[data-re-layer="dev"].on{background:#0b7a54;border-color:#0b7a54}
+  .re-layer-btn.on .sw{background:#fff}
+  .re-layer-btn:active{filter:brightness(.96)}
+  .re-legend{display:flex;flex-wrap:wrap;gap:3px 8px;margin:7px 2px 0;padding:7px 8px;border:1px solid var(--line);border-radius:10px;background:#fbfcfd;font-size:9.5px;font-weight:700;color:var(--sub);letter-spacing:-.01em;line-height:1.3}
+  .re-legend[hidden],.re-legend [hidden]{display:none}
+  .re-legend span{display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+  .re-legend i{display:inline-block;width:12px;height:3px;border-radius:2px;flex:0 0 auto}
+  .re-legend i.dot{width:8px;height:8px;border-radius:50%}
+  .re-legend i.dashed{background:transparent!important;border:1px dashed #8a94a6;height:0}
+  .re-dev-icon{background:none!important;border:0!important}
+  .re-dev-badge{position:absolute;left:0;top:0;transform:translate(-50%,-100%);display:flex;align-items:center;gap:3px;white-space:nowrap;padding:3px 7px 4px;border-radius:999px;background:#0f8a5f;color:#fff;font-size:10px;font-weight:800;letter-spacing:-.02em;line-height:1.2;border:2px solid #fff;box-shadow:0 3px 10px rgba(16,24,40,.25)}
+  .re-dev-badge .ic{font-size:11px;line-height:1}
+  .re-dev-badge::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);width:0;height:0;border:5px solid transparent;border-top-color:#0f8a5f;border-bottom:0}
+  .re-dev-badge:hover{filter:brightness(1.07)}
+  .re-lpop{padding:11px 12px 10px;font-size:11px;line-height:1.45;color:var(--sub);letter-spacing:-.01em}
+  .re-lpop-hd{display:flex;align-items:flex-start;gap:6px;margin:0 16px 6px 0}
+  .re-lpop-hd b{flex:1 1 auto;min-width:0;font-size:12px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.35}
+  .re-lpop-badge{flex:0 0 auto;font-size:9.5px;font-weight:800;border-radius:7px;padding:3px 6px;white-space:nowrap;background:#f4f5f7;color:var(--sub)}
+  .re-lpop-kv{display:flex;flex-direction:column;gap:2px;margin:0 0 6px}
+  .re-lpop-kv div{display:flex;align-items:baseline;gap:5px;font-size:10.5px;line-height:1.4}
+  .re-lpop-kv .k{flex:0 0 48px;color:var(--muted);font-weight:700}
+  .re-lpop-kv .v{flex:1 1 auto;min-width:0;color:var(--ink);font-weight:800}
+  .re-lpop-desc{margin:0;font-size:10.5px;line-height:1.5;color:var(--sub)}
+  .re-lpop-src{margin:6px 0 0;font-size:9px;line-height:1.4;color:var(--muted)}
   @media (max-width:640px){
     #re-map{height:360px}
   }
@@ -534,6 +570,8 @@
     .re-price .v{font-size:11px}
     #re-map{height:360px}
     .re-map-chip,.re-map-reset{font-size:10px;padding:5px 7px}
+    .re-layer-btn{font-size:10px;padding:5px 8px}
+    .re-legend{font-size:9px;gap:2px 6px;padding:6px 7px}
     .re-cta2 button,.re-cta2 a{font-size:10.5px;padding:9px 3px}
   }
 </style>
@@ -1988,8 +2026,26 @@
           <button class="re-map-chip" type="button" data-map-filter="zone" aria-pressed="false">재건축·정비구역(<span id="reMapZoneN">1</span>)</button>
           <button class="re-map-reset" type="button" id="reMapReset">서울 전체 맞춤</button>
         </div>
+        <div class="re-map-layers" role="group" aria-label="호재 레이어 토글">
+          <span class="lbl">호재 레이어</span>
+          <button class="re-layer-btn" type="button" data-re-layer="gtx" aria-pressed="false"><span class="sw"></span>🚇 GTX·신설노선</button>
+          <button class="re-layer-btn" type="button" data-re-layer="redev" aria-pressed="false"><span class="sw"></span>🏗️ 재개발·재건축</button>
+          <button class="re-layer-btn" type="button" data-re-layer="dev" aria-pressed="false"><span class="sw"></span>🏢 개발 호재</button>
+        </div>
         <div id="re-map" role="application" aria-label="부동산 경매 물건 인터랙티브 지도"></div>
-        <p class="re-map-note">핀을 누르면 사건·가격·권리 주의사항 팝업이 열립니다 · 핀 색은 권리 난이도(초록=단순, 파랑=단순~추천, 주황=주의) · 점선 원은 재건축·정비구역 위치를 반경으로 근사한 표시입니다.</p>
+        <div class="re-legend" id="reLegend" hidden aria-label="호재 레이어 범례">
+          <span data-legend="gtx"><i class="ln" style="background:#6d4aff"></i>GTX-A</span>
+          <span data-legend="gtx"><i class="ln" style="background:#e8590c"></i>GTX-B</span>
+          <span data-legend="gtx"><i class="ln" style="background:#1e9e5a"></i>GTX-C</span>
+          <span data-legend="gtx"><i class="ln" style="background:#5e7dbb"></i>신림선</span>
+          <span data-legend="gtx"><i class="ln" style="background:#b8860b"></i>서부선</span>
+          <span data-legend="gtx"><i class="ln" style="background:#d6336c"></i>위례신사선</span>
+          <span data-legend="gtx"><i class="ln dashed"></i>공사·계획(점선)</span>
+          <span data-legend="redev"><i class="dot" style="background:#e8402a"></i>재개발</span>
+          <span data-legend="redev"><i class="dot" style="background:#d97706"></i>재건축</span>
+          <span data-legend="dev"><i class="dot" style="background:#0f8a5f"></i>개발 호재</span>
+        </div>
+        <p class="re-map-note">핀을 누르면 사건·가격·권리 주의사항 팝업이 열립니다 · 핀 색은 권리 난이도(초록=단순, 파랑=단순~추천, 주황=주의) · 점선 원은 재건축·정비구역 위치를 반경으로 근사한 표시입니다. 위 <b>호재 레이어</b> 버튼을 켜면 GTX·신설 철도 노선, 재개발·재건축 구역, 개발 호재를 겹쳐 볼 수 있습니다(노선·구역을 누르면 상세 팝업).</p>
       </div>
 
       <div class="re-sub"><h3>① 알짜 매물 카드</h3><span class="c" id="reCount">3건</span></div>
@@ -3058,6 +3114,8 @@
     var filter = 'all';
     var fallbackLoading = false;
     var pendingGo = null;
+    var layerState = { gtx: false, redev: false, dev: false };
+    var layerGroups = {};
 
     function esc(s) {
       return String(s == null ? '' : s).replace(/[&<>"']/g, function (ch) {
@@ -3228,6 +3286,316 @@
       return root;
     }
 
+    /* ===== 2026-12-16: 🗺️ 호재 레이어 데이터 (좌표는 OpenStreetMap/Nominatim·공식 고시 기준, 2026-12-16 확인) ===== */
+    var RAIL_LINES = [
+      {
+        name: 'GTX-A', color: '#6d4aff',
+        status: '운행 중: 운정중앙~서울역(2024.12)·수서~동탄(2024.3) · 공사 중: 서울역~수서(삼성역) — 2027 상반기 무정차 통과·2028 삼성역 정차 목표',
+        benefit: '삼성역·수서역이 핵심 거점입니다. 삼성역은 2호선·GTX-A·C·위례신사선이 모이는 영동대로 복합환승센터, 수서역은 SRT·3호선·수인분당선과 환승합니다.',
+        stations: [
+          ['운정중앙', 37.7161, 126.7283, '개통(2024.12)'],
+          ['킨텍스', 37.6650, 126.7475, '개통(2024.12)'],
+          ['대곡', 37.6318, 126.8103, '개통(2024.12)'],
+          ['연신내', 37.6178, 126.9220, '개통(2024.12) · 3·6호선 환승'],
+          ['서울역', 37.5539, 126.9699, '개통(2024.12) · 1·4호선·공항철도·GTX-B 예정'],
+          ['삼성역', 37.5088, 127.0631, '공사 중 · 정차 2028 목표 · 2호선·GTX-C·위례신사선 환승 예정'],
+          ['수서', 37.4873, 127.1017, '개통(2024.3) · SRT·3호선·수인분당선'],
+          ['성남', 37.3937, 127.1206, '개통(2024.3) · 경강선 환승'],
+          ['구성', 37.2994, 127.1058, '개통(2024.6) · 수인분당선 환승'],
+          ['동탄', 37.2004, 127.0956, '개통(2024.3) · SRT·1호선(서동탄) 인접']
+        ],
+        segments: [[0, 4, 'solid'], [4, 6, 'building'], [6, 9, 'solid']]
+      },
+      {
+        name: 'GTX-B', color: '#e8590c',
+        status: '착공: 2024.3 착공식, 민자 구간 2025.8 전 구간 공사·용산~상봉 재정 구간 공구별 공사 중 · 개통 목표 2031년',
+        benefit: '인천대입구~여의도~용산~서울역~청량리~상봉~마석 82.8km·14개 역. 인천·부천에서 서울 도심으로 직결되는 첫 광역급행 노선입니다.',
+        stations: [
+          ['인천대입구', 37.3855, 126.6388, '인천1호선 인접 · 송도'],
+          ['인천시청', 37.4568, 126.7024, '인천1·2호선 환승'],
+          ['부평', 37.4896, 126.7234, '1호선·인천1호선 환승'],
+          ['부천종합운동장', 37.5050, 126.7966, '7호선 환승'],
+          ['신도림', 37.5107, 126.8897, '1·2호선 환승'],
+          ['여의도', 37.5217, 126.9243, '5·9호선 환승'],
+          ['용산', 37.5298, 126.9646, '1호선·KTX·ITX'],
+          ['서울역', 37.5539, 126.9699, '1·4호선·공항철도·GTX-A 환승'],
+          ['청량리', 37.5806, 127.0483, '1호선·수인분당선·경춘선·KTX'],
+          ['상봉', 37.5970, 127.0857, '7호선·경춘선·경의중앙선'],
+          ['별내', 37.6420, 127.1278, '8호선·경춘선 환승'],
+          ['평내호평', 37.6525, 127.2446, '경춘선 환승'],
+          ['마석', 37.6523, 127.3119, '경춘선 환승 · 종점']
+        ],
+        segments: [[0, 12, 'building']]
+      },
+      {
+        name: 'GTX-C', color: '#1e9e5a',
+        status: '본공사 착수(2026.9.15) · 준공 목표 2031.9 — 당초 2028 목표에서 약 3년 지연',
+        benefit: '덕정~창동~광운대~청량리~삼성~양재~수원·상록수 86.46km·14개 역. 창동·광운대(노원권)와 삼성·양재(강남권)가 직결됩니다. 상록수는 금정에서 안산선 방향으로 분기합니다.',
+        stations: [
+          ['덕정', 37.8434, 127.0621, '1호선 환승 · 기점'],
+          ['의정부', 37.7387, 127.0459, '1호선 환승'],
+          ['창동', 37.6532, 127.0477, '1·4호선 환승 · 서울아레나·바이오 메디컬 클러스터'],
+          ['광운대', 37.6237, 127.0618, '1호선 환승'],
+          ['청량리', 37.5806, 127.0483, '1호선·수인분당선·경춘선·KTX'],
+          ['왕십리', 37.5614, 127.0384, '2·5호선·수인분당선·경의중앙선 환승'],
+          ['삼성', 37.5088, 127.0631, '2호선·GTX-A·위례신사선 환승 예정 · 영동대로'],
+          ['양재', 37.4838, 127.0346, '3호선·신분당선 환승'],
+          ['정부과천청사', 37.4265, 126.9898, '4호선 환승'],
+          ['인덕원', 37.4016, 126.9770, '4호선 환승 · 인동선 예정'],
+          ['금정', 37.3723, 126.9434, '1·4호선 환승 · 상록수 분기'],
+          ['의왕', 37.3209, 126.9503, '1호선 환승'],
+          ['수원', 37.2655, 127.0002, '1호선·수인분당선·KTX'],
+          ['상록수', 37.3028, 126.8668, '4호선 환승 · 금정 분기']
+        ],
+        segments: [[0, 12, 'building']],
+        branchPts: [[37.3723, 126.9434], [37.3028, 126.8668]]
+      },
+      {
+        name: '신림선', color: '#5e7dbb',
+        status: '운행 중(2022.5.28 개통) · 11개 역 · 남서울경전철',
+        benefit: '경매 1번 물건(동마아파트, 신림동)이 서울대벤처타운역 도보 약 15분권입니다. 신림2재정비촉진구역과 서부선 남부연장(관악산)으로 이어지는 관악구 핵심 철도입니다.',
+        stations: [
+          ['샛강', 37.5178, 126.9284, '9호선 환승 · 기점'],
+          ['대방', 37.5136, 126.9261, '1호선 환승'],
+          ['서울지방병무청', 37.5060, 126.9227, ''],
+          ['보라매', 37.4997, 126.9197, '7호선 환승'],
+          ['보라매공원', 37.4958, 126.9178, ''],
+          ['보라매병원', 37.4927, 126.9245, ''],
+          ['당곡', 37.4894, 126.9271, ''],
+          ['신림', 37.4852, 126.9296, '2호선 환승'],
+          ['서원', 37.4780, 126.9324, ''],
+          ['서울대벤처타운', 37.4711, 126.9338, '동마아파트·신림2구역 인접'],
+          ['관악산(서울대)', 37.4671, 126.9473, '종점 · 서부선 남부연장 예정']
+        ],
+        segments: [[0, 10, 'solid']]
+      },
+      {
+        name: '서부선(경전철)', color: '#b8860b',
+        status: '사업자 재선정 중(2026.11.25 민자 재공고, 유찰 시 재정 전환) · 미착공 · 개통 2032년 이후 전망',
+        benefit: '새절~서울대입구 15.6km·16개 역. 노량진·여의도·신촌을 한 번에 잇고 남부연장으로 관악산(신림선)과 연결 계획입니다. 관악·동작구 남북 교통 호재입니다.',
+        stations: [
+          ['새절', 37.5911, 126.9134, '6호선 환승 · 기점'],
+          ['명지대앞', 37.5796, 126.9228, '명지대 인문캠퍼스 인근(가칭)'],
+          ['신촌', 37.5550, 126.9370, '2호선 신촌역 환승(가칭)'],
+          ['광흥창', 37.5476, 126.9304, '6호선 환승'],
+          ['여의도', 37.5217, 126.9243, '5·9호선·GTX-B 환승'],
+          ['노량진', 37.5137, 126.9419, '1·9호선 환승 · 노량진뉴타운'],
+          ['장승배기', 37.5055, 126.9405, '7호선 환승'],
+          ['서울대입구', 37.4809, 126.9533, '2호선 환승'],
+          ['관악산', 37.4671, 126.9473, '신림선 환승 예정 · 남부연장 계획']
+        ],
+        segments: [[0, 8, 'plan']]
+      },
+      {
+        name: '위례신사선(경전철)', color: '#d6336c',
+        status: '예타 통과(2026.3.10) · 기본계획 수립 중 · 착공 전(2028 상반기 착공 관측)',
+        benefit: '위례중앙광장~신사 약 14.8km·11개 정거장. 위례중앙~삼성 약 14분, 위례~신사 24분. 삼성역에서 GTX-A·C와 환승하고 청담·봉은사·학여울 등 강남 업무지대를 종단합니다.',
+        stations: [
+          ['위례중앙광장', 37.4730, 127.1419, '위례선 트램 환승 예정 · 기점'],
+          ['가락시장', 37.4925, 127.1186, '3·8호선 환승'],
+          ['학여울', 37.4964, 127.0698, '3호선 환승'],
+          ['삼성', 37.5088, 127.0631, '2호선·GTX-A·C 환승 · 영동대로'],
+          ['봉은사', 37.5148, 127.0631, '9호선 환승'],
+          ['청담', 37.5189, 127.0494, '7호선 환승'],
+          ['신사', 37.5129, 127.0205, '3호선·신분당선 환승 · 종점']
+        ],
+        segments: [[0, 6, 'plan']]
+      }
+    ];
+
+    var REDEV_ZONES = [
+      { name: '신림2재정비촉진구역', type: '재개발', stage: '착공(2026.05.06)', hh: '1,430세대(임대 184)', lat: 37.46567, lng: 126.93004, r: 190,
+        point: '경매 1번 동마아파트가 구역 안입니다. 권리산정기준일 확인이 필수이고, 대우·롯데건설이 지상 28층으로 짓습니다. 신림선 서울대벤처타운역 도보권.' },
+      { name: '노량진뉴타운', type: '재개발', stage: '관리처분 인가(8개 구역) · 2·5·6·8구역 공사 중', hh: '9,032세대(8개 구역)', lat: 37.5126, lng: 126.9421, r: 430,
+        point: '1·9호선 노량진역 환승, 한강변 입지. 1구역 2,992세대·3구역이 2026년 관리처분 인가를 받았고 4·7구역은 이주·철거 단계입니다(2026-09 기준).' },
+      { name: '흑석뉴타운', type: '재개발', stage: '9·11구역 공사 중(2028~ 입주 목표) · 3~8구역 입주 완료', hh: '9,971세대(1·10구역 제외)', lat: 37.5060, lng: 126.9625, r: 400,
+        point: '9호선 흑석역·한강변. 흑석9(디에이치 켄트로나인) 1,540세대·흑석11 1,515세대가 공사 중이고, 공공재개발 2구역은 SH·삼성물산이 사업시행자입니다.' },
+      { name: '방배5구역(디에이치 방배)', type: '재건축', stage: '공사완료·입주(2026.8~9)', hh: '3,064세대', lat: 37.4840, lng: 126.9925, r: 190,
+        point: '방배·서초 재건축 벨트의 선도 단지. 이수역·방배역 사이 초역세권, 최고 33층입니다. 방배6구역(래미안 원페를라)은 2025년 입주했습니다.' },
+      { name: '방배13·14구역', type: '재건축', stage: '13구역 철거 완료·착공 준비 / 14구역 착공', hh: '2,720세대(13구역 2,228·14구역 492)', lat: 37.4780, lng: 126.9910, r: 240,
+        point: '방배포레스트자이(GS건설·13구역)·방배 르엘(롯데건설·14구역). 방배역·사당역 사이입니다.' },
+      { name: '압구정 특별계획구역③', type: '재건축', stage: '조합설립인가', hh: '5,175세대', lat: 37.5275, lng: 127.0330, r: 230,
+        point: '압구정 재건축 6개 구역 중 최대 규모입니다. 압구정역·한강변 입지로 압구정·삼성·대치 재건축 벨트를 이끕니다.' },
+      { name: '은마아파트', type: '재건축', stage: '사업시행인가', hh: '5,850세대', lat: 37.4958, lng: 127.0670, r: 260,
+        point: '대치동 대단지. 신통기획 시즌2 첫 적용으로 49층 계획입니다. 대치·삼성 학원가·업무지대를 끼고 있습니다.' },
+      { name: '대치미도아파트', type: '재건축', stage: '추진위원회 승인', hh: '4,670세대', lat: 37.4936, lng: 127.0705, r: 210,
+        point: '대치동 재건축. 은마와 함께 압구정·삼성·대치 재건축 벨트를 이룹니다.' },
+      { name: '상계동 154-3 일대(상계5동)', type: '재개발', stage: '정비구역 지정(2025.04.17) · 조합설립 준비', hh: '4,591세대(임대 864)', lat: 37.6673, lng: 127.0724, r: 260,
+        point: '신속통합기획 민간재개발, 최고 39층·용적률 285%. 2026년 하반기 조합설립 동의서 징구를 추진합니다.' },
+      { name: '상계주공아파트 재건축', type: '재건축', stage: '신속통합기획 착수 8곳(16개 단지 중)', hh: '16개 단지(단지별 상이)', lat: 37.6625, lng: 127.0590, r: 380,
+        point: '노원권 최대 재건축 군. 4·18·19단지 등 추진위가 구성됐고, 창동역 지구단위계획 용도 상향과 연계됩니다.' },
+      { name: '창동상아1차아파트(창동)', type: '재건축', stage: '사업시행자 지정·시공자 선정(2026.09)', hh: '962세대(694→962)', lat: 37.6552, lng: 127.0448, r: 140,
+        point: '창동역 지구단위계획(용도 상향·높이 150~180m, 2026.12 고시 예정) 수혜 단지입니다. 창동주공 4·18·19단지도 추진위원회를 구성했습니다.' },
+      { name: '백사마을(중계본동 30-3)', type: '재개발', stage: '관리처분 인가(2024.3)·해체 완료(2026.4)·공사 중', hh: '3,178세대(임대 565)', lat: 37.6440, lng: 127.0825, r: 230,
+        point: 'SH·GS건설, 최고 35층 26개 동, 2030년 하반기 준공 목표입니다. 노원구 최대 재개발 사업지입니다.' }
+    ];
+
+    var DEV_SPOTS = [
+      { name: '영동대로 광역복합환승센터', badge: '복합환승센터', icon: '🚉', label: '영동대로 환승센터', lat: 37.5095, lng: 127.0628,
+        stage: '공사 중 — GTX-A 삼성역 무정차 2027 상반기·정차 2028 목표, 2028 완공 목표',
+        point: '삼성역~봉은사역 700m 지하에 GTX-A·C, 위례신사선, 2·9호선이 모이는 환승 허브입니다. 지상은 녹지 광장으로 재생됩니다.' },
+      { name: 'GBC(글로벌비즈니스센터)', badge: '업무·문화', icon: '🏙️', label: 'GBC', lat: 37.5123, lng: 127.0633,
+        stage: '재협상 완료(2025.12) — 49층 3개 동 · 2031년 말 준공 목표 · 공정률 5.6%(2026.1 기준)',
+        point: '옛 한전 부지 7.9만㎡. 공공기여 약 1.98조원이 영동대로 환승센터·탄천보행교 등에 투입됩니다. 삼성역 업무·문화 중심축입니다.' },
+      { name: '잠실 스포츠·MICE 복합공간', badge: '스포츠·MICE', icon: '🏟️', label: '잠실 MICE', lat: 37.5150, lng: 127.0737,
+        stage: '실시협약·민투심 진행(2026) — 2026.12 착공·2032.2 준공 목표',
+        point: '잠실종합운동장 일대 지하 4층~지상 39층. 3만석 돔야구장·전시장 9만㎡·컨벤션·호텔·업무시설이 들어서는 코엑스 2.5배 규모 MICE 거점입니다.' },
+      { name: '창동·상계 서울아레나 & 바이오메디컬 클러스터', badge: '동북권 호재', icon: '🎤', label: '서울아레나', lat: 37.6570, lng: 127.0511,
+        stage: '서울아레나 2023.11 착공·2027 준공 예정(18,300석) · GTX-C 창동역 2026.9 본공사',
+        point: '창동역 일대를 공연·의료·바이오 거점으로 조성합니다. 서울아레나, 창동역 복합환승센터(2027~2031 공사 예정), 바이오메디컬 클러스터가 상계·중계 재건축·재개발과 맞물립니다.' },
+      { name: '용산국제업무지구', badge: '복합도시', icon: '🏢', label: '용산국제업무지구', lat: 37.5285, lng: 126.9583,
+        stage: '기공식(2025.11)·기반시설 공사 — 2028년 부지조성 완료, 2030년 입주 목표',
+        point: '용산역·한강로3가 일대 45.6만㎡. 업무·주거·쇼핑·MICE·문화 복합도시로, 용산역·서울역·GTX-B와 연계돼 서북·서남권 파급이 기대됩니다.' }
+    ];
+
+    function makeLayerPopup(o) {
+      var root = document.createElement('div');
+      root.className = 're-lpop';
+      var hd = document.createElement('div');
+      hd.className = 're-lpop-hd';
+      var t = document.createElement('b');
+      t.textContent = o.title || '';
+      hd.appendChild(t);
+      if (o.badge) {
+        var bg = document.createElement('span');
+        bg.className = 're-lpop-badge';
+        bg.textContent = o.badge;
+        hd.appendChild(bg);
+      }
+      root.appendChild(hd);
+      var rows = o.rows || [];
+      if (rows.length) {
+        var kv = document.createElement('div');
+        kv.className = 're-lpop-kv';
+        rows.forEach(function (r) {
+          if (!r[1]) return;
+          var d = document.createElement('div');
+          var k = document.createElement('span'); k.className = 'k'; k.textContent = r[0];
+          var v = document.createElement('span'); v.className = 'v'; v.textContent = r[1];
+          d.appendChild(k); d.appendChild(v); kv.appendChild(d);
+        });
+        root.appendChild(kv);
+      }
+      if (o.desc) {
+        var p = document.createElement('p');
+        p.className = 're-lpop-desc';
+        p.textContent = o.desc;
+        root.appendChild(p);
+      }
+      if (o.src) {
+        var s = document.createElement('p');
+        s.className = 're-lpop-src';
+        s.textContent = o.src;
+        root.appendChild(s);
+      }
+      return root;
+    }
+
+    function buildLayers() {
+      var POPUP_OPTS = { className: 're-popup', maxWidth: 300, minWidth: 0, offset: L.point(0, -6), autoPanPaddingTopLeft: L.point(14, 14), autoPanPaddingBottomRight: L.point(14, 14), closeButton: true };
+      layerGroups = { gtx: L.layerGroup(), redev: L.layerGroup(), dev: L.layerGroup() };
+
+      RAIL_LINES.forEach(function (line) {
+        var styleFor = function (kind) {
+          if (kind === 'solid') return { color: line.color, weight: 4, opacity: .88, dashArray: null };
+          if (kind === 'building') return { color: line.color, weight: 3.5, opacity: .85, dashArray: '8 6' };
+          return { color: line.color, weight: 3, opacity: .8, dashArray: '2 7' };
+        };
+        var linePopup = function () {
+          return makeLayerPopup({
+            title: line.name,
+            badge: '철도 노선',
+            rows: [['단계', line.status]],
+            desc: line.benefit,
+            src: '기준 2026-12-16 · 국토교통부·서울시 발표 및 보도 정리'
+          });
+        };
+        line.segments.forEach(function (seg) {
+          var pts = [];
+          for (var i = seg[0]; i <= seg[1]; i++) pts.push([line.stations[i][1], line.stations[i][2]]);
+          var pl = L.polyline(pts, styleFor(seg[2]));
+          pl.bindPopup(linePopup(), POPUP_OPTS);
+          pl.addTo(layerGroups.gtx);
+        });
+        if (line.branchPts) {
+          var bpl = L.polyline(line.branchPts, styleFor('building'));
+          bpl.bindPopup(linePopup(), POPUP_OPTS);
+          bpl.addTo(layerGroups.gtx);
+        }
+        line.stations.forEach(function (st) {
+          var cm = L.circleMarker([st[1], st[2]], { radius: 5, color: '#ffffff', weight: 1.5, fillColor: line.color, fillOpacity: 1 });
+          cm.bindPopup(makeLayerPopup({
+            title: st[0] + '역',
+            badge: line.name,
+            rows: [['단계', st[3] || line.status], ['노선', line.name]],
+            desc: line.benefit,
+            src: '기준 2026-12-16'
+          }), POPUP_OPTS);
+          cm.addTo(layerGroups.gtx);
+        });
+      });
+
+      REDEV_ZONES.forEach(function (z) {
+        var isRebuild = z.type === '재건축';
+        var col = isRebuild ? '#d97706' : '#e8402a';
+        var circle = L.circle([z.lat, z.lng], {
+          radius: z.r, color: col, weight: 1.8, opacity: .9, dashArray: isRebuild ? '4 3' : null,
+          fillColor: col, fillOpacity: .12
+        });
+        circle.bindPopup(makeLayerPopup({
+          title: z.name,
+          badge: z.type,
+          rows: [['유형', z.type], ['단계', z.stage], ['세대수', z.hh]],
+          desc: z.point,
+          src: '기준 2026-12-16 · 서울시 정비사업 정보몽땅·구청 고시 정리'
+        }), POPUP_OPTS);
+        circle.addTo(layerGroups.redev);
+      });
+
+      DEV_SPOTS.forEach(function (d) {
+        var icon = L.divIcon({
+          className: 're-dev-icon',
+          html: '<div class="re-dev-badge"><span class="ic">' + esc(d.icon) + '</span><span class="lb">' + esc(d.label) + '</span></div>',
+          iconSize: [0, 0], iconAnchor: [0, 0]
+        });
+        var m = L.marker([d.lat, d.lng], { icon: icon, title: d.name, keyboard: true, riseOnHover: true, zIndexOffset: 260 });
+        m.bindPopup(makeLayerPopup({
+          title: d.name,
+          badge: d.badge,
+          rows: [['현황', d.stage]],
+          desc: d.point,
+          src: '기준 2026-12-16 · 서울시·국토교통부 발표 및 보도 정리'
+        }), POPUP_OPTS);
+        m.addTo(layerGroups.dev);
+      });
+    }
+
+    function updateLayerUi() {
+      Array.prototype.slice.call(sec.querySelectorAll('.re-layer-btn')).forEach(function (b) {
+        var on = !!layerState[b.getAttribute('data-re-layer')];
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      var lg = document.getElementById('reLegend');
+      if (lg) {
+        var any = layerState.gtx || layerState.redev || layerState.dev;
+        lg.hidden = !any;
+        Array.prototype.slice.call(lg.querySelectorAll('[data-legend]')).forEach(function (el) {
+          el.hidden = !layerState[el.getAttribute('data-legend')];
+        });
+      }
+    }
+
+    function setLayer(id, on) {
+      if (!(id in layerState)) return;
+      layerState[id] = !!on;
+      if (map && layerGroups[id]) {
+        if (on) { if (!map.hasLayer(layerGroups[id])) map.addLayer(layerGroups[id]); }
+        else if (map.hasLayer(layerGroups[id])) map.removeLayer(layerGroups[id]);
+      }
+      updateLayerUi();
+    }
+
     function updateZoneLabels() {
       if (!map) return;
       var zoomed = map.getZoom() >= 13;
@@ -3360,6 +3728,12 @@
         }
       });
 
+      buildLayers();
+      ['gtx', 'redev', 'dev'].forEach(function (id) {
+        if (layerState[id] && layerGroups[id]) map.addLayer(layerGroups[id]);
+      });
+      updateLayerUi();
+
       map.on('zoomend', updateZoneLabels);
       applyFilter('all', false);
       if (pendingGo) { var k = pendingGo; pendingGo = null; setTimeout(function () { goToCard(k); }, 120); }
@@ -3411,6 +3785,14 @@
       applyFilter('all', false);
       fitAll(true);
     });
+    Array.prototype.slice.call(sec.querySelectorAll('.re-layer-btn')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var id = b.getAttribute('data-re-layer');
+        ensureMap();
+        setLayer(id, !layerState[id]);
+      });
+    });
+    updateLayerUi();
     sec.addEventListener('click', function (e) {
       var btn = e.target && e.target.closest ? e.target.closest('[data-map-go]') : null;
       if (!btn) return;
@@ -3432,6 +3814,7 @@
     });
     window.addEventListener('load', function () { if (!sec.hasAttribute('hidden')) ensureMap(); });
 
+    updateLayerUi();
     if (!sec.hasAttribute('hidden')) ensureMap();
   })();
 </script>
