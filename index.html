@@ -1969,11 +1969,19 @@
         p.flat.hidden = true;
         p.flat.removeAttribute('data-cat');
         restoreHomes(p);
-        p.groups.forEach(function (g) {
-          g.style.display = (st.cat === 'all' || g.getAttribute('data-cat') === st.cat) ? '' : 'none';
-        });
         vis = p.cards.filter(function (c) { return st.cat === 'all' || c._cat === st.cat; })
                      .sort(function (a, b) { return a._ord - b._ord; });
+        var shown = {};
+        vis.forEach(function (c, i) {
+          var off = !st.expanded && i >= LIMIT;
+          c.classList.toggle('is-limit', off);
+          if (!off) shown[c._cat] = (shown[c._cat] || 0) + 1;
+        });
+        p.groups.forEach(function (g) {
+          var cat = g.getAttribute('data-cat');
+          var okCat = st.cat === 'all' || cat === st.cat;
+          g.style.display = (okCat && shown[cat]) ? '' : 'none';
+        });
       }
       applyLimit(p, vis);
     }
