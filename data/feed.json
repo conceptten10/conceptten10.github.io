@@ -7,13 +7,13 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-16T16:44:26+09:00",
+  "generatedAt": "2026-12-16T18:42:20+09:00",
   "lastUpdated": "2026-12-16",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
     "trials": 29,
     "events": 9,
-    "deals": 59,
+    "deals": 60,
     "realEstate": 3
   },
   "sections": [
@@ -876,7 +876,7 @@
       "id": "deals",
       "name": "쿠팡·공식몰 특가",
       "url": "https://conceptten10.github.io/#deals",
-      "count": 59,
+      "count": 60,
       "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
@@ -1328,6 +1328,29 @@
           ],
           "notes": [],
           "url": "https://link.coupang.com/a/jmbuU1QQcC"
+        },
+        {
+          "title": "[공식몰 패밀리세일] 필립스 슬림쉐이브 S3608/10 전기면도기",
+          "retailer": "공식몰·비주류",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 68,
+          "price": 52900,
+          "originalPrice": 164000,
+          "saving": 111100,
+          "badges": [
+            "필립스 공식몰 · 68%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "입장코드 PHILIPS2026 · 1인 최대 2개 · ~12/22",
+            "자체 결함 외 교환·환불 불가 · 다나와 최저 66,170원보다 13,270원 저렴"
+          ],
+          "url": "https://philips-familysale.co.kr/2026familysales"
         },
         {
           "title": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필, 1.8L, 2개",
