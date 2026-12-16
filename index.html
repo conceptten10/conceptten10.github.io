@@ -18,6 +18,7 @@
 <link rel="canonical" href="https://conceptten10.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="anonymous" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H">
 <style>
   *{box-sizing:border-box}
   :root{
@@ -448,6 +449,71 @@
   .re-links.small .re-link{padding:9px 10px}
   .re-links.small .re-link b{font-size:11px}
 
+  /* ===== 2026-12-16 🗺️ 경매 매물 인터랙티브 지도 (Leaflet + CARTO Voyager) ===== */
+  .re-map-card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;margin:14px 0 4px}
+  .re-map-bar{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:8px}
+  .re-map-chip,.re-map-reset{font-family:inherit;cursor:pointer;font-size:10.5px;font-weight:800;letter-spacing:-.02em;border-radius:999px;padding:6px 9px;line-height:1.2;white-space:nowrap}
+  .re-map-chip{border:1px solid var(--line);background:#fff;color:var(--sub)}
+  .re-map-chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .re-map-chip:active{background:#f1f3f6}
+  .re-map-chip.on:active{background:var(--ink)}
+  .re-map-reset{margin-left:auto;border:1px dashed #cfd4da;background:#fbfbfc;color:var(--sub)}
+  .re-map-reset:active{background:#f1f3f6}
+  #re-map{position:relative;z-index:0;width:100%;height:420px;border-radius:12px;overflow:hidden;background:#e9eef3}
+  .re-map-note{margin:7px 2px 0;font-size:10.5px;line-height:1.5;color:var(--muted);letter-spacing:-.01em}
+  #re-map .leaflet-container{font-family:inherit;background:#e9eef3}
+  #re-map .leaflet-control-attribution{font-size:9px;background:rgba(255,255,255,.82);color:#5b6470}
+  #re-map .leaflet-bar a{color:var(--ink)}
+  .re-map-fail{display:flex;align-items:center;justify-content:center;height:100%;padding:20px;text-align:center;font-size:12px;font-weight:700;color:var(--muted)}
+
+  /* 커스텀 말풍선 핀 */
+  .re-pin-icon{background:none!important;border:0!important}
+  .re-pin{position:absolute;left:0;top:0;transform:translate(-50%,calc(-100% - 6px));display:flex;flex-direction:column;align-items:center;gap:1px;white-space:nowrap;padding:4px 7px 5px;border-radius:10px;border:2px solid #fff;color:#fff;font-size:10.5px;font-weight:800;letter-spacing:-.02em;line-height:1.2;box-shadow:0 3px 10px rgba(16,24,40,.28);background:#1d6feb}
+  .re-pin .l2{font-size:8.5px;font-weight:700;opacity:.94;letter-spacing:-.01em}
+  .re-pin::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);width:0;height:0;border:5px solid transparent;border-top-color:#1d6feb;border-bottom:0}
+  .re-pin.r-green{background:#00915f}
+  .re-pin.r-green::after{border-top-color:#00915f}
+  .re-pin.r-blue{background:#1d6feb}
+  .re-pin.r-blue::after{border-top-color:#1d6feb}
+  .re-pin.r-orange{background:#d97a00}
+  .re-pin.r-orange::after{border-top-color:#d97a00}
+  .re-pin.r-red{background:#c0281a}
+  .re-pin.r-red::after{border-top-color:#c0281a}
+  .re-pin:hover{filter:brightness(1.07)}
+  .re-zone-label{background:none!important;border:0!important}
+  .re-zone-badge{position:absolute;left:0;top:0;transform:translate(-50%,-125%);display:inline-block;white-space:nowrap;background:rgba(255,255,255,.95);border:1px solid #e8402a;color:#c0281a;font-size:9.5px;font-weight:800;letter-spacing:-.01em;padding:2px 6px;border-radius:999px;box-shadow:0 2px 6px rgba(16,24,40,.15)}
+
+  /* 핀 팝업 */
+  .re-popup .leaflet-popup-content-wrapper{border-radius:14px;padding:0;box-shadow:0 8px 28px rgba(16,24,40,.22);border:1px solid var(--line)}
+  .re-popup .leaflet-popup-content{margin:0;width:auto!important;min-width:232px;max-width:268px}
+  .re-popup .leaflet-popup-tip{box-shadow:none}
+  .re-popup .leaflet-popup-close-button{color:var(--muted);font-size:18px;width:26px;height:26px;top:4px;right:4px}
+  .re-pop{padding:12px 13px 11px;font-size:11.5px;line-height:1.45;color:var(--sub);letter-spacing:-.01em}
+  .re-pop-hd{display:flex;align-items:flex-start;gap:6px;margin:0 16px 8px 0}
+  .re-pop-hd b{flex:1 1 auto;min-width:0;font-size:12.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.35}
+  .re-pop-risk{flex:0 0 auto;font-size:10px;font-weight:800;border-radius:7px;padding:3px 6px;white-space:nowrap;background:#f4f5f7;color:var(--sub)}
+  .re-pop-risk.r-green{background:var(--mint-bg);color:var(--mint)}
+  .re-pop-risk.r-blue{background:#e9f1ff;color:#1d6feb}
+  .re-pop-risk.r-orange{background:#fff5e6;color:#b4690e}
+  .re-pop-risk.r-red{background:#fdecea;color:#c0281a}
+  .re-pop-kv{display:flex;flex-direction:column;gap:3px;margin:0 0 8px}
+  .re-pop-kv div{display:flex;align-items:baseline;gap:6px;font-size:11px;line-height:1.45}
+  .re-pop-kv .k{flex:0 0 58px;color:var(--muted);font-weight:700}
+  .re-pop-kv .v{flex:1 1 auto;min-width:0;color:var(--ink);font-weight:800}
+  .re-pop-kv .v.hi{color:var(--red)}
+  .re-pop-kv .v small{font-weight:600;color:var(--muted);font-size:10px;margin-left:2px}
+  .re-pop-warn{background:#fffafa;border:1px solid #f6d9d3;border-radius:9px;padding:7px 8px;font-size:10.5px;line-height:1.5;color:var(--sub);margin:0 0 9px}
+  .re-pop-warn b{color:#c0281a}
+  .re-pop-acts{display:flex;gap:6px}
+  .re-pop-acts button,.re-pop-acts a{flex:1 1 0;text-align:center;text-decoration:none;font-family:inherit;cursor:pointer;font-size:11px;font-weight:800;letter-spacing:-.02em;border-radius:9px;padding:8px 5px;border:1px solid var(--ink);white-space:nowrap;line-height:1.2}
+  .re-pop-acts button{background:var(--ink);color:#fff}
+  .re-pop-acts a{background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center}
+  .re-pop-acts button:active{background:#2a2d33}
+  .re-cta2 .re-mapbtn{flex:1.15 1 0}
+  @media (max-width:640px){
+    #re-map{height:340px}
+  }
+
   /* 4번째 탭: 좁은 화면에서는 짧은 라벨로 바꾸고 카운트 배지는 유지 */
   .mtab .lb.s{display:none}
   @media (max-width:410px){
@@ -460,6 +526,9 @@
     .re-in{flex-basis:112px}
     .re-price{gap:4px;padding:8px 6px}
     .re-price .v{font-size:11px}
+    #re-map{height:330px}
+    .re-map-chip,.re-map-reset{font-size:10px;padding:5px 7px}
+    .re-cta2 button,.re-cta2 a{font-size:10.5px;padding:9px 3px}
   }
 </style>
 
@@ -1905,11 +1974,23 @@
         </div>
       </div>
 
+      <!-- 🗺️ 경매 매물 인터랙티브 지도: 아래 REALESTATE_START~END 안의 .re-card(data-lat·data-lng 등)를 읽어 마커·팝업을 자동 생성 -->
+      <div class="re-map-card" id="reMapCard">
+        <div class="re-map-bar" role="group" aria-label="지도 필터">
+          <button class="re-map-chip on" type="button" data-map-filter="all" aria-pressed="true">전체 보기(<span id="reMapAllN">3</span>)</button>
+          <button class="re-map-chip" type="button" data-map-filter="pick" aria-pressed="false">추천만(<span id="reMapPickN">1</span>)</button>
+          <button class="re-map-chip" type="button" data-map-filter="zone" aria-pressed="false">재건축·정비구역(<span id="reMapZoneN">1</span>)</button>
+          <button class="re-map-reset" type="button" id="reMapReset">서울 전체 맞춤</button>
+        </div>
+        <div id="re-map" role="application" aria-label="부동산 경매 물건 인터랙티브 지도"></div>
+        <p class="re-map-note">핀을 누르면 사건·가격·권리 주의사항 팝업이 열립니다 · 핀 색은 권리 난이도(초록=단순, 파랑=단순~추천, 주황=주의) · 점선 원은 재건축·정비구역 위치를 반경으로 근사한 표시입니다.</p>
+      </div>
+
       <div class="re-sub"><h3>① 알짜 매물 카드</h3><span class="c" id="reCount">3건</span></div>
       <p class="re-note">권리·시세를 확인한 건만 올립니다 · 등기부·매각물건명세서 원문은 입찰 전 직접 열람하세요</p>
 
       <!-- REALESTATE_START :: 새벽 경매 조사가 이 사이 카드만 교체합니다 -->
-      <article class="re-card" data-estate="1">
+      <article class="re-card" data-estate="1" data-lat="37.46455" data-lng="126.93089" data-title="동마" data-name="관악구 신림동 동마아파트 1403호" data-min="30144" data-margin="26" data-risk="단순~주의" data-tags="추천 재건축 정비구역 토지거래허가" data-addr="서울 관악구 호암로 527 (신림동 1699)" data-case="2025타경104585 · 서울중앙지법 임의경매" data-date="12/22(화) 10:00 · 3차(2회 유찰)" data-market="42000" data-market-label="최저 호가" data-real="30700" data-warn="미납관리비 인수 가능 · 토지거래허가구역 · 신림2재정비촉진구역(권리산정기준일 확인 필수)" data-zone="신림2재정비촉진구역" data-zone-lat="37.46567" data-zone-lng="126.93004" data-zone-r="185">
         <div class="top">
           <div class="nm"><b>관악구 신림동 동마아파트 1403호</b><span>전용 59.99㎡(18.15평) · 1995년 · 14/14층 · 서울대벤처타운역 도보 15분</span></div>
           <span class="re-badge safe">추천</span>
@@ -1930,11 +2011,12 @@
         <div class="re-warn"><b>주의</b><p>미납관리비를 인수할 수 있고, 서울 아파트는 전역이 토지거래허가 대상입니다. 신림2재정비촉진구역(관리처분 인가 2021-04-29·착공 단계) 안이라 조합원 지위 양도에 제한이 붙고, <b>권리산정기준일(정비구역 지정 고시일)을 넘겨 취득한 권리는 조합원 분양권이 배제될 수 있어</b> 기준일 확인이 필수입니다.</p></div>
         <div class="re-cta2">
           <button type="button" data-preset="1">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="1">📍 지도에서 보기</button>
           <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
         </div>
       </article>
 
-      <article class="re-card" data-estate="2">
+      <article class="re-card" data-estate="2" data-lat="37.4860" data-lng="127.0032" data-title="힐서리풀" data-name="서초구 서초동 루컴즈힐서리풀 101동 404호" data-min="128000" data-margin="28" data-risk="주의" data-tags="조건부 토지거래허가" data-addr="서울 서초구 명달로 97-13 (서초동 1496-6)" data-case="2025타경104699 · 서울중앙지법 강제경매" data-date="12/22(화) 10:00 · 3차(2회 유찰)" data-market="185000" data-market-label="최저 호가" data-real="132800" data-warn="점유자=채권자 본인 · 민사소송 2024가합111546 계류 → 인도명령·강제집행 대비 · 미납관리비 확인">
         <div class="top">
           <div class="nm"><b>서초구 서초동 루컴즈힐서리풀 101동 404호</b><span>전용 83.92㎡ · 2020년 준공 · 7층 중 4층 · 서초역 도보 23분</span></div>
           <span class="re-badge warn">조건부</span>
@@ -1955,11 +2037,12 @@
         <div class="re-warn"><b>주의</b><p>점유자가 채권자 본인이고 관련 민사소송(2024가합111546)이 계류 중이라 인도명령·강제집행을 각오해야 합니다. 명도비를 넉넉히 잡고 미납관리비를 확인하세요.</p></div>
         <div class="re-cta2">
           <button type="button" data-preset="2">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="2">📍 지도에서 보기</button>
           <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
         </div>
       </article>
 
-      <article class="re-card" data-estate="3">
+      <article class="re-card" data-estate="3" data-lat="37.51305" data-lng="127.05463" data-title="포스코" data-name="강남구 삼성동 삼성동포스코더샵 2002호" data-min="340480" data-margin="16~20" data-risk="단순" data-tags="조건부 토지거래허가" data-addr="서울 강남구 봉은사로 510 (삼성동 146)" data-case="2025타경103751 · 서울중앙지법 강제경매" data-date="2027-01-06(수) 10:00 · 3차(2회 유찰)" data-market="420000" data-market-label="동일타입 매물" data-real="353000" data-warn="토지거래허가 대상 · 60평대 고가로 환금성 제한 · 실거주·장기보유 기준으로 검토">
         <div class="top">
           <div class="nm"><b>강남구 삼성동 삼성동포스코더샵 2002호</b><span>전용 199.20㎡(60.26평) · 2003년 · 22층 중 20층 · 봉은사역 도보 9분</span></div>
           <span class="re-badge warn">조건부</span>
@@ -1980,6 +2063,7 @@
         <div class="re-warn"><b>주의</b><p>토지거래허가 대상이고, 60평대 고가라 되팔 때 시간이 걸립니다. 실거주·보유 기간을 길게 잡을 때만 맞습니다.</p></div>
         <div class="re-cta2">
           <button type="button" data-preset="3">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="3">📍 지도에서 보기</button>
           <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
         </div>
       </article>
@@ -2943,6 +3027,370 @@
     calcAuction();
     calcRebuild();
     calcCheck();
+  })();
+</script>
+
+<!-- Leaflet 1.9.4 (API 키·도메인 제한 없음) -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="anonymous" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH"></script>
+<script>
+  /* ===== 2026-12-16: 🏠 부동산 정보 — 경매 매물 인터랙티브 지도 (Leaflet + CARTO Voyager) ===== */
+  (function () {
+    'use strict';
+    var sec = document.getElementById('realestate');
+    var mapEl = document.getElementById('re-map');
+    if (!sec || !mapEl) return;
+
+    var FALLBACK_SRC = 'https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js';
+    var TILE_URL = 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png';
+    var TILE_ATTR = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>';
+    var SEOUL_BOUNDS = [[37.44, 126.78], [37.70, 127.20]];
+
+    var map = null;
+    var cards = [];
+    var items = [];
+    var zones = [];
+    var filter = 'all';
+    var fallbackLoading = false;
+    var pendingGo = null;
+
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/[&<>"']/g, function (ch) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
+      });
+    }
+    function wonMan(v) {
+      var n = parseFloat(v);
+      if (!isFinite(n)) return '';
+      var sign = n < 0 ? '-' : '';
+      n = Math.abs(n);
+      if (n < 10000) return sign + Math.round(n).toLocaleString('ko-KR') + '만원';
+      var eok = Math.floor(n / 10000), rest = Math.round(n % 10000);
+      return sign + eok + '억' + (rest ? ' ' + rest.toLocaleString('ko-KR') + '만원' : '원');
+    }
+    function eokShort(v) {
+      var n = parseFloat(v);
+      if (!isFinite(n)) return '';
+      if (n >= 10000) return (Math.round((n / 10000) * 100) / 100) + '억';
+      return Math.round(n).toLocaleString('ko-KR') + '만';
+    }
+    function marginNum(m) {
+      var mm = String(m).match(/\d+(\.\d+)?/);
+      return mm ? mm[0] : '';
+    }
+
+    function readCards() {
+      cards = Array.prototype.slice.call(sec.querySelectorAll('.re-card')).map(function (c) {
+        var lat = parseFloat(c.getAttribute('data-lat'));
+        var lng = parseFloat(c.getAttribute('data-lng'));
+        var nm = c.querySelector('.nm b');
+        return {
+          el: c,
+          key: c.getAttribute('data-estate') || '',
+          lat: lat, lng: lng,
+          title: (c.getAttribute('data-title') || (nm ? nm.textContent.trim() : '물건')).trim(),
+          name: (c.getAttribute('data-name') || (nm ? nm.textContent.trim() : '')).trim(),
+          min: c.getAttribute('data-min') || '',
+          margin: c.getAttribute('data-margin') || '',
+          risk: (c.getAttribute('data-risk') || '단순').trim(),
+          tags: (c.getAttribute('data-tags') || '').trim(),
+          addr: c.getAttribute('data-addr') || '',
+          caseName: c.getAttribute('data-case') || '',
+          date: c.getAttribute('data-date') || '',
+          market: c.getAttribute('data-market') || '',
+          marketLabel: c.getAttribute('data-market-label') || '최저 호가',
+          real: c.getAttribute('data-real') || '',
+          warn: c.getAttribute('data-warn') || '',
+          zone: c.getAttribute('data-zone') || '',
+          zoneLat: parseFloat(c.getAttribute('data-zone-lat')) || lat,
+          zoneLng: parseFloat(c.getAttribute('data-zone-lng')) || lng,
+          zoneR: parseFloat(c.getAttribute('data-zone-r')) || 185
+        };
+      }).filter(function (c) { return isFinite(c.lat) && isFinite(c.lng) && c.lat && c.lng; });
+    }
+
+    function matches(c) {
+      if (filter === 'pick') return /(^|\s)추천(\s|$)/.test(c.tags);
+      if (filter === 'zone') return !!c.zone || /재건축|정비구역/.test(c.tags);
+      return true;
+    }
+    function riskClass(risk) {
+      if (/위험/.test(risk)) return 'r-red';
+      if (/단순/.test(risk) && /주의/.test(risk)) return 'r-blue';
+      if (/주의/.test(risk)) return 'r-orange';
+      if (/단순/.test(risk)) return 'r-green';
+      return 'r-blue';
+    }
+    function pinHtml(c) {
+      var cls = riskClass(c.risk);
+      var l1 = esc(c.title) + (c.min ? ' · ' + esc(eokShort(c.min)) : '');
+      var mn = marginNum(c.margin);
+      var l2 = mn ? '안전마진 -' + esc(mn) + '%' : '';
+      return '<div class="re-pin ' + cls + '"><span class="l1">' + l1 + '</span>' +
+        (l2 ? '<span class="l2">' + l2 + '</span>' : '') + '</div>';
+    }
+
+    function makePopup(c) {
+      var root = document.createElement('div');
+      root.className = 're-pop';
+
+      var hd = document.createElement('div');
+      hd.className = 're-pop-hd';
+      var t = document.createElement('b');
+      t.textContent = c.name || c.title;
+      hd.appendChild(t);
+      var risk = document.createElement('span');
+      risk.className = 're-pop-risk ' + riskClass(c.risk);
+      risk.textContent = c.risk;
+      hd.appendChild(risk);
+      root.appendChild(hd);
+
+      var kv = document.createElement('div');
+      kv.className = 're-pop-kv';
+      function row(k, v, hi, small) {
+        if (!v) return;
+        var d = document.createElement('div');
+        var kk = document.createElement('span'); kk.className = 'k'; kk.textContent = k;
+        var vv = document.createElement('span'); vv.className = 'v' + (hi ? ' hi' : ''); vv.textContent = v;
+        if (small) { var sm = document.createElement('small'); sm.textContent = small; vv.appendChild(sm); }
+        d.appendChild(kk); d.appendChild(vv); kv.appendChild(d);
+      }
+      row('사건번호', c.caseName);
+      row('매각기일', c.date);
+      row('최저입찰가', wonMan(c.min), true);
+      row(c.marketLabel, wonMan(c.market));
+      row('실매입가', wonMan(c.real));
+      row('안전마진', c.margin ? String(c.margin).replace('%', '') + '%' : '', false, '(시세 대비)');
+      if (c.zone) row('정비구역', c.zone);
+      row('주소', c.addr);
+      root.appendChild(kv);
+
+      if (c.warn) {
+        var wb = document.createElement('div');
+        wb.className = 're-pop-warn';
+        var wl = document.createElement('b');
+        wl.textContent = '주의 · ';
+        wb.appendChild(wl);
+        wb.appendChild(document.createTextNode(c.warn));
+        root.appendChild(wb);
+      }
+
+      var acts = document.createElement('div');
+      acts.className = 're-pop-acts';
+      var calcBtn = document.createElement('button');
+      calcBtn.type = 'button';
+      calcBtn.textContent = '계산기에 넣기';
+      calcBtn.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        var preset = sec.querySelector('[data-preset="' + c.key + '"]');
+        if (preset) preset.click();
+        if (map) map.closePopup();
+      });
+      var nv = document.createElement('a');
+      nv.href = 'https://map.naver.com/p/search/' + encodeURIComponent(c.addr || c.name || c.title);
+      nv.target = '_blank';
+      nv.rel = 'noopener';
+      nv.textContent = '네이버지도 보기';
+      acts.appendChild(calcBtn);
+      acts.appendChild(nv);
+      root.appendChild(acts);
+      return root;
+    }
+
+    function updateZoneLabels() {
+      if (!map) return;
+      var zoomed = map.getZoom() >= 13;
+      zones.forEach(function (z) {
+        var want = zoomed && map.hasLayer(z.circle);
+        if (want && !map.hasLayer(z.label)) z.label.addTo(map);
+        else if (!want && map.hasLayer(z.label)) map.removeLayer(z.label);
+      });
+    }
+
+    function fitAll(animate) {
+      if (!map) return;
+      var pts = items.map(function (it) { return [it.card.lat, it.card.lng]; });
+      var opts = { paddingTopLeft: [56, 62], paddingBottomRight: [56, 46], maxZoom: 13 };
+      if (!pts.length) {
+        if (animate) map.flyToBounds(SEOUL_BOUNDS); else map.fitBounds(SEOUL_BOUNDS);
+        return;
+      }
+      if (animate) { opts.duration = .7; map.flyToBounds(L.latLngBounds(pts), opts); }
+      else map.fitBounds(L.latLngBounds(pts), opts);
+    }
+
+    function applyFilter(f, animate) {
+      if (!map) return;
+      filter = f;
+      Array.prototype.slice.call(sec.querySelectorAll('.re-map-chip')).forEach(function (b) {
+        var on = b.getAttribute('data-map-filter') === f;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      var visPts = [];
+      items.forEach(function (it) {
+        var show = matches(it.card);
+        if (show) {
+          if (!map.hasLayer(it.marker)) it.marker.addTo(map);
+          visPts.push([it.card.lat, it.card.lng]);
+        } else if (map.hasLayer(it.marker)) {
+          map.removeLayer(it.marker);
+        }
+      });
+      zones.forEach(function (z) {
+        var show = matches(z.card);
+        if (show) { if (!map.hasLayer(z.circle)) z.circle.addTo(map); }
+        else if (map.hasLayer(z.circle)) map.removeLayer(z.circle);
+      });
+      updateZoneLabels();
+      if (animate !== false) {
+        if (visPts.length === 1) map.flyTo(visPts[0], 15, { duration: .7 });
+        else if (visPts.length > 1) map.flyToBounds(L.latLngBounds(visPts), { paddingTopLeft: [56, 62], paddingBottomRight: [56, 46], maxZoom: 13, duration: .7 });
+        else fitAll(true);
+      }
+    }
+
+    function goToCard(key) {
+      ensureMap();
+      if (!map) { pendingGo = key; return; }
+      var found = null;
+      for (var i = 0; i < items.length; i++) {
+        if (items[i].card.key === key) { found = items[i]; break; }
+      }
+      if (!found) return;
+      map.invalidateSize();
+      if (!matches(found.card)) applyFilter('all', false);
+      var mc = document.getElementById('reMapCard');
+      if (mc && mc.scrollIntoView) mc.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      found.marker.openPopup();
+      map.flyTo([found.card.lat, found.card.lng], 15, { duration: .9 });
+    }
+
+    function initMap() {
+      if (map || !window.L) return;
+      map = L.map(mapEl, {
+        center: [37.49, 126.99],
+        zoom: 11,
+        zoomControl: true,
+        scrollWheelZoom: false,
+        attributionControl: true
+      });
+      map.attributionControl.setPrefix('');
+      L.tileLayer(TILE_URL, {
+        subdomains: 'abcd',
+        maxZoom: 19,
+        attribution: TILE_ATTR
+      }).addTo(map);
+
+      items = [];
+      zones = [];
+      cards.forEach(function (c) {
+        var icon = L.divIcon({ className: 're-pin-icon', html: pinHtml(c), iconSize: [0, 0], iconAnchor: [0, 0] });
+        var m = L.marker([c.lat, c.lng], {
+          icon: icon,
+          title: c.name,
+          keyboard: true,
+          riseOnHover: true,
+          zIndexOffset: riskClass(c.risk) === 'r-blue' ? 300 : 100
+        });
+        m.bindPopup(makePopup(c), {
+          className: 're-popup',
+          maxWidth: 300,
+          minWidth: 232,
+          offset: L.point(0, -50),
+          autoPanPadding: L.point(22, 22),
+          closeButton: true
+        });
+        items.push({ card: c, marker: m });
+
+        if (c.zone) {
+          var circle = L.circle([c.zoneLat, c.zoneLng], {
+            radius: c.zoneR, color: '#e8402a', weight: 1.5, opacity: .85, dashArray: '5 5',
+            fillColor: '#e8402a', fillOpacity: .07
+          });
+          circle.on('click', function () { m.openPopup(); });
+          var dLat = c.zoneR / 111320;
+          var label = L.marker([c.zoneLat + dLat, c.zoneLng], {
+            interactive: false,
+            icon: L.divIcon({ className: 're-zone-label', html: '<span class="re-zone-badge">' + esc(c.zone) + '</span>', iconSize: [0, 0], iconAnchor: [0, 0] })
+          });
+          zones.push({ card: c, circle: circle, label: label });
+        }
+      });
+
+      map.on('zoomend', updateZoneLabels);
+      applyFilter('all', false);
+      if (pendingGo) { var k = pendingGo; pendingGo = null; setTimeout(function () { goToCard(k); }, 120); }
+      else { map.invalidateSize(); fitAll(false); }
+      requestAnimationFrame(function () { map.invalidateSize(); if (!pendingGo) fitAll(false); });
+    }
+
+    function ensureMap() {
+      if (sec.hasAttribute('hidden')) return;
+      if (map) { map.invalidateSize(); return; }
+      if (window.L) { initMap(); return; }
+      if (!fallbackLoading) {
+        fallbackLoading = true;
+        var s = document.createElement('script');
+        s.src = FALLBACK_SRC;
+        s.onload = function () { if (!sec.hasAttribute('hidden')) initMap(); };
+        s.onerror = function () {
+          mapEl.innerHTML = '<div class="re-map-fail">지도를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</div>';
+        };
+        document.head.appendChild(s);
+      }
+    }
+
+    function updateChipCounts() {
+      var all = cards.length;
+      var pick = cards.filter(function (c) { return /(^|\s)추천(\s|$)/.test(c.tags); }).length;
+      var zone = cards.filter(function (c) { return !!c.zone || /재건축|정비구역/.test(c.tags); }).length;
+      var a = document.getElementById('reMapAllN'), p = document.getElementById('reMapPickN'), z = document.getElementById('reMapZoneN');
+      if (a) a.textContent = all;
+      if (p) p.textContent = pick;
+      if (z) z.textContent = zone;
+    }
+
+    readCards();
+    updateChipCounts();
+
+    Array.prototype.slice.call(sec.querySelectorAll('.re-map-chip')).forEach(function (b) {
+      b.addEventListener('click', function () {
+        ensureMap();
+        if (!map) return;
+        applyFilter(b.getAttribute('data-map-filter'), true);
+      });
+    });
+    var resetBtn = document.getElementById('reMapReset');
+    if (resetBtn) resetBtn.addEventListener('click', function () {
+      ensureMap();
+      if (!map) return;
+      filter = 'all';
+      applyFilter('all', false);
+      fitAll(true);
+    });
+    sec.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('[data-map-go]') : null;
+      if (!btn) return;
+      e.preventDefault();
+      goToCard(btn.getAttribute('data-map-go'));
+    });
+
+    if (window.MutationObserver) {
+      new MutationObserver(function () {
+        if (sec.hasAttribute('hidden')) return;
+        if (!map) ensureMap();
+        else setTimeout(function () { map.invalidateSize(); updateZoneLabels(); }, 40);
+      }).observe(sec, { attributes: true, attributeFilter: ['hidden'] });
+    }
+    window.addEventListener('hashchange', function () { setTimeout(ensureMap, 30); });
+    document.addEventListener('click', function (e) {
+      var t = e.target && e.target.closest ? e.target.closest('.mtab[data-main="realestate"]') : null;
+      if (t) setTimeout(ensureMap, 30);
+    });
+    window.addEventListener('load', function () { if (!sec.hasAttribute('hidden')) ensureMap(); });
+
+    if (!sec.hasAttribute('hidden')) ensureMap();
   })();
 </script>
 </body>
