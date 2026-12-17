@@ -512,7 +512,7 @@ var GROUPS = [
     }
 
     function updateAffordance() {
-      el.classList.toggle('scrollable', track.scrollWidth - track.clientWidth > 4);
+      el.classList.toggle('scrollable', track.scrollWidth - track.clientWidth > 30);
     }
     updateAffordance();
     if (window.ResizeObserver) { new ResizeObserver(updateAffordance).observe(track); }
