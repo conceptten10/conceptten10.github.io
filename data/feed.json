@@ -7,13 +7,13 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-17T18:11:30+09:00",
+  "generatedAt": "2026-12-17T20:26:15+09:00",
   "lastUpdated": "2026-12-17",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
     "trials": 26,
     "events": 8,
-    "deals": 62,
+    "deals": 63,
     "realEstate": 5
   },
   "sections": [
@@ -788,7 +788,7 @@
       "id": "deals",
       "name": "쿠팡·공식몰 특가",
       "url": "https://conceptten10.github.io/#deals",
-      "count": 62,
+      "count": 63,
       "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
@@ -2022,6 +2022,29 @@
             "1인 최대 1개 · 한진택배 · 할인 전 기존가도 7,560원이라 '가격오류'는 아님 · 같은 10L 겔업 8,900원(상품평 1.7만)보다 저렴 · 네이버 최저가 옥션 6,570원과 같은 수준"
           ],
           "url": "https://bitl.bz/z63cC1"
+        },
+        {
+          "title": "[G마켓] 1+1 아이스마트 iSMART T1 커널형 무선 블루투스 이어폰 5.4",
+          "retailer": "공식몰·비주류",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 8,
+          "price": 14900,
+          "originalPrice": 16370,
+          "saving": 1470,
+          "badges": [
+            "지마켓 · 8%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "1+1(2개) = 개당 7,450원 · 무료배송 · 상품평 1,572개(4.6)",
+            "블랙+블랙 / 화이트+화이트 / 블랙+화이트 3가지 · 생활방수·C타입 · 같은 모델 1개짜리가 8,010원(공식 판매점)에 팔려 두 개 사면 16,020원이라 실제 절감은 1,100원 수준 · '1+1=반값'은 아님"
+          ],
+          "url": "https://bitl.bz/uYBblR"
         }
       ]
     },
