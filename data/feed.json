@@ -7,13 +7,13 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-17T09:02:16+09:00",
+  "generatedAt": "2026-12-17T12:28:38+09:00",
   "lastUpdated": "2026-12-17",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
     "trials": 24,
     "events": 8,
-    "deals": 60,
+    "deals": 61,
     "realEstate": 5
   },
   "sections": [
@@ -742,7 +742,7 @@
       "id": "deals",
       "name": "쿠팡·공식몰 특가",
       "url": "https://conceptten10.github.io/#deals",
-      "count": 60,
+      "count": 61,
       "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
@@ -1853,6 +1853,29 @@
           ],
           "notes": [],
           "url": "https://link.coupang.com/a/jtz01Dd5A4"
+        },
+        {
+          "title": "[G마켓] 주연테크 긱스타 G27U144CM 27인치 4K UHD 144Hz 모니터 (USB-C PD 100W·HDR600)",
+          "retailer": "공식몰·비주류",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 40,
+          "price": 299000,
+          "originalPrice": 499000,
+          "saving": 200000,
+          "badges": [
+            "지마켓 · 정가 40%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "나노IPS · USB-C PD 100W · KVM · 멀티스탠드(피벗·높낮이) · 무료배송",
+            "현대카드+스마일페이 9% 결제할인 시 272,090원 · 다나와 최저 298,990원(무결점 347,240원) · 무결점 옵션 추가금 · 상품평 아직 없는 신상"
+          ],
+          "url": "https://bitl.bz/BGWwOp"
         },
         {
           "title": "G7 블랙 커피, 2g, 100개입",
