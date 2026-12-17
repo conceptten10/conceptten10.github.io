@@ -140,8 +140,8 @@
     border-color:var(--mint);box-shadow:0 0 0 2px rgba(0,145,95,.28), 0 6px 18px rgba(0,145,95,.16);
   }
   .flag{
-    position:absolute;bottom:0;left:0;right:0;z-index:2;background:var(--mint);color:#fff;
-    font-size:10.5px;font-weight:800;text-align:center;padding:4px;letter-spacing:-.01em;
+    position:static;z-index:2;background:var(--mint);color:#fff;
+    font-size:10.5px;font-weight:800;text-align:center;padding:5px 4px;letter-spacing:-.01em;
   }
 
   .empty{
@@ -349,9 +349,10 @@ var ITEMS = [
     if (!target) return;
     state.cat = 'all';
     state.q = '';
-    q.value = no;
+    q.value = '';
     tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t.getAttribute('data-cat') === 'all')); });
     apply();
+    countEl.textContent = no + '번 아이템 표시 중';
     cards.forEach(function (c) { c.classList.remove('highlight'); });
     target.classList.add('highlight');
     var oldFlag = target.querySelector('.flag');
