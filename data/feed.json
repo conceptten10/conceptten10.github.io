@@ -7,13 +7,13 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-17T15:23:45+09:00",
+  "generatedAt": "2026-12-17T18:11:30+09:00",
   "lastUpdated": "2026-12-17",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
     "trials": 26,
     "events": 8,
-    "deals": 61,
+    "deals": 62,
     "realEstate": 5
   },
   "sections": [
@@ -788,7 +788,7 @@
       "id": "deals",
       "name": "쿠팡·공식몰 특가",
       "url": "https://conceptten10.github.io/#deals",
-      "count": 61,
+      "count": 62,
       "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
@@ -1999,6 +1999,29 @@
           ],
           "notes": [],
           "url": "https://link.coupang.com/a/jkNzACS3jw"
+        },
+        {
+          "title": "[G마켓] 와이 액체세제 2.5L×4개 = 총 10L (제조사 직접판매)",
+          "retailer": "공식몰·비주류",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 12,
+          "price": 6590,
+          "originalPrice": 7560,
+          "saving": 970,
+          "badges": [
+            "지마켓 · 12%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "1L당 659원 · 무료배송 · 상품평 4,489개(4.6)",
+            "1인 최대 1개 · 한진택배 · 할인 전 기존가도 7,560원이라 '가격오류'는 아님 · 같은 10L 겔업 8,900원(상품평 1.7만)보다 저렴 · 네이버 최저가 옥션 6,570원과 같은 수준"
+          ],
+          "url": "https://bitl.bz/z63cC1"
         }
       ]
     },
