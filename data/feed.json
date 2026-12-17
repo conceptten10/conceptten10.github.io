@@ -7,11 +7,11 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-17T12:28:38+09:00",
+  "generatedAt": "2026-12-17T15:23:45+09:00",
   "lastUpdated": "2026-12-17",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
-    "trials": 24,
+    "trials": 26,
     "events": 8,
     "deals": 61,
     "realEstate": 5
@@ -21,9 +21,9 @@
       "id": "trials",
       "name": "0원 체험단",
       "url": "https://conceptten10.github.io/#trials",
-      "count": 24,
+      "count": 26,
       "description": "11번가·SSG닷컴·롯데ON·무신사·퀘이사존 무료 체험단. 모집 인원·현재 경쟁률·마감일·리뷰/반납 조건 포함.",
-      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-17 09:00 확인 (오늘의 1픽으로 유나인 쌍화차 1000ml 추가 · 20명 모집에 2,747명 신청 = 약 137:1 · 12/22 마감 · 11번가 상품평만·블로그 불필요. 퀘이사존 CWT NOVA-M 850W/750W 80PLUS 골드 ATX3.1 체험단은 D-DAY · 2명 모집에 28명 신청 = 약 14:1 · 12/17 23:59 마감 · 제품 반납 조건·택배비 착불·반납 확인 후 네이버페이 50,000원. 12/16 마감된 테슬라 후리스·풀빅 샴푸·행운거북이 키캡·SWISSPSHOP 어댑터·농협양곡 균형미·퀘이사존 SUDOKOO 쿨링팬 6건은 정리. 무신사 2건은 보안 확인(Cloudflare)으로 이날 재확인 못 함)",
+      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-17 15:35 확인 (11번가 전 건 신청 인원 갱신 · 신규 코멜라 실리콘 식기건조대(12명·2,035명·약 170:1·12/23 마감)와 넬라 달팽이크림(20명·3,185명·약 159:1·12/22 마감) 2건 추가. 12/17 새로 올라온 10건은 전부 130:1 이상이라 대표 1건(쌍화차)만 유지. 퀘이사존 CWT NOVA-M 850W/750W 80PLUS 골드 ATX3.1 체험단은 D-DAY · 2명 모집에 28명 신청 = 약 14:1 · 12/17 23:59 마감 · 제품 반납 조건·택배비 착불·반납 확인 후 네이버페이 50,000원. 12/16 마감된 테슬라 후리스·풀빅 샴푸·행운거북이 키캡·SWISSPSHOP 어댑터·농협양곡 균형미·퀘이사존 SUDOKOO 쿨링팬 6건은 정리. 무신사 2건은 보안 확인(Cloudflare)으로 재확인 못 함)",
       "items": [
         {
           "title": "CWT NOVA-M 850W/750W 80PLUS 골드 ATX3.1 체험단",
@@ -63,13 +63,59 @@
           "deadline": "D-5",
           "recruitment": "20명 모집",
           "provided": "쌍화차 1000ml 1병 · 쌍화 추출액 96.7% · 12/22 마감 · 발표 12/23 10:00",
-          "applicants": 2747,
-          "competitionRatio": 137,
+          "applicants": 3234,
+          "competitionRatio": 162,
           "notes": [
-            "2,747명 신청 · 약 137:1 (12/17 08:55 기준)"
+            "3,234명 신청 · 약 162:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/29 이내 · 리뷰 12/31~2027-01-10",
           "featured": true
+        },
+        {
+          "title": "코멜라 실리콘 식기건조대 드라잉 매트",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9822510961?epgPrdSeqs=65481,65482,65483,65484",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-6",
+            "12명 모집"
+          ],
+          "deadline": "D-6",
+          "recruitment": "12명 모집",
+          "provided": "실리콘 식기건조대 드라잉 매트 1개 · 12/23 마감",
+          "applicants": 2035,
+          "competitionRatio": 170,
+          "notes": [
+            "2,035명 신청 · 약 170:1 (12/17 15:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
+          "featured": false
+        },
+        {
+          "title": "넬라 허니원스네일 달팽이크림 튜브타입 100g",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/6293604352?epgPrdSeqs=65442",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-5",
+            "20명 모집"
+          ],
+          "deadline": "D-5",
+          "recruitment": "20명 모집",
+          "provided": "달팽이크림 튜브타입 100g 1개 · 12/22 마감",
+          "applicants": 3185,
+          "competitionRatio": 159,
+          "notes": [
+            "3,185명 신청 · 약 159:1 (12/17 15:35 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
+          "featured": false
         },
         {
           "title": "고당도 청송 햇 부사 꿀사과 2kg (10~14과)",
@@ -86,10 +132,10 @@
           "deadline": "D-4",
           "recruitment": "10명 모집",
           "provided": "부사 꿀사과 2kg (2개 구매 시 4.5kg 발송 옵션) · 12/21 마감",
-          "applicants": 4170,
-          "competitionRatio": 417,
+          "applicants": 4454,
+          "competitionRatio": 445,
           "notes": [
-            "4,170명 신청 · 약 417:1 (12/17 08:45 기준)"
+            "4,454명 신청 · 약 445:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -109,10 +155,10 @@
           "deadline": "D-4",
           "recruitment": "25명 모집",
           "provided": "선스크린 50g · 무기자차·해양 선크림 · 12/21 마감",
-          "applicants": 3410,
-          "competitionRatio": 136,
+          "applicants": 3646,
+          "competitionRatio": 146,
           "notes": [
-            "3,410명 신청 · 약 136:1 (12/17 08:45 기준)"
+            "3,646명 신청 · 약 146:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -132,10 +178,10 @@
           "deadline": "D-4",
           "recruitment": "25명 모집",
           "provided": "핑크 톤업 선스크린 50g · SPF50 PA++++ · 12/21 마감",
-          "applicants": 3237,
-          "competitionRatio": 129,
+          "applicants": 3468,
+          "competitionRatio": 139,
           "notes": [
-            "3,237명 신청 · 약 129:1 (12/17 08:45 기준)"
+            "3,468명 신청 · 약 139:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -155,10 +201,10 @@
           "deadline": "D-4",
           "recruitment": "3명 모집",
           "provided": "로제떡볶이 소스 2kg · 12/21 마감",
-          "applicants": 3236,
+          "applicants": 3475,
           "competitionRatio": null,
           "notes": [
-            "3,236명 신청 · 약 1,079:1 (12/17 08:45 기준)"
+            "3,475명 신청 · 약 1,158:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -178,10 +224,10 @@
           "deadline": "D-4",
           "recruitment": "5명 모집",
           "provided": "플리스 기모 비니모자 1개 · 12/21 마감",
-          "applicants": 2899,
-          "competitionRatio": 580,
+          "applicants": 3118,
+          "competitionRatio": 624,
           "notes": [
-            "2,899명 신청 · 약 580:1 (12/17 08:45 기준)"
+            "3,118명 신청 · 약 624:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -201,10 +247,10 @@
           "deadline": "D-4",
           "recruitment": "5명 모집",
           "provided": "맥세이프 투명 케이스 1개 · 12/21 마감",
-          "applicants": 1202,
-          "competitionRatio": 240,
+          "applicants": 1289,
+          "competitionRatio": 258,
           "notes": [
-            "1,202명 신청 · 약 240:1 (12/17 08:45 기준)"
+            "1,289명 신청 · 약 258:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -224,10 +270,10 @@
           "deadline": "D-3",
           "recruitment": "20명 모집",
           "provided": "비타민C 20% 세럼 1병 (옵션 A-주름 미백 비타민C세럼) · 12/20 마감 · 발표 12/21",
-          "applicants": 3932,
-          "competitionRatio": 197,
+          "applicants": 4099,
+          "competitionRatio": 205,
           "notes": [
-            "3,932명 신청 · 약 197:1 (12/17 08:45 기준)"
+            "4,099명 신청 · 약 205:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/24 · 리뷰 12/26~1/5",
           "featured": false
@@ -247,10 +293,10 @@
           "deadline": "D-3",
           "recruitment": "1명 모집",
           "provided": "자석 거치형 구두주걱 63cm 블랙 · 12/20 마감 · 발표 12/21",
-          "applicants": 3232,
+          "applicants": 3383,
           "competitionRatio": null,
           "notes": [
-            "3,232명 신청 · 약 3,232:1 (12/17 08:45 기준)"
+            "3,383명 신청 · 약 3,383:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/24 · 리뷰 12/26~1/5",
           "featured": false
@@ -270,10 +316,10 @@
           "deadline": "D-DAY",
           "recruitment": "100명 모집",
           "provided": "질유래 유산균 30정 1개월분 (정가 37,500원·판매가 15,900원) · 12/17 마감 · 발표 12/18",
-          "applicants": 3948,
-          "competitionRatio": 39,
+          "applicants": 4086,
+          "competitionRatio": 41,
           "notes": [
-            "3,948명 신청 · 약 39:1 (12/17 08:45 기준)"
+            "4,086명 신청 · 약 41:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/23 이내 · 리뷰 12/25~1/4",
           "featured": false
@@ -293,10 +339,10 @@
           "deadline": "D-DAY",
           "recruitment": "100명 모집",
           "provided": "3개월분 180정 1병 (정가 39,000원·판매가 22,900원) · 12/17 마감 · 발표 12/18",
-          "applicants": 4623,
-          "competitionRatio": 46,
+          "applicants": 4780,
+          "competitionRatio": 48,
           "notes": [
-            "4,623명 신청 · 약 46:1 (12/17 08:45 기준)"
+            "4,780명 신청 · 약 48:1 (12/17 15:35 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/23 이내 · 리뷰 12/25~1/4",
           "featured": false
