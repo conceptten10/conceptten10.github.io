@@ -7,13 +7,13 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-18T08:36:22+09:00",
+  "generatedAt": "2026-12-18T09:57:02+09:00",
   "lastUpdated": "2026-12-18",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
     "trials": 22,
     "events": 7,
-    "deals": 63,
+    "deals": 64,
     "realEstate": 7
   },
   "sections": [
@@ -681,7 +681,7 @@
       "id": "deals",
       "name": "쿠팡·공식몰 특가",
       "url": "https://conceptten10.github.io/#deals",
-      "count": 63,
+      "count": 64,
       "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
@@ -1835,6 +1835,29 @@
           ],
           "notes": [],
           "url": "https://link.coupang.com/a/jmn0qvpSCW"
+        },
+        {
+          "title": "[네이버 브랜드] 씨앤케어 에이플러스 A+ 홈캠 500만화소 (국내 서버·아기 울음 감지)",
+          "retailer": "공식몰·비주류",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 38,
+          "price": 79900,
+          "originalPrice": 130000,
+          "saving": 50100,
+          "badges": [
+            "씨앤케어 공식몰 · 38%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "무료배송 · 리뷰 1,348개·평점 4.91 · 아기 울음 감지·프라이버시 모드",
+            "매일 오전 10시 선착순 50% 쿠폰(최대 2만원) 받으면 59,900원 · 12-18 09:55 확인"
+          ],
+          "url": "https://brand.naver.com/aicncare/products/13655599973"
         },
         {
           "title": "비비고 찰보리 감자만두 (냉동), 300g, 2개",
