@@ -7,13 +7,13 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-18T09:57:02+09:00",
+  "generatedAt": "2026-12-18T10:37:40+09:00",
   "lastUpdated": "2026-12-18",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
-    "trials": 22,
-    "events": 7,
-    "deals": 64,
+    "trials": 25,
+    "events": 10,
+    "deals": 67,
     "realEstate": 7
   },
   "sections": [
@@ -21,10 +21,79 @@
       "id": "trials",
       "name": "0원 체험단",
       "url": "https://conceptten10.github.io/#trials",
-      "count": 22,
+      "count": 25,
       "description": "11번가·SSG닷컴·롯데ON·무신사·퀘이사존 무료 체험단. 모집 인원·현재 경쟁률·마감일·리뷰/반납 조건 포함.",
-      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-18 08:35 확인 (12/17 마감 5건 정리: 퀘이사존 CWT NOVA-M·11번가 이너와이 질유산균·더모아필 맥주효모·무신사 풀리 선크림·아씬 콜라겐 토너 → 퀘이사존·무신사 그룹·탭 제거. SSG 신규 CJ 비비고 한입교자 잡채 체험단 추가 — 434g×2·50명 모집·댓글 1,280건 약 26:1·12/23 마감(상세 이미지엔 12/24)·발표 12/28·CJ제일제당 주관. 11번가 12/18 신규 10건은 2~20명 모집에 100:1 이상이고 디지털/가전 8건은 넥스모라 케이스 5명·200:1 이상이라 제외. 롯데ON 신규는 12/18 마감 2~5명 모집뿐. 남은 체험단 신청 인원은 12/17 15:35 기준 유지)",
+      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-18 10:55 확인 (11번가 D-6 신규 11건 중 경쟁률 낮은 3건 추가 — 모아람 재사용 제습제 4개(3+1) 5명·약 123:1·12/24 마감, 5D 입체 방한 마스크 워머 15명·약 37:1, 오드리선 유기농 순면 생리대 스타터 세트 20명·약 16:1 / 11번가 11건 신청 인원을 12/18 10:40 목록 기준으로 갱신(쌍화차 3,605·코멜라 3,505·사과 4,835·구두주걱 3,549 등) / SSG 6건 댓글 수 12/18 10:35~10:45 갱신(비비고 1,919건·파미고 세트 4,718건·넛디바 4,854건) / 롯데ON 5건 신청 수 갱신(무스탕 106명·케라스타즈 127명·시어징크 1,018명·톤업 999명·머스크 951명) / 마감·조기종료로 지울 카드는 없었음)",
       "items": [
+        {
+          "title": "모아람 드라이네스트 재사용 제습제 습기제거제 4개(3+1)",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9637391763?epgPrdSeqs=65518",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-6",
+            "5명 모집"
+          ],
+          "deadline": "D-6",
+          "recruitment": "5명 모집",
+          "provided": "재사용 제습제 4개(3+1) · 옷걸이형·옷장·화장실용 · 12/24 마감 · 발표 12/28",
+          "applicants": 613,
+          "competitionRatio": 123,
+          "notes": [
+            "613명 신청 · 약 123:1 (12/18 10:30 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/31 · 리뷰 1/2~1/12",
+          "featured": true
+        },
+        {
+          "title": "5D 입체 보온 방한 풀커버 마스크 워머 (겨울 방한용품)",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9830269071?epgPrdSeqs=65504,65505,65506",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-6",
+            "15명 모집"
+          ],
+          "deadline": "D-6",
+          "recruitment": "15명 모집",
+          "provided": "5D 입체 보온 방한 마스크 워머 1개 (색상 3종 중 선택) · 12/24 마감 · 발표 12/28",
+          "applicants": 551,
+          "competitionRatio": 37,
+          "notes": [
+            "551명 신청 · 약 37:1 (12/18 10:30 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/31 · 리뷰 1/2~1/12",
+          "featured": false
+        },
+        {
+          "title": "오드리선 유기농 순면 생리대 스타터 세트 4팩",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9822928684?epgPrdSeqs=65508,65509",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-6",
+            "20명 모집"
+          ],
+          "deadline": "D-6",
+          "recruitment": "20명 모집",
+          "provided": "중형1+대형1+팬티라이너1+입는 오버나이트1 스타터 세트 · 12/24 마감 · 발표 12/28",
+          "applicants": 320,
+          "competitionRatio": 16,
+          "notes": [
+            "320명 신청 · 약 16:1 — 오늘 신규 11건 중 경쟁률 최저 (12/18 10:30 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/31 · 리뷰 1/2~1/12",
+          "featured": false
+        },
         {
           "title": "유나인 쌍화차 1000ml 유산균 3000억 cell 첨가 (7~8배 희석)",
           "platform": "11번가",
@@ -40,13 +109,13 @@
           "deadline": "D-4",
           "recruitment": "20명 모집",
           "provided": "쌍화차 1000ml 1병 · 쌍화 추출액 96.7% · 12/22 마감 · 발표 12/23 10:00",
-          "applicants": 3234,
-          "competitionRatio": 162,
+          "applicants": 3605,
+          "competitionRatio": 180,
           "notes": [
-            "3,234명 신청 · 약 162:1 (12/17 15:35 기준)"
+            "3,605명 신청 · 약 180:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/29 이내 · 리뷰 12/31~2027-01-10",
-          "featured": true
+          "featured": false
         },
         {
           "title": "코멜라 실리콘 식기건조대 드라잉 매트",
@@ -63,10 +132,10 @@
           "deadline": "D-5",
           "recruitment": "12명 모집",
           "provided": "실리콘 식기건조대 드라잉 매트 1개 · 12/23 마감",
-          "applicants": 2035,
-          "competitionRatio": 170,
+          "applicants": 3505,
+          "competitionRatio": 292,
           "notes": [
-            "2,035명 신청 · 약 170:1 (12/17 15:35 기준)"
+            "3,505명 신청 · 약 292:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -86,10 +155,10 @@
           "deadline": "D-4",
           "recruitment": "20명 모집",
           "provided": "달팽이크림 튜브타입 100g 1개 · 12/22 마감",
-          "applicants": 3185,
-          "competitionRatio": 159,
+          "applicants": 3525,
+          "competitionRatio": 176,
           "notes": [
-            "3,185명 신청 · 약 159:1 (12/17 15:35 기준)"
+            "3,525명 신청 · 약 176:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -109,10 +178,10 @@
           "deadline": "D-3",
           "recruitment": "10명 모집",
           "provided": "부사 꿀사과 2kg (2개 구매 시 4.5kg 발송 옵션) · 12/21 마감",
-          "applicants": 4454,
-          "competitionRatio": 445,
+          "applicants": 4835,
+          "competitionRatio": 484,
           "notes": [
-            "4,454명 신청 · 약 445:1 (12/17 15:35 기준)"
+            "4,835명 신청 · 약 484:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -132,10 +201,10 @@
           "deadline": "D-3",
           "recruitment": "25명 모집",
           "provided": "선스크린 50g · 무기자차·해양 선크림 · 12/21 마감",
-          "applicants": 3646,
-          "competitionRatio": 146,
+          "applicants": 3922,
+          "competitionRatio": 157,
           "notes": [
-            "3,646명 신청 · 약 146:1 (12/17 15:35 기준)"
+            "3,922명 신청 · 약 157:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -155,10 +224,10 @@
           "deadline": "D-3",
           "recruitment": "25명 모집",
           "provided": "핑크 톤업 선스크린 50g · SPF50 PA++++ · 12/21 마감",
-          "applicants": 3468,
-          "competitionRatio": 139,
+          "applicants": 3732,
+          "competitionRatio": 149,
           "notes": [
-            "3,468명 신청 · 약 139:1 (12/17 15:35 기준)"
+            "3,732명 신청 · 약 149:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -178,10 +247,10 @@
           "deadline": "D-3",
           "recruitment": "3명 모집",
           "provided": "로제떡볶이 소스 2kg · 12/21 마감",
-          "applicants": 3475,
+          "applicants": 3724,
           "competitionRatio": null,
           "notes": [
-            "3,475명 신청 · 약 1,158:1 (12/17 15:35 기준)"
+            "3,724명 신청 · 약 1,241:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -201,10 +270,10 @@
           "deadline": "D-3",
           "recruitment": "5명 모집",
           "provided": "플리스 기모 비니모자 1개 · 12/21 마감",
-          "applicants": 3118,
-          "competitionRatio": 624,
+          "applicants": 3332,
+          "competitionRatio": 666,
           "notes": [
-            "3,118명 신청 · 약 624:1 (12/17 15:35 기준)"
+            "3,332명 신청 · 약 666:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -224,10 +293,10 @@
           "deadline": "D-3",
           "recruitment": "5명 모집",
           "provided": "맥세이프 투명 케이스 1개 · 12/21 마감",
-          "applicants": 1289,
-          "competitionRatio": 258,
+          "applicants": 1383,
+          "competitionRatio": 277,
           "notes": [
-            "1,289명 신청 · 약 258:1 (12/17 15:35 기준)"
+            "1,383명 신청 · 약 277:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
           "featured": false
@@ -247,10 +316,10 @@
           "deadline": "D-2",
           "recruitment": "20명 모집",
           "provided": "비타민C 20% 세럼 1병 (옵션 A-주름 미백 비타민C세럼) · 12/20 마감 · 발표 12/21",
-          "applicants": 4099,
-          "competitionRatio": 205,
+          "applicants": 4323,
+          "competitionRatio": 216,
           "notes": [
-            "4,099명 신청 · 약 205:1 (12/17 15:35 기준)"
+            "4,323명 신청 · 약 216:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/24 · 리뷰 12/26~1/5",
           "featured": false
@@ -270,10 +339,10 @@
           "deadline": "D-2",
           "recruitment": "1명 모집",
           "provided": "자석 거치형 구두주걱 63cm 블랙 · 12/20 마감 · 발표 12/21",
-          "applicants": 3383,
+          "applicants": 3549,
           "competitionRatio": null,
           "notes": [
-            "3,383명 신청 · 약 3,383:1 (12/17 15:35 기준)"
+            "3,549명 신청 · 약 3,549:1 (12/18 10:40 기준)"
           ],
           "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/24 · 리뷰 12/26~1/5",
           "featured": false
@@ -293,10 +362,10 @@
           "deadline": "D-5",
           "recruitment": "50명 모집",
           "provided": "비비고 한입교자 잡채 434g 2봉 (SSG 판매가 7,980원×2 = 약 15,960원 상당) · 12/23 마감 · 발표 12/28",
-          "applicants": 1280,
-          "competitionRatio": 26,
+          "applicants": 1919,
+          "competitionRatio": 38,
           "notes": [
-            "댓글 1,280건 응모 중 · 약 26:1 (12/18 07:47 확인)"
+            "댓글 1,919건 응모 중 · 약 38:1 (12/18 10:35 확인)"
           ],
           "conditions": "기대평 댓글 응모 · CJ제일제당 주관 · MY SSG 마이리뷰 필수(수령 후 7일 내) · 상세 이미지엔 12/24로 적힘",
           "featured": true
@@ -316,10 +385,10 @@
           "deadline": "D-4",
           "recruitment": "25명 모집",
           "provided": "올리브오일 2병(500ml)＋발사믹 콘디멘토 200ml 기프트박스 · 12/22 마감 · 발표 12/24",
-          "applicants": 3014,
-          "competitionRatio": 120,
+          "applicants": 4718,
+          "competitionRatio": 189,
           "notes": [
-            "댓글 3,014건 응모 중 · 약 120:1 (12/16 09:30 확인 · 전날 오전 5:1에서 급등)"
+            "댓글 4,718건 응모 중 · 약 189:1 (12/18 10:35 확인)"
           ],
           "conditions": "기대평 댓글 응모 · (주)토스팜 주관 · MY SSG 마이리뷰 필수 · SSG 회원만(법인·간편가입 불가)",
           "featured": false
@@ -339,10 +408,10 @@
           "deadline": "D-4",
           "recruitment": "50명 모집",
           "provided": "레몬 올리브오일 500ml 1병 (정가 22,900원) · 12/22 마감 · 발표 12/24",
-          "applicants": 1642,
-          "competitionRatio": 33,
+          "applicants": 4646,
+          "competitionRatio": 93,
           "notes": [
-            "댓글 1,642건 응모 중 · 약 33:1 (12/15 15:22 기준)"
+            "댓글 4,646건 응모 중 · 약 93:1 (12/18 10:40 확인)"
           ],
           "conditions": "기대평 댓글 응모 · (주)토스팜 주관 · MY SSG 마이리뷰 필수 · SSG 회원만(법인·간편가입 불가)",
           "featured": false
@@ -362,10 +431,10 @@
           "deadline": "D-4",
           "recruitment": "50명 모집",
           "provided": "발사믹 콘디멘토 200ml 1병 (정가 22,900원) · 12/22 마감 · 발표 12/24",
-          "applicants": 1617,
-          "competitionRatio": 32,
+          "applicants": 4438,
+          "competitionRatio": 89,
           "notes": [
-            "댓글 1,617건 응모 중 · 약 32:1 (12/15 15:25 기준)"
+            "댓글 4,438건 응모 중 · 약 89:1 (12/18 10:40 확인)"
           ],
           "conditions": "기대평 댓글 응모 · (주)토스팜 주관 · MY SSG 마이리뷰 필수 · SSG 회원만(법인·간편가입 불가)",
           "featured": false
@@ -385,10 +454,10 @@
           "deadline": "D-2",
           "recruitment": null,
           "provided": "농심 닭다리너겟 양념치킨맛 130g 1봉 · 12/20 마감 · 발표 12/21",
-          "applicants": 1840,
+          "applicants": 5484,
           "competitionRatio": null,
           "notes": [
-            "댓글 1,840건 응모 중 (12/14 12:31 기준)"
+            "댓글 5,484건 응모 중 (12/18 10:45 확인)"
           ],
           "conditions": "기대평 댓글 응모 · 농심 주관 · 당첨 시 마이리뷰 필수 · SSG 회원만",
           "featured": false
@@ -408,10 +477,10 @@
           "deadline": "D-2",
           "recruitment": "10명 모집",
           "provided": "넛디바 견과바 10명 · 12/20 마감 · 발표 12/21",
-          "applicants": 730,
-          "competitionRatio": null,
+          "applicants": 4854,
+          "competitionRatio": 485,
           "notes": [
-            "댓글 730건 응모 중 (12/14 09:38 기준)"
+            "댓글 4,854건 응모 중 · 약 485:1 (12/18 10:45 확인)"
           ],
           "conditions": "기대평 댓글 응모 · 뚝배기패밀리 주관 · 당첨 시 후기 작성 필수 · SSG 회원만",
           "featured": false
@@ -431,10 +500,10 @@
           "deadline": "D-DAY",
           "recruitment": "2명 모집",
           "provided": "시어링 배색 무스탕 (정가 516,600원) · 12/16~12/18 · 발표 12/21",
-          "applicants": 81,
-          "competitionRatio": 40,
+          "applicants": 106,
+          "competitionRatio": 53,
           "notes": [
-            "81명 신청 · 약 40:1 (12/17 08:36 기준)",
+            "106명 신청 · 약 53:1 (12/18 10:45 확인)",
             "롯데ON 크리에이터 회원만 응모 가능 · 5만원 초과 경품은 제세공과금 안내 별도 · 온라인 상품평"
           ],
           "conditions": "",
@@ -455,10 +524,10 @@
           "deadline": "D-21",
           "recruitment": "4명 모집",
           "provided": "헤어오일 75ml (정가 106,000원) · 12/16~01/08 · 발표 12/21",
-          "applicants": 11,
-          "competitionRatio": 3,
+          "applicants": 127,
+          "competitionRatio": 32,
           "notes": [
-            "11명 신청 · 약 3:1 (12/16 09:20 기준)",
+            "127명 신청 · 약 32:1 (12/18 10:45 확인)",
             "롯데ON 크리에이터 회원만 응모 가능 · 리뷰 1/4~1/8 · 온라인 상품평"
           ],
           "conditions": "",
@@ -479,10 +548,10 @@
           "deadline": "D-2",
           "recruitment": "25명 모집",
           "provided": "논나노 시어징크 선스크린 50g (24,000원) · 12/20 마감 · 발표 12/24",
-          "applicants": 839,
-          "competitionRatio": 34,
+          "applicants": 1018,
+          "competitionRatio": 41,
           "notes": [
-            "839명 신청 · 약 34:1 (12/16 09:35 기준)"
+            "1,018명 신청 · 약 41:1 (12/18 10:45 확인)"
           ],
           "conditions": "롯데ON 상품평만 작성 · 블로그 필요 없음 · 리뷰 12/28~2027/01/11 · 온앤더클럽 1인 1회",
           "featured": true
@@ -502,10 +571,10 @@
           "deadline": "D-2",
           "recruitment": "25명 모집",
           "provided": "핑크 톤업 선스크린 50g (32,000원) · 12/20 마감 · 발표 12/23",
-          "applicants": 823,
-          "competitionRatio": 33,
+          "applicants": 999,
+          "competitionRatio": 40,
           "notes": [
-            "823명 신청 · 약 33:1 (12/16 09:35 기준)"
+            "999명 신청 · 약 40:1 (12/18 10:45 확인)"
           ],
           "conditions": "롯데ON 상품평만 작성 · 블로그 필요 없음 · 리뷰 12/28~2027/01/11 · 온앤더클럽 1인 1회",
           "featured": false
@@ -525,10 +594,10 @@
           "deadline": "D-2",
           "recruitment": "30명 모집",
           "provided": "머스크 미루아르 2ml 샘플 · 12/20 마감 · 발표 12/24",
-          "applicants": 797,
-          "competitionRatio": 27,
+          "applicants": 951,
+          "competitionRatio": 32,
           "notes": [
-            "797명 신청 · 약 27:1 (12/16 09:35 기준)"
+            "951명 신청 · 약 32:1 (12/18 10:45 확인)"
           ],
           "conditions": "롯데ON 상품평만 작성 · 블로그 필요 없음 · 리뷰 12/28~2027/01/11 · 온앤더클럽 1인 1회",
           "featured": false
@@ -539,7 +608,7 @@
       "id": "events",
       "name": "무료 경품",
       "url": "https://conceptten10.github.io/#events",
-      "count": 7,
+      "count": 10,
       "description": "공공기관·지자체·기업의 0원 응모 경품 이벤트. 경품·응모 기간·발표일·참여 방법 포함.",
       "items": [
         {
@@ -562,6 +631,63 @@
           "featured": false
         },
         {
+          "title": "문화체육관광부 「2026 내가 뽑은 정책소통K」 4분기 국민심사 투표",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://www.정책소통k.com",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-5",
+            "700~1,004명"
+          ],
+          "deadline": "D-5",
+          "winnerCount": "700~1,004명",
+          "prize": "아이스 아메리카노 700명(심사 5천명 넘으면 1,000명)·갤럭시 워치9 1~2명·갤럭시 버즈4 프로 2명 (추첨)",
+          "schedule": "응모 12/9~12/23 · 발표 12/29 (당첨자 개별 안내)",
+          "conditions": "정책소통K → 4분기 정책소통 혁신사례 → 상세 하단 '국민 심사 하러 가기' → 장관급·차관급 각 1개 선택 제출하면 자동 응모 · 회원가입 없음 · 3분 · 5만원 이상 경품(워치9·버즈4 프로)은 제세공과금 본인 부담",
+          "featured": true
+        },
+        {
+          "title": "보건복지부·한국건강증진개발원 제16차 미래 건강전략 포럼 사전등록",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://answer.moaform.com/answers/MPx30D",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-4",
+            "57명"
+          ],
+          "deadline": "D-4",
+          "winnerCount": "57명",
+          "prize": "태블릿PC 1명 · 디지털 혈압계 1명 · 기프트카드 1만원권 5명 · 커피 기프티콘 50명 (추첨)",
+          "schedule": "사전등록 ~12/22 14:00 · 포럼 12/22 14:00~17:00 온라인 생중계 (유튜브)",
+          "conditions": "사전등록 폼에 이름·연락처 입력 · 로그인 불필요 · 사전등록자 중 추첨 · 공식 안내 khepi-16forum.imweb.me",
+          "featured": false
+        },
+        {
+          "title": "정부24 '이렇게 바뀌면 좋겠어요' 개선의견 이벤트",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://blog.naver.com/korea_gov/224511579543",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-12",
+            "400명"
+          ],
+          "deadline": "D-12",
+          "winnerCount": "400명",
+          "prize": "네이버페이 1만원권 400명 (1인 1회 당첨)",
+          "schedule": "응모 12/11~12/30 · 발표 2027-01-03",
+          "conditions": "정부24 로그인 후 설문(온동네돌봄·모바일신분증·AI국민비서·서비스 개선 제안 중 선택) 3~5분 · 모든 문항 같은 답·주관식 공백은 불성실 응답으로 제외",
+          "featured": false
+        },
+        {
           "title": "하나자산운용 1Q 200커버드콜액티브 ETF 신규 상장 퀴즈",
           "category": "공공·지자체",
           "categoryId": "govev",
@@ -578,7 +704,7 @@
           "prize": "이디야커피 딸기주스 L 기프티콘 100명 (정답자 중 추첨)",
           "schedule": "응모 12/4~12/20 (폼 응답 12/21 00:00까지) · 발표 2027-01-08 · 당첨 후 7일 내 회신",
           "conditions": "초성 퀴즈 2문항(정답 '주도산업'·'주주환원') + 이름·연락처 · 로그인 불필요 · 두 칸 다 맞혀야 인정",
-          "featured": true
+          "featured": false
         },
         {
           "title": "서울 중구청 '순신의 동작에 한마디' (충무로프렌즈 출시 기념)",
@@ -681,7 +807,7 @@
       "id": "deals",
       "name": "쿠팡·공식몰 특가",
       "url": "https://conceptten10.github.io/#deals",
-      "count": 64,
+      "count": 67,
       "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
@@ -1845,17 +1971,17 @@
           "dealTags": [
             "official"
           ],
-          "discountPercent": 38,
-          "price": 79900,
+          "discountPercent": 41,
+          "price": 75900,
           "originalPrice": 130000,
-          "saving": 50100,
+          "saving": 54100,
           "badges": [
             "씨앤케어 공식몰 · 38%↓",
             "공식몰·비주류"
           ],
           "notes": [
-            "무료배송 · 리뷰 1,348개·평점 4.91 · 아기 울음 감지·프라이버시 모드",
-            "매일 오전 10시 선착순 50% 쿠폰(최대 2만원) 받으면 59,900원 · 12-18 09:55 확인"
+            "무료배송 · 리뷰 1,348개·평점 4.91 · 아기 울음 감지·프라이버시 모드 · 12-18 09:03 75,900원 확인",
+            "매일 오전 10시 선착순 50% 쿠폰(최대 2만원) 받으면 59,900원 · 쿠팡 최저 74,600원 · 12-18 10:45 확인"
           ],
           "url": "https://brand.naver.com/aicncare/products/13655599973"
         },
@@ -1961,6 +2087,75 @@
             "블랙+블랙 / 화이트+화이트 / 블랙+화이트 3가지 · 생활방수·C타입 · 같은 모델 1개짜리가 8,010원(공식 판매점)에 팔려 두 개 사면 16,020원이라 실제 절감은 1,100원 수준 · '1+1=반값'은 아님"
           ],
           "url": "https://bitl.bz/uYBblR"
+        },
+        {
+          "title": "[G마켓] 롯데 PTC 멀티 온풍기 EH-2500 (욕실·화장실·거실, 벽걸이+이동식)",
+          "retailer": "공식몰·비주류",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 5,
+          "price": 68400,
+          "originalPrice": 72000,
+          "saving": 3600,
+          "badges": [
+            "지마켓 · 5%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "2,000W PTC 히터 · 2단 풍량·자동온도조절·리모컨·수건걸이 · 생활방수·과열방지 · 롯데알미늄 스타배송",
+            "다나와 최저 101,370원(14몰)보다 32,970원 저렴(다나와 대비 32.5%↓) · 어제 83,150원보다 14,750원 내림 · 배송비는 결제 조건에 따라 추가될 수 있음 · 상품평 아직 없음 · 12-18 10:25 확인"
+          ],
+          "url": "https://bitl.bz/axFYaN"
+        },
+        {
+          "title": "[G마켓] 미닉스 음식물처리기 더플렌더 MAX MNFD-200G (리퍼S급)",
+          "retailer": "공식몰·비주류",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 7,
+          "price": 339450,
+          "originalPrice": 365000,
+          "saving": 25550,
+          "badges": [
+            "지마켓 · 7%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "3L 대용량 · 분쇄+건조 · 소음 18dB · 자동세척·자동보관 · 활성탄 필터(3~4개월 교체) · 무료배송(CJ택배)",
+            "리퍼S급(재포장) · 다나와 신품 최저 427,980원보다 88,530원 저렴(신품 대비 21%↓) · 반짝특가로 재고 소진 시 종료 · 상품평 아직 없음 · 12-18 10:32 확인"
+          ],
+          "url": "https://bitl.bz/la0Tek"
+        },
+        {
+          "title": "[G마켓] 도루코 뉴베이직 식도+과도 2종세트 (2-2호 칼세트)",
+          "retailer": "공식몰·비주류",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 22,
+          "price": 15330,
+          "originalPrice": 19900,
+          "saving": 4570,
+          "badges": [
+            "지마켓 · 22%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "도루코 공식대리점 · 식도 180mm + 과도 100mm · 무료배송 · 12/22 출발 예정",
+            "다나와 식도 180mm 단품 최저 14,650원에 배송비 3,000원을 더하면 17,650원이라 두 자루에 2,320원 저렴 · 상품평 아직 없음 · 12-18 10:35 확인"
+          ],
+          "url": "https://bitl.bz/5gGlsy"
         }
       ]
     },
