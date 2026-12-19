@@ -7,13 +7,13 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-19T08:48:06+09:00",
+  "generatedAt": "2026-12-19T20:49:12+09:00",
   "lastUpdated": "2026-12-19",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
     "trials": 24,
     "events": 9,
-    "deals": 67,
+    "deals": 68,
     "realEstate": 10
   },
   "sections": [
@@ -764,7 +764,7 @@
       "id": "deals",
       "name": "쿠팡·공식몰 특가",
       "url": "https://conceptten10.github.io/#deals",
-      "count": 67,
+      "count": 68,
       "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
@@ -1782,6 +1782,29 @@
           ],
           "notes": [],
           "url": "https://link.coupang.com/a/jkQJfV1nwq"
+        },
+        {
+          "title": "크리에이티브 페블 SE RGB 스피커 (블랙·화이트)",
+          "retailer": "공식몰·비주류",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 47,
+          "price": 17400,
+          "originalPrice": 32900,
+          "saving": 15500,
+          "badges": [
+            "크리에이티브 공식몰 · 47%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "2.0채널 PC 스피커 · USB-C 전원 · RGB LED · 무료배송 · 리뷰 750개(4.87)",
+            "정가 32,900원 → 17,400원(47%↓) · 스토어 알림받기 쿠폰 적용 시 16,400원 · 무료배송 · 1인 최대 10개 · 12-19 20:52 상품 페이지 확인"
+          ],
+          "url": "https://brand.naver.com/creative/products/10719248138"
         },
         {
           "title": "블루나 본 퓨어 저자극 물티슈 캡형, 100매, 10개",
