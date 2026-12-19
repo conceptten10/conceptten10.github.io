@@ -7,13 +7,13 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-19T20:49:12+09:00",
+  "generatedAt": "2026-12-20T08:11:27+09:00",
   "lastUpdated": "2026-12-19",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
     "trials": 24,
     "events": 9,
-    "deals": 68,
+    "deals": 69,
     "realEstate": 10
   },
   "sections": [
@@ -764,7 +764,7 @@
       "id": "deals",
       "name": "쿠팡·공식몰 특가",
       "url": "https://conceptten10.github.io/#deals",
-      "count": 68,
+      "count": 69,
       "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
@@ -2136,6 +2136,29 @@
             "정가 52,000원 → 판매가 41,600원(20%↓) · 신세계백화점 10% 쿠폰(1만원 이상·최대 3만원·~12/31) 받으면 37,440원 · 상품평 723개·평점 4.6 · 12-19 08:00 확인"
           ],
           "url": "https://bitl.bz/LEfEC1"
+        },
+        {
+          "title": "[G마켓] 독거미 AULA F87Pro V2 8K 기계식 키보드 (밀크커피 저소음축)",
+          "retailer": "공식몰·비주류",
+          "category": "IT·가전",
+          "group": "it",
+          "groupName": "IT·가전",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 13,
+          "price": 49900,
+          "originalPrice": 57070,
+          "saving": 7170,
+          "badges": [
+            "지마켓 · 13%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "유무선(블루투스·2.4GHz) 텐키리스 · 8K 폴링 · 12,000mAh · RGB · 무료배송 · 상품평 16개(4.1)",
+            "기존가 57,070원 → 쿠폰가 53,650원 → 삼성카드 7% 결제할인 시 49,900원(13%↓) · 해외직구(관세·부가세 별도 표기) · 네이버 비교: F87 Pro 저소음 솜사탕축 67,000원 · F87 Pro V2 타 판매처 38,300원+배송비 19,400원=57,700원 → 49,900원이 14~25% 저렴 · 12-20 08:00 확인"
+          ],
+          "url": "https://bitl.bz/Sk6TPK"
         }
       ]
     },
