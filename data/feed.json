@@ -7,13 +7,13 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-20T08:47:09+09:00",
+  "generatedAt": "2026-12-20T20:54:01+09:00",
   "lastUpdated": "2026-12-20",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
     "trials": 24,
     "events": 9,
-    "deals": 69,
+    "deals": 70,
     "realEstate": 13
   },
   "sections": [
@@ -764,7 +764,7 @@
       "id": "deals",
       "name": "쿠팡·공식몰 특가",
       "url": "https://conceptten10.github.io/#deals",
-      "count": 69,
+      "count": 70,
       "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
@@ -2159,6 +2159,29 @@
             "기존가 57,070원 → 쿠폰가 53,650원 → 삼성카드 7% 결제할인 시 49,900원(13%↓) · 해외직구(관세·부가세 별도 표기) · 네이버 비교: F87 Pro 저소음 솜사탕축 67,000원 · F87 Pro V2 타 판매처 38,300원+배송비 19,400원=57,700원 → 49,900원이 14~25% 저렴 · 12-20 08:00 확인"
           ],
           "url": "https://bitl.bz/Sk6TPK"
+        },
+        {
+          "title": "[롯데백화점] 컬럼비아 오크 히버 인터체인지 3IN1 방수 자켓 WE6198 (남성)",
+          "retailer": "공식몰·비주류",
+          "category": "생활·주방",
+          "group": "life",
+          "groupName": "생활·주방",
+          "dealTags": [
+            "official"
+          ],
+          "discountPercent": 33,
+          "price": 127300,
+          "originalPrice": 190000,
+          "saving": 62700,
+          "badges": [
+            "롯데백화점 · 33%↓",
+            "공식몰·비주류"
+          ],
+          "notes": [
+            "남성 · 블랙 95~110 · 경량 패딩 내피 + 방수 자켓 3IN1 · 무료배송 · 리뷰 4.9(17개)",
+            "정가 190,000원 → 127,300원(33%↓) · 네이버 가격비교 최저 127,300원(다음 판매처 146,250원) · 리뷰 4.9(17개)·월간구매 1,144 · 12-20 20:50 확인"
+          ],
+          "url": "https://www.lotteon.com/p/product/LE1222992565"
         }
       ]
     },
