@@ -46,7 +46,7 @@
   a{color:inherit}
 
   /* hero */
-  .hero{padding:26px 0 12px}
+  .hero{padding:14px 0 6px}
   .pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);
     border-radius:999px;padding:5px 11px;font-size:11.5px;font-weight:700;color:var(--sub)}
   .pill .dot{width:6px;height:6px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.16)}
@@ -82,6 +82,14 @@
   .result-line b{font-size:13px;letter-spacing:-.01em}
   .result-line span{font-size:11.5px;color:var(--muted)}
 
+  /* 첫 화면 많이 나간 3개 */
+  .top3{display:flex;gap:6px;margin:8px 0 0}
+  .t3{flex:1;min-width:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 10px;text-align:left;font-family:inherit;cursor:pointer;box-shadow:var(--shadow)}
+  .t3 .t3-no{display:block;font-size:10px;font-weight:800;color:var(--mint);letter-spacing:.01em;font-variant-numeric:tabular-nums}
+  .t3 .t3-t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:2px 0 3px;font-size:11px;font-weight:800;line-height:1.3;letter-spacing:-.02em;color:var(--ink);min-height:28px}
+  .t3 .t3-p{font-size:11.5px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .t3:active{background:#fbfbfc}
+
   /* accordion groups */
   .group{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
   .group-head{width:100%;display:flex;align-items:center;gap:10px;font-family:inherit;text-align:left;
@@ -102,7 +110,7 @@
   .card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:12px;
     transition:border-color .18s ease, box-shadow .18s ease}
   .card.filtered-out{display:none}
-  .card.highlight{border-color:var(--mint);box-shadow:0 0 0 2px rgba(0,145,95,.25), 0 10px 26px rgba(0,145,95,.14)}
+  .card.highlight{border-color:var(--mint);box-shadow:0 0 0 2px rgba(0,145,95,.25), 0 10px 26px rgba(0,145,95,.14);scroll-margin-top:132px}
   /* media: compact horizontal swipe gallery */
   .media{position:relative;background:#f2f4f6}
   .shots{position:relative}
@@ -136,7 +144,7 @@
   .shots:not(.scrollable) .count{display:none}
 
   .body{padding:14px 14px 15px}
-  .hook{margin:0 0 7px;font-size:16px;line-height:1.36;letter-spacing:-.03em;font-weight:800}
+  .hook{margin:0 0 4px;font-size:16px;line-height:1.36;letter-spacing:-.03em;font-weight:800}
   .who{margin:0 0 5px;font-size:11.5px;line-height:1.4;font-weight:800;color:var(--mint);letter-spacing:-.02em}
   .copy{margin:0 0 10px;font-size:13px;line-height:1.64;color:var(--sub);letter-spacing:-.005em}
   .tip{margin:0 0 10px;font-size:12px;line-height:1.58;color:#2b3138;background:#f6faf8;
@@ -144,7 +152,7 @@
   .tip b{display:inline-block;color:var(--mint);font-weight:800;margin-right:4px;font-size:11.5px}
   .points{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 11px}
   .points span{font-size:11px;font-weight:700;color:#2b3138;background:#f3f5f7;border-radius:7px;padding:3px 7px}
-  .meta{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin-bottom:6px}
+  .meta{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin-bottom:9px}
   .price{font-size:17px;font-weight:800;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
   .sold{font-size:10.5px;font-weight:700;color:var(--mint);background:var(--mint-bg);border-radius:6px;padding:2px 6px}
   .rate{font-size:11px;color:var(--muted);font-weight:700}
@@ -230,6 +238,7 @@
     <b id="count">전체 55개</b>
     <span>번호를 외워두면 바로 찾아요</span>
   </div>
+  <div class="top3" id="top3" aria-label="판매량 상위 3개"></div>
 
   <main id="groups"></main>
 
@@ -1934,7 +1943,7 @@ var GROUPS = [
 ]
 },
 {
-"range": "051–060",
+"range": "051–055",
 "title": "겨울 책상·자취·반려동물",
 "sub": "USB 컵 워머 · 데스크 페그보드 · 미니 PTC 온풍기 · 접이식 전기 주전자 · 자동 펫 급식기",
 "nos": [
@@ -1988,10 +1997,13 @@ var GROUPS = [
 
     var counter = many ? '<span class="count">1 / ' + shots.length + '</span>' : '';
 
+    var pm = String(it.sold || '').match(/^(\d+)K\+/);
+    var isPick = pm && parseInt(pm[1], 10) >= 10;
+
     el.innerHTML =
       '<div class="media">' +
         '<span class="num">#' + it.no + '</span>' +
-        (it.sold && /\d+K\+/.test(it.sold) ? '<span class="pick">판매 인기</span>' : '') +
+        (isPick ? '<span class="pick">판매 인기</span>' : '') +
         '<div class="shots">' +
           '<div class="track">' + slides + '</div>' +
           counter + nav + dots +
@@ -2000,14 +2012,14 @@ var GROUPS = [
       '<div class="body">' +
         (it.target ? '<p class="who">' + it.target + '</p>' : '') +
         '<h3 class="hook">' + it.hook + '</h3>' +
-        '<p class="copy">' + it.copy + '</p>' +
-        (it.tip ? '<p class="tip"><b>이렇게도 써요</b>' + it.tip + '</p>' : '') +
-        '<div class="points">' + it.points.map(function (p) { return '<span>' + p + '</span>'; }).join('') + '</div>' +
         '<div class="meta">' +
           '<span class="price">' + won(it.price) + '</span>' +
           (it.sold ? '<span class="sold">판매 ' + it.sold + '</span>' : '') +
           (it.rate ? '<span class="rate">★ ' + it.rate + '</span>' : '') +
         '</div>' +
+        '<p class="copy">' + it.copy + '</p>' +
+        (it.tip ? '<p class="tip"><b>이렇게도 써요</b>' + it.tip + '</p>' : '') +
+        '<div class="points">' + it.points.map(function (p) { return '<span>' + p + '</span>'; }).join('') + '</div>' +
         '<p class="shop"><span>' + it.brand + '</span><i></i><span>' + it.shop + '</span><i></i><span>해외배송</span></p>' +
         '<a class="cta" href="' + it.url + '" target="_blank" rel="noopener noreferrer nofollow sponsored" data-no="' + it.no + '">보러가기 → <span>알리</span></a>' +
       '</div>';
@@ -2037,6 +2049,7 @@ var GROUPS = [
       var open = sec.getAttribute('data-open') === 'true';
       sec.setAttribute('data-open', String(!open));
       head.setAttribute('aria-expanded', String(!open));
+      if (typeof gtag === 'function') gtag('event', 'ideas_group', { range: g.range, open: !open });
     });
 
     sec.appendChild(head);
@@ -2052,6 +2065,28 @@ var GROUPS = [
 
   var cards = Array.prototype.slice.call(groupsEl.querySelectorAll('.card'));
   var sections = Array.prototype.slice.call(groupsEl.querySelectorAll('.group'));
+
+  /* 첫 화면 '많이 나간 3개' 스트립 */
+  var top3El = document.getElementById('top3');
+  if (top3El) {
+    function soldNum(it) {
+      var mm = String(it.sold || '').match(/^(\d+(?:\.\d+)?)K\+/i);
+      if (mm) return parseFloat(mm[1]) * 1000;
+      var n = parseFloat(it.sold);
+      return isFinite(n) ? n : 0;
+    }
+    ITEMS.slice().sort(function (a, b) { return soldNum(b) - soldNum(a); }).slice(0, 3).forEach(function (it) {
+      var tb = document.createElement('button');
+      tb.type = 'button';
+      tb.className = 't3';
+      tb.setAttribute('data-no', it.no);
+      tb.innerHTML = '<span class="t3-no">#' + it.no + (it.sold ? ' · ' + it.sold : '') + '</span>' +
+        '<span class="t3-t">' + it.title + '</span>' +
+        '<span class="t3-p">' + won(it.price) + '</span>';
+      tb.addEventListener('click', function () { focusNo(it.no, 'top3'); });
+      top3El.appendChild(tb);
+    });
+  }
 
   function apply() {
     var term = state.q.trim().toLowerCase();
@@ -2084,7 +2119,11 @@ var GROUPS = [
   }
 
   chips.forEach(function (t) {
-    t.addEventListener('click', function () { state.cat = t.getAttribute('data-cat'); apply(); });
+    t.addEventListener('click', function () {
+      state.cat = t.getAttribute('data-cat');
+      apply();
+      if (typeof gtag === 'function') gtag('event', 'ideas_filter', { cat: state.cat });
+    });
   });
 
   q.addEventListener('input', function () {
@@ -2157,7 +2196,7 @@ var GROUPS = [
   Array.prototype.forEach.call(groupsEl.querySelectorAll('.shots'), initGallery);
 
   /* ?no=003 딥링크: 그룹 자동 펼침 + 하이라이트 */
-  function focusNo(raw) {
+  function focusNo(raw, via) {
     if (!raw) return;
     var m = String(raw).match(/(\d{1,3})/);
     if (!m) return;
@@ -2170,13 +2209,25 @@ var GROUPS = [
     target.closest('.group').querySelector('.group-head').setAttribute('aria-expanded', 'true');
     cards.forEach(function (c) { c.classList.remove('highlight'); });
     target.classList.add('highlight');
-    countEl.textContent = no + '번 아이템 표시 중';
-    setTimeout(function () { target.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 100);
+    countEl.innerHTML = no + '번 아이템 표시 중 <button id="focusClear" type="button" style="border:0;background:none;padding:0;margin-left:6px;font:inherit;font-weight:800;color:#00915f;cursor:pointer">전체 ' + ITEMS.length + '개 보기</button>';
+    var fc = document.getElementById('focusClear');
+    if (fc) fc.addEventListener('click', function () {
+      cards.forEach(function (c) { c.classList.remove('highlight'); });
+      countEl.textContent = '전체 ' + ITEMS.length + '개';
+    });
+    if (typeof gtag === 'function') {
+      gtag('event', 'ideas_deeplink', {
+        item_no: no,
+        via: via || 'load',
+        utm_source: new URLSearchParams(location.search).get('utm_source') || 'direct'
+      });
+    }
+    setTimeout(function () { target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 100);
   }
 
   var params = new URLSearchParams(location.search);
-  focusNo(params.get('no') || location.hash.replace('#', ''));
-  window.addEventListener('hashchange', function () { focusNo(location.hash.replace('#', '')); });
+  focusNo(params.get('no') || location.hash.replace('#', ''), 'load');
+  window.addEventListener('hashchange', function () { focusNo(location.hash.replace('#', ''), 'hash'); });
 
   var toTop = document.getElementById('toTop');
   if (toTop) toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
@@ -2191,7 +2242,10 @@ var GROUPS = [
     if (!/^https?:/i.test(url)) return;
     var host = '';
     try { host = new URL(url).hostname.replace(/^www\./, ''); } catch (err) {}
-    if (host === location.hostname) return;
+    if (host === location.hostname) {
+      if (typeof gtag === 'function') gtag('event', 'ideas_nav', { from: 'ideas', to: 'home' });
+      return;
+    }
     var no = a.getAttribute('data-no') || '';
     var section = 'ideas' + (no ? '|item:' + no : '|footer');
     var text = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100);
