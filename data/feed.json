@@ -7,11 +7,11 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-22T19:27:48+09:00",
-  "lastUpdated": "2026-12-22",
+  "generatedAt": "2026-12-23T08:37:33+09:00",
+  "lastUpdated": "2026-12-23",
   "updateSchedule": "매일 5회 (09·12·15·18·21시대, KST)",
   "counts": {
-    "trials": 11,
+    "trials": 7,
     "events": 6,
     "deals": 69,
     "realEstate": 13
@@ -21,10 +21,33 @@
       "id": "trials",
       "name": "0원 체험단",
       "url": "https://conceptten10.github.io/#trials",
-      "count": 11,
+      "count": 7,
       "description": "11번가·SSG닷컴·롯데ON·무신사·퀘이사존 무료 체험단. 모집 인원·현재 경쟁률·마감일·리뷰/반납 조건 포함.",
-      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-22 19:45 확인 기준",
+      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-23 08:45 확인 기준",
       "items": [
+        {
+          "title": "코멜라 실리콘 식기건조대 드라잉 매트",
+          "platform": "11번가",
+          "platformId": "11st",
+          "url": "https://m.11st.co.kr/trials/products/9822510961?epgPrdSeqs=65481,65482,65483,65484",
+          "free": true,
+          "badges": [
+            "11번가",
+            "0원 무료",
+            "D-DAY",
+            "12명 모집"
+          ],
+          "deadline": "D-DAY",
+          "recruitment": "12명 모집",
+          "provided": "실리콘 식기건조대 드라잉 매트 1개 · 12/23 마감",
+          "applicants": 4492,
+          "competitionRatio": 374,
+          "notes": [
+            "4,492명 신청 · 약 374:1 (12/20 08:50 기준)"
+          ],
+          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
+          "featured": true
+        },
         {
           "title": "모아람 드라이네스트 재사용 제습제 습기제거제 4개(3+1)",
           "platform": "11번가",
@@ -34,10 +57,10 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-2",
+            "D-1",
             "5명 모집"
           ],
-          "deadline": "D-2",
+          "deadline": "D-1",
           "recruitment": "5명 모집",
           "provided": "재사용 제습제 4개(3+1) · 옷걸이형·옷장·화장실용 · 12/24 마감 · 발표 12/28",
           "applicants": 3930,
@@ -57,10 +80,10 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-2",
+            "D-1",
             "15명 모집"
           ],
-          "deadline": "D-2",
+          "deadline": "D-1",
           "recruitment": "15명 모집",
           "provided": "5D 입체 보온 방한 마스크 워머 1개 (색상 3종 중 선택) · 12/24 마감 · 발표 12/28",
           "applicants": 3405,
@@ -80,10 +103,10 @@
           "badges": [
             "11번가",
             "0원 무료",
-            "D-2",
+            "D-1",
             "20명 모집"
           ],
-          "deadline": "D-2",
+          "deadline": "D-1",
           "recruitment": "20명 모집",
           "provided": "중형1+대형1+팬티라이너1+입는 오버나이트1 스타터 세트 · 12/24 마감 · 발표 12/28",
           "applicants": 2681,
@@ -95,142 +118,27 @@
           "featured": false
         },
         {
-          "title": "유나인 쌍화차 1000ml 유산균 3000억 cell 첨가 (7~8배 희석)",
-          "platform": "11번가",
-          "platformId": "11st",
-          "url": "https://m.11st.co.kr/trials/products/9820176737?epgPrdSeqs=65472",
+          "title": "해피문데이 유기농 순면 커버 체험단 (팬티라이너 롱 40P·생리대 중형 16P·대형 16P·입는 오버나이트 M·L 6P 중 택1)",
+          "platform": "SSG닷컴",
+          "platformId": "ssg",
+          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024999&domainSiteNo=6005",
           "free": true,
           "badges": [
-            "11번가",
+            "SSG닷컴",
             "0원 무료",
-            "D-DAY",
-            "20명 모집"
+            "D-4",
+            "250명 (5종×50명)"
           ],
-          "deadline": "D-DAY",
-          "recruitment": "20명 모집",
-          "provided": "쌍화차 1000ml 1병 · 쌍화 추출액 96.7% · 12/22 마감 · 발표 12/23 10:00",
-          "applicants": 4783,
-          "competitionRatio": 239,
+          "deadline": "D-4",
+          "recruitment": null,
+          "provided": "유기농 순면 커버 5종 중 택1 (팬티라이너 롱 40P·생리대 중형 16P·대형 16P·입는 오버나이트 M/L 6P) · 상품가 9,000~10,900원 · 12/27 마감 · 발표 12/28",
+          "applicants": 714,
+          "competitionRatio": 3,
           "notes": [
-            "4,783명 신청 · 약 239:1 (12/22 19:30 기준)"
+            "댓글 714건 응모 중 · 약 3:1 (12/23 08:08 확인)"
           ],
-          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발송 12/29 이내 · 리뷰 12/31~2027-01-10",
+          "conditions": "기대평 댓글 응모 · 샘플 선택 후 개인정보 제공·운영방침 동의 · ID당 1회 · MY SSG 마이리뷰 필수(수령 후 7일 내) · 발송 12/29부터 순차",
           "featured": true
-        },
-        {
-          "title": "코멜라 실리콘 식기건조대 드라잉 매트",
-          "platform": "11번가",
-          "platformId": "11st",
-          "url": "https://m.11st.co.kr/trials/products/9822510961?epgPrdSeqs=65481,65482,65483,65484",
-          "free": true,
-          "badges": [
-            "11번가",
-            "0원 무료",
-            "D-1",
-            "12명 모집"
-          ],
-          "deadline": "D-1",
-          "recruitment": "12명 모집",
-          "provided": "실리콘 식기건조대 드라잉 매트 1개 · 12/23 마감",
-          "applicants": 4492,
-          "competitionRatio": 374,
-          "notes": [
-            "4,492명 신청 · 약 374:1 (12/20 08:50 기준)"
-          ],
-          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
-          "featured": false
-        },
-        {
-          "title": "넬라 허니원스네일 달팽이크림 튜브타입 100g",
-          "platform": "11번가",
-          "platformId": "11st",
-          "url": "https://m.11st.co.kr/trials/products/6293604352?epgPrdSeqs=65442",
-          "free": true,
-          "badges": [
-            "11번가",
-            "0원 무료",
-            "D-DAY",
-            "20명 모집"
-          ],
-          "deadline": "D-DAY",
-          "recruitment": "20명 모집",
-          "provided": "달팽이크림 튜브타입 100g 1개 · 12/22 마감",
-          "applicants": 4627,
-          "competitionRatio": 231,
-          "notes": [
-            "4,627명 신청 · 약 231:1 (12/22 19:30 기준)"
-          ],
-          "conditions": "11번가 상품평만 작성 · 블로그 필요 없음 · 발표·발송일은 상세 확인",
-          "featured": false
-        },
-        {
-          "title": "파미고 레몬 프리미엄 올리브유 3종 선물세트 (엑스트라버진·레몬 오일 500ml + 발사믹 200ml)",
-          "platform": "SSG닷컴",
-          "platformId": "ssg",
-          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024954&domainSiteNo=6005",
-          "free": true,
-          "badges": [
-            "SSG닷컴",
-            "0원 무료",
-            "D-DAY",
-            "25명 모집"
-          ],
-          "deadline": "D-DAY",
-          "recruitment": "25명 모집",
-          "provided": "올리브오일 2병(500ml)＋발사믹 콘디멘토 200ml 기프트박스 · 12/22 마감 · 발표 12/24",
-          "applicants": 4718,
-          "competitionRatio": 189,
-          "notes": [
-            "댓글 4,718건 응모 중 · 약 189:1 (12/18 10:35 확인)"
-          ],
-          "conditions": "기대평 댓글 응모 · (주)토스팜 주관 · MY SSG 마이리뷰 필수 · SSG 회원만(법인·간편가입 불가)",
-          "featured": true
-        },
-        {
-          "title": "파미고 엑스트라버진 올리브오일 위드 레몬 500ml",
-          "platform": "SSG닷컴",
-          "platformId": "ssg",
-          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024955&domainSiteNo=6005",
-          "free": true,
-          "badges": [
-            "SSG닷컴",
-            "0원 무료",
-            "D-DAY",
-            "50명 모집"
-          ],
-          "deadline": "D-DAY",
-          "recruitment": "50명 모집",
-          "provided": "레몬 올리브오일 500ml 1병 (정가 22,900원) · 12/22 마감 · 발표 12/24",
-          "applicants": 4646,
-          "competitionRatio": 93,
-          "notes": [
-            "댓글 4,646건 응모 중 · 약 93:1 (12/18 10:40 확인)"
-          ],
-          "conditions": "기대평 댓글 응모 · (주)토스팜 주관 · MY SSG 마이리뷰 필수 · SSG 회원만(법인·간편가입 불가)",
-          "featured": false
-        },
-        {
-          "title": "파미고 발사믹 콘디멘토 200ml (6년 숙성)",
-          "platform": "SSG닷컴",
-          "platformId": "ssg",
-          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024953&domainSiteNo=6005",
-          "free": true,
-          "badges": [
-            "SSG닷컴",
-            "0원 무료",
-            "D-DAY",
-            "50명 모집"
-          ],
-          "deadline": "D-DAY",
-          "recruitment": "50명 모집",
-          "provided": "발사믹 콘디멘토 200ml 1병 (정가 22,900원) · 12/22 마감 · 발표 12/24",
-          "applicants": 4438,
-          "competitionRatio": 89,
-          "notes": [
-            "댓글 4,438건 응모 중 · 약 89:1 (12/18 10:40 확인)"
-          ],
-          "conditions": "기대평 댓글 응모 · (주)토스팜 주관 · MY SSG 마이리뷰 필수 · SSG 회원만(법인·간편가입 불가)",
-          "featured": false
         },
         {
           "title": "CJ 비비고 한입교자 잡채 체험단 (434g×2)",
@@ -241,10 +149,10 @@
           "badges": [
             "SSG닷컴",
             "0원 무료",
-            "D-1",
+            "D-DAY",
             "50명 모집"
           ],
-          "deadline": "D-1",
+          "deadline": "D-DAY",
           "recruitment": "50명 모집",
           "provided": "비비고 한입교자 잡채 434g 2봉 (SSG 판매가 7,980원×2 = 약 15,960원 상당) · 12/23 마감 · 발표 12/28",
           "applicants": 1919,
@@ -264,10 +172,10 @@
           "badges": [
             "롯데ON",
             "0원 무료",
-            "D-17",
+            "D-16",
             "4명 모집"
           ],
-          "deadline": "D-17",
+          "deadline": "D-16",
           "recruitment": "4명 모집",
           "provided": "헤어오일 75ml (정가 106,000원) · 12/16~01/08 · 발표 12/21",
           "applicants": 172,
@@ -297,10 +205,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-1",
+            "D-DAY",
             "700~1,004명"
           ],
-          "deadline": "D-1",
+          "deadline": "D-DAY",
           "winnerCount": "700~1,004명",
           "prize": "아이스 아메리카노 700명(심사 5천명 넘으면 1,000명)·갤럭시 워치9 1~2명·갤럭시 버즈4 프로 2명 (추첨)",
           "schedule": "응모 12/9~12/23 · 발표 12/29 (당첨자 개별 안내)",
@@ -316,10 +224,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-8",
+            "D-7",
             "400명"
           ],
-          "deadline": "D-8",
+          "deadline": "D-7",
           "winnerCount": "400명",
           "prize": "네이버페이 1만원권 400명 (1인 1회 당첨)",
           "schedule": "응모 12/11~12/30 · 발표 2027-01-03",
@@ -335,10 +243,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-2",
+            "D-1",
             "200명"
           ],
-          "deadline": "D-2",
+          "deadline": "D-1",
           "winnerCount": "200명",
           "prize": "네이버페이 포인트 5,000원권 200명 (추첨)",
           "schedule": "응모 12/11~12/24 · 발표 12/30 경륜경정 공식 SNS",
@@ -354,10 +262,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-3",
+            "D-2",
             "15명"
           ],
-          "deadline": "D-3",
+          "deadline": "D-2",
           "winnerCount": "15명",
           "prize": "편의점 기프티콘 15명",
           "schedule": "응모 11/9~12/25 23:30 · 발표 12/31 17:00",
@@ -373,10 +281,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-9",
+            "D-8",
             "200명"
           ],
-          "deadline": "D-9",
+          "deadline": "D-8",
           "winnerCount": "200명",
           "prize": "장보기 상품권 1만원 5명 · 문화상품권 5천원 20명 · 편의점 2천원 175명",
           "schedule": "응모 12/7~12/31 · 발표 2027-01-08 (개별 안내)",
@@ -392,10 +300,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-13",
+            "D-12",
             "150명"
           ],
-          "deadline": "D-13",
+          "deadline": "D-12",
           "winnerCount": "150명",
           "prize": "부산 온기 꾸러미 (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 괄사)",
           "schedule": "응모 12/2~2027-01-04 · 발표 2027-01-07",
@@ -860,7 +768,7 @@
             "공식몰·비주류"
           ],
           "notes": [
-            "입장코드 PHILIPS2026 · 1인 최대 2개 · ~12/22",
+            "입장코드 PHILIPS2026 · 1인 최대 2개 · 12/23 08:40 구매 가능 확인(종료일 미표기)",
             "자체 결함 외 교환·환불 불가 · 다나와 최저 66,170원보다 13,270원 저렴"
           ],
           "url": "https://philips-familysale.co.kr/2026familysales"
@@ -2095,7 +2003,7 @@
             },
             {
               "label": "매각기일",
-              "text": "12/24(목) 10:00 3차 · 2회 유찰 · 입찰 5일 전"
+              "text": "12/24(목) 10:00 3차 · 2회 유찰 · 입찰 1일 전"
             },
             {
               "label": "실매입",
@@ -2143,7 +2051,7 @@
             },
             {
               "label": "매각기일",
-              "text": "12/23(수) 10:00 3차 · 2회 유찰 · 입찰 3일 전"
+              "text": "12/23(수) 10:00 3차 · 2회 유찰 · 오늘 입찰"
             },
             {
               "label": "실매입",
