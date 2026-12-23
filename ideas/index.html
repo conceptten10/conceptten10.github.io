@@ -82,8 +82,23 @@
   .result-line b{font-size:13px;letter-spacing:-.01em}
   .result-line span{font-size:11.5px;color:var(--muted)}
 
-  /* 첫 화면 많이 나간 3개 */
-  .top3{display:flex;gap:6px;margin:8px 0 0}
+  /* 첫 화면 추천 스트립: 오늘의 픽 · 인기 TOP · 신상 픽 */
+  .toppicks{margin:8px 0 0}
+  .top-bar{display:flex;align-items:center;gap:6px;margin-bottom:6px}
+  .top-tabs{display:flex;gap:4px;min-width:0;overflow-x:auto;scrollbar-width:none}
+  .top-tabs::-webkit-scrollbar{display:none}
+  .tt{flex:0 0 auto;font-family:inherit;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--sub);
+    font-size:11.5px;font-weight:800;letter-spacing:-.02em;border-radius:999px;padding:5px 10px;white-space:nowrap}
+  .tt[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .tt-shuffle{flex:0 0 auto;margin-left:auto;font-family:inherit;cursor:pointer;border:1px solid #bfe6d5;background:var(--mint-bg);
+    color:var(--mint);font-size:11px;font-weight:800;letter-spacing:-.02em;border-radius:999px;padding:5px 9px;white-space:nowrap}
+  .tt-shuffle:active{transform:scale(.97)}
+  .top3{display:flex;gap:6px}
+  .top3.swap .t3{animation:t3in .24s ease both}
+  .top3.swap .t3:nth-child(2){animation-delay:.04s}
+  .top3.swap .t3:nth-child(3){animation-delay:.08s}
+  @keyframes t3in{from{opacity:.25;transform:translateY(4px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.top3.swap .t3{animation:none}}
   .t3{flex:1;min-width:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 10px;text-align:left;font-family:inherit;cursor:pointer;box-shadow:var(--shadow)}
   .t3 .t3-no{display:block;font-size:10px;font-weight:800;color:var(--mint);letter-spacing:.01em;font-variant-numeric:tabular-nums}
   .t3 .t3-t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:2px 0 3px;font-size:11px;font-weight:800;line-height:1.3;letter-spacing:-.02em;color:var(--ink);min-height:28px}
@@ -238,7 +253,17 @@
     <b id="count">전체 60개</b>
     <span>번호를 외워두면 바로 찾아요</span>
   </div>
-  <div class="top3" id="top3" aria-label="판매량 상위 3개"></div>
+  <section class="toppicks" id="top3" aria-label="추천 아이템">
+    <div class="top-bar">
+      <div class="top-tabs" role="tablist" aria-label="추천 모드">
+        <button class="tt" role="tab" type="button" data-mode="pick" aria-selected="true">오늘의 픽</button>
+        <button class="tt" role="tab" type="button" data-mode="hot" aria-selected="false">인기 TOP</button>
+        <button class="tt" role="tab" type="button" data-mode="new" aria-selected="false">신상 픽</button>
+      </div>
+      <button class="tt-shuffle" id="topShuffle" type="button" aria-label="다른 추천 보기">🔄 다른 추천 보기</button>
+    </div>
+    <div class="top3" id="top3Cards"></div>
+  </section>
 
   <main id="groups"></main>
 
@@ -250,6 +275,7 @@
       <li>가격은 2026-12-23에 상품 페이지에서 직접 확인한 알리익스프레스 한국 표시가(원화)예요. 카드에 적힌 금액은 그 페이지에 실제로 뜨는 판매가입니다.</li>
       <li>신규 회원 혜택가, Choice 한정 특가처럼 기간이 정해진 가격이 섞여 있어요. 특가가 끝나면 원가로 돌아갈 수 있으니 결제 직전 금액을 한 번 더 확인하세요. 쿠폰·옵션·배송비에 따라 달라질 수도 있어요.</li>
       <li>판매량·평점이 확인되는 상품만 실었고, 품절되면 내릴게요.</li>
+      <li>맨 위 추천 3개는 평점·판매량·계절감을 보고 그날그날 다른 조합으로 골라요. <b>🔄 다른 추천 보기</b>로 넘겨볼 수 있어요.</li>
     </ul>
   </section>
 
@@ -2206,26 +2232,148 @@ var GROUPS = [
   var cards = Array.prototype.slice.call(groupsEl.querySelectorAll('.card'));
   var sections = Array.prototype.slice.call(groupsEl.querySelectorAll('.group'));
 
-  /* 첫 화면 '많이 나간 3개' 스트립 */
-  var top3El = document.getElementById('top3');
-  if (top3El) {
+  /* 첫 화면 추천 스트립: 오늘의 픽(날짜 시드) · 인기 TOP · 신상 픽 · 다른 추천 보기 */
+  var topWrap = document.getElementById('top3');
+  if (topWrap) {
+    var topCards = document.getElementById('top3Cards');
+    var topShuffleBtn = document.getElementById('topShuffle');
+    var topTabs = Array.prototype.slice.call(topWrap.querySelectorAll('.tt'));
+    var WINTER_RE = /겨울|방한|발열|온풍|온열|히터|난로|장갑|손난로|플리스|이불|담요|발시린|방풍/;
+
     function soldNum(it) {
       var mm = String(it.sold || '').match(/^(\d+(?:\.\d+)?)K\+/i);
       if (mm) return parseFloat(mm[1]) * 1000;
       var n = parseFloat(it.sold);
       return isFinite(n) ? n : 0;
     }
-    ITEMS.slice().sort(function (a, b) { return soldNum(b) - soldNum(a); }).slice(0, 3).forEach(function (it) {
-      var tb = document.createElement('button');
-      tb.type = 'button';
-      tb.className = 't3';
-      tb.setAttribute('data-no', it.no);
-      tb.innerHTML = '<span class="t3-no">#' + it.no + (it.sold ? ' · ' + it.sold : '') + '</span>' +
-        '<span class="t3-t">' + it.title + '</span>' +
-        '<span class="t3-p">' + won(it.price) + '</span>';
-      tb.addEventListener('click', function () { focusNo(it.no, 'top3'); });
-      top3El.appendChild(tb);
+    function noNum(it) { return parseInt(it.no, 10) || 0; }
+    function isWinter(it) {
+      return WINTER_RE.test(it.title + ' ' + (it.tags || '') + ' ' + (it.points || []).join(' '));
+    }
+    /* 오늘의 픽 풀: 겨울 시즌템 · 평점 4.8+ 이면서 인기(5K+/10K+) 또는 최근 신상(051~060) */
+    var pickPool = ITEMS.filter(function (it) {
+      return isWinter(it) || ((parseFloat(it.rate) || 0) >= 4.8 && (soldNum(it) >= 5000 || noNum(it) >= 51));
     });
+    /* 인기 TOP 풀: 누적 10K+ (009·014·016·019·024·035·038·057) */
+    var hotPool = ITEMS.filter(function (it) { return soldNum(it) >= 10000; });
+    /* 신상 풀: 056~060 */
+    var newPool = ITEMS.filter(function (it) { return noNum(it) >= 56; });
+
+    /* KST 날짜 시드 */
+    function kstSeed() {
+      var d = new Date(Date.now() + 9 * 3600 * 1000);
+      return d.getUTCFullYear() * 10000 + (d.getUTCMonth() + 1) * 100 + d.getUTCDate();
+    }
+    function rand(seed) {
+      var a = seed >>> 0;
+      return function () {
+        a = (a + 0x6D2B79F5) >>> 0;
+        var t = Math.imul(a ^ (a >>> 15), a | 1);
+        t = (t + Math.imul(t ^ (t >>> 7), t | 61)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+    function shuffled(list, seed) {
+      var arr = list.slice(), r = rand(seed), i, j, tmp;
+      for (i = arr.length - 1; i > 0; i--) {
+        j = Math.floor(r() * (i + 1));
+        tmp = arr[i]; arr[i] = arr[j]; arr[j] = tmp;
+      }
+      return arr;
+    }
+    function catClash(a, b) {
+      for (var i = 0; i < a.cat.length; i++) if (b.cat.indexOf(a.cat[i]) !== -1) return true;
+      return false;
+    }
+    var TOP_MODE = {
+      pick: { pool: pickPool, spread: true },
+      hot: { pool: hotPool, spread: false },
+      'new': { pool: newPool, spread: false }
+    };
+    function combo(mode, step) {
+      var cfg = TOP_MODE[mode];
+      var salt = mode === 'pick' ? 1 : (mode === 'hot' ? 7 : 13);
+      var seed = (Math.imul(kstSeed(), 2654435761) ^ Math.imul(step + 1, 40503) ^ Math.imul(salt, 97)) >>> 0;
+      var order = shuffled(cfg.pool, seed), out = [], i, j, ok;
+      if (cfg.spread) {
+        for (i = 0; i < order.length && out.length < 3; i++) {
+          ok = true;
+          for (j = 0; j < out.length; j++) if (catClash(out[j], order[i])) { ok = false; break; }
+          if (ok) out.push(order[i]);
+        }
+      }
+      for (i = 0; i < order.length && out.length < 3; i++) {
+        if (out.indexOf(order[i]) === -1) out.push(order[i]);
+      }
+      return out;
+    }
+
+    var TOP_KEY = 'ideas_top_v1';
+    var topState = { mode: 'pick', steps: { pick: 0, hot: 0, 'new': 0 }, shown: [] };
+    try {
+      var saved = JSON.parse(localStorage.getItem(TOP_KEY) || 'null');
+      if (saved && saved.d === kstSeed() && saved.s) {
+        topState.steps.pick = saved.s.pick || 0;
+        topState.steps.hot = saved.s.hot || 0;
+        topState.steps['new'] = saved.s['new'] || 0;
+        topState.steps.pick++; /* 다시 들어올 때도 직전과 다른 조합 */
+      }
+    } catch (err) {}
+    function saveTop() {
+      try { localStorage.setItem(TOP_KEY, JSON.stringify({ d: kstSeed(), s: topState.steps })); } catch (err) {}
+    }
+
+    function keyOf(list) { return list.map(function (it) { return it.no; }).sort().join(','); }
+
+    function renderTop(animate) {
+      var cfg = TOP_MODE[topState.mode];
+      var picked = combo(topState.mode, topState.steps[topState.mode]);
+      var guard = 0;
+      while (topState.shown.length && keyOf(picked) === keyOf(topState.shown) && guard < 40 && cfg.pool.length > 3) {
+        topState.steps[topState.mode]++;
+        picked = combo(topState.mode, topState.steps[topState.mode]);
+        guard++;
+      }
+      topState.shown = picked;
+      saveTop();
+      topCards.innerHTML = '';
+      picked.forEach(function (it) {
+        var tb = document.createElement('button');
+        tb.type = 'button';
+        tb.className = 't3';
+        tb.setAttribute('data-no', it.no);
+        tb.innerHTML = '<span class="t3-no">#' + it.no + (it.sold ? ' · ' + it.sold : '') + '</span>' +
+          '<span class="t3-t">' + it.title + '</span>' +
+          '<span class="t3-p">' + won(it.price) + '</span>';
+        tb.addEventListener('click', function () { focusNo(it.no, 'top3'); });
+        topCards.appendChild(tb);
+      });
+      topTabs.forEach(function (t) {
+        t.setAttribute('aria-selected', String(t.getAttribute('data-mode') === topState.mode));
+      });
+      topWrap.setAttribute('data-mode', topState.mode);
+      if (animate !== false) {
+        topCards.classList.remove('swap');
+        void topCards.offsetWidth;
+        topCards.classList.add('swap');
+      }
+    }
+
+    topTabs.forEach(function (t) {
+      t.addEventListener('click', function () {
+        var m = t.getAttribute('data-mode');
+        if (!TOP_MODE[m] || m === topState.mode) return;
+        topState.mode = m;
+        renderTop();
+        if (typeof gtag === 'function') gtag('event', 'ideas_top_switch', { mode: m });
+      });
+    });
+    if (topShuffleBtn) topShuffleBtn.addEventListener('click', function () {
+      topState.steps[topState.mode]++;
+      renderTop();
+      if (typeof gtag === 'function') gtag('event', 'ideas_top_shuffle', { mode: topState.mode, step: topState.steps[topState.mode] });
+    });
+    renderTop(false);
   }
 
   function apply() {
