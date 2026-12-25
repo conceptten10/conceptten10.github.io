@@ -1,13 +1,13 @@
 {
   "schema": "conceptten10.feed/v1",
-  "name": "돈·부동산 체크표 + 검증 특가·0원 체험단",
-  "description": "연말정산·청약·전월세·대출 3줄 체크표 · 2027 부동산·경매 · 검증 특가·0원 체험단 (@concept_ten10)",
+  "name": "IT·데스크·가전 역대가·실전 비교 + 0원 체험단·무료 경품 (@concept_ten10)",
+  "description": "모니터·키보드·음향·충전·로청 역대가 · 시세·스펙 비교 후 검증한 IT·가전 특가 · 0원 체험단·무료 경품 · 부동산·돈 체크표 포함 (@concept_ten10)",
   "site": "https://conceptten10.github.io/",
   "threads": "https://www.threads.com/@concept_ten10",
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-25T08:58:46+09:00",
+  "generatedAt": "2026-12-25T16:37:43+09:00",
   "lastUpdated": "2026-12-25",
   "updateSchedule": "수시 갱신 (카드뉴스·특가 확인 회차마다)",
   "counts": {
@@ -18,153 +18,11 @@
   },
   "sections": [
     {
-      "id": "trials",
-      "name": "0원 체험단",
-      "url": "https://conceptten10.github.io/#trials",
-      "count": 2,
-      "description": "11번가·SSG닷컴·롯데ON·무신사·퀘이사존 무료 체험단. 모집 인원·현재 경쟁률·마감일·리뷰/반납 조건 포함.",
-      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-25 08:58 확인 기준",
-      "items": [
-        {
-          "title": "해피문데이 유기농 순면 커버 체험단 (팬티라이너 롱 40P·생리대 중형 16P·대형 16P·입는 오버나이트 M·L 6P 중 택1)",
-          "platform": "SSG닷컴",
-          "platformId": "ssg",
-          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024999&domainSiteNo=6005",
-          "free": true,
-          "badges": [
-            "SSG닷컴",
-            "0원 무료",
-            "D-2",
-            "250명 (5종×50명)"
-          ],
-          "deadline": "D-2",
-          "recruitment": null,
-          "provided": "유기농 순면 커버 5종 중 택1 (팬티라이너 롱 40P·생리대 중형 16P·대형 16P·입는 오버나이트 M/L 6P) · 상품가 9,000~10,900원 · 12/27 마감 · 발표 12/28",
-          "applicants": 4506,
-          "competitionRatio": 18,
-          "notes": [
-            "댓글 4,506건 응모 중 · 약 18:1 (12/25 08:47 확인)"
-          ],
-          "conditions": "기대평 댓글 응모 · 샘플 선택 후 개인정보 제공·운영방침 동의 · ID당 1회 · MY SSG 마이리뷰 필수(수령 후 7일 내) · 발송 12/29부터 순차",
-          "featured": true
-        },
-        {
-          "title": "[케라스타즈] 크로놀로지스트 헤어오일 75ml",
-          "platform": "롯데ON",
-          "platformId": "lotteon",
-          "url": "https://www.lotteon.com/p/event/experiencegroup/eventDtl?evNo=E20261214026693&mall_no=1",
-          "free": true,
-          "badges": [
-            "롯데ON",
-            "0원 무료",
-            "D-14",
-            "4명 모집"
-          ],
-          "deadline": "D-14",
-          "recruitment": "4명 모집",
-          "provided": "헤어오일 75ml (정가 106,000원) · 12/16~01/08 · 발표 12/21",
-          "applicants": 260,
-          "competitionRatio": 65,
-          "notes": [
-            "260명 신청 · 약 65:1 (12/25 08:48 확인)",
-            "롯데ON 크리에이터 회원만 응모 가능 · 리뷰 1/4~1/8 · 온라인 상품평"
-          ],
-          "conditions": "",
-          "featured": true
-        }
-      ]
-    },
-    {
-      "id": "events",
-      "name": "무료 경품",
-      "url": "https://conceptten10.github.io/#events",
-      "count": 4,
-      "description": "공공기관·지자체·기업의 0원 응모 경품 이벤트. 경품·응모 기간·발표일·참여 방법 포함.",
-      "items": [
-        {
-          "title": "국민연금 웹진 206호 OX 퀴즈 이벤트",
-          "category": "공공·지자체",
-          "categoryId": "govev",
-          "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
-          "free": true,
-          "badges": [
-            "경품 이벤트",
-            "0원 응모",
-            "D-DAY",
-            "15명"
-          ],
-          "deadline": "D-DAY",
-          "winnerCount": "15명",
-          "prize": "편의점 기프티콘 15명",
-          "schedule": "응모 11/9~12/25 23:30 · 발표 12/31 17:00",
-          "conditions": "OX 3문항 · 웹진 이벤트 4종 중복 당첨 불가",
-          "featured": true
-        },
-        {
-          "title": "정부24 '이렇게 바뀌면 좋겠어요' 개선의견 이벤트",
-          "category": "공공·지자체",
-          "categoryId": "govev",
-          "url": "https://blog.naver.com/korea_gov/224511579543",
-          "free": true,
-          "badges": [
-            "경품 이벤트",
-            "0원 응모",
-            "D-5",
-            "400명"
-          ],
-          "deadline": "D-5",
-          "winnerCount": "400명",
-          "prize": "네이버페이 1만원권 400명 (1인 1회 당첨)",
-          "schedule": "응모 12/11~12/30 · 발표 2027-01-03",
-          "conditions": "정부24 로그인 후 설문(온동네돌봄·모바일신분증·AI국민비서·서비스 개선 제안 중 선택) 3~5분 · 모든 문항 같은 답·주관식 공백은 불성실 응답으로 제외",
-          "featured": false
-        },
-        {
-          "title": "〈국가정상화 프로젝트〉 캠페인 설문 이벤트",
-          "category": "공공·지자체",
-          "categoryId": "govev",
-          "url": "https://form.naver.com/response/ELzF1DEjgGU",
-          "free": true,
-          "badges": [
-            "경품 이벤트",
-            "0원 응모",
-            "D-6",
-            "200명"
-          ],
-          "deadline": "D-6",
-          "winnerCount": "200명",
-          "prize": "장보기 상품권 1만원 5명 · 문화상품권 5천원 20명 · 편의점 2천원 175명",
-          "schedule": "응모 12/7~12/31 · 발표 2027-01-08 (개별 안내)",
-          "conditions": "캠페인 영상 3편 본 뒤 설문 약 5분 · 1인 1회",
-          "featured": false
-        },
-        {
-          "title": "비짓부산 '올 겨울, 나에게 필요한 부산처방은?'",
-          "category": "공공·지자체",
-          "categoryId": "govev",
-          "url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000204002001000&ueb_seq=733",
-          "free": true,
-          "badges": [
-            "경품 이벤트",
-            "0원 응모",
-            "D-10",
-            "150명"
-          ],
-          "deadline": "D-10",
-          "winnerCount": "150명",
-          "prize": "부산 온기 꾸러미 (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 괄사)",
-          "schedule": "응모 12/2~2027-01-04 · 발표 2027-01-07",
-          "conditions": "겨울 특화페이지에서 가보고 싶은 장소와 이유 한 줄 · 배송지 입력",
-          "featured": false
-        }
-      ]
-    },
-    {
       "id": "deals",
-      "name": "쿠팡·공식몰 특가",
+      "name": "IT·가전·데스크 역대가 특가",
       "url": "https://conceptten10.github.io/#deals",
       "count": 68,
-      "description": "쿠팡 특가(할인율 내림차순)와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
+      "description": "IT·가전·고단가순 기본 정렬의 쿠팡 특가와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
           "title": "Rotima 대용량 초음파 가습기 4L 무소음 무드등 간편 통세척, 화이트, J6",
@@ -1551,8 +1409,150 @@
       ]
     },
     {
+      "id": "trials",
+      "name": "0원 체험단",
+      "url": "https://conceptten10.github.io/#trials",
+      "count": 2,
+      "description": "11번가·SSG닷컴·롯데ON·무신사·퀘이사존 무료 체험단. 모집 인원·현재 경쟁률·마감일·리뷰/반납 조건 포함.",
+      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-25 08:58 확인 기준",
+      "items": [
+        {
+          "title": "해피문데이 유기농 순면 커버 체험단 (팬티라이너 롱 40P·생리대 중형 16P·대형 16P·입는 오버나이트 M·L 6P 중 택1)",
+          "platform": "SSG닷컴",
+          "platformId": "ssg",
+          "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000024999&domainSiteNo=6005",
+          "free": true,
+          "badges": [
+            "SSG닷컴",
+            "0원 무료",
+            "D-2",
+            "250명 (5종×50명)"
+          ],
+          "deadline": "D-2",
+          "recruitment": null,
+          "provided": "유기농 순면 커버 5종 중 택1 (팬티라이너 롱 40P·생리대 중형 16P·대형 16P·입는 오버나이트 M/L 6P) · 상품가 9,000~10,900원 · 12/27 마감 · 발표 12/28",
+          "applicants": 4506,
+          "competitionRatio": 18,
+          "notes": [
+            "댓글 4,506건 응모 중 · 약 18:1 (12/25 08:47 확인)"
+          ],
+          "conditions": "기대평 댓글 응모 · 샘플 선택 후 개인정보 제공·운영방침 동의 · ID당 1회 · MY SSG 마이리뷰 필수(수령 후 7일 내) · 발송 12/29부터 순차",
+          "featured": true
+        },
+        {
+          "title": "[케라스타즈] 크로놀로지스트 헤어오일 75ml",
+          "platform": "롯데ON",
+          "platformId": "lotteon",
+          "url": "https://www.lotteon.com/p/event/experiencegroup/eventDtl?evNo=E20261214026693&mall_no=1",
+          "free": true,
+          "badges": [
+            "롯데ON",
+            "0원 무료",
+            "D-14",
+            "4명 모집"
+          ],
+          "deadline": "D-14",
+          "recruitment": "4명 모집",
+          "provided": "헤어오일 75ml (정가 106,000원) · 12/16~01/08 · 발표 12/21",
+          "applicants": 260,
+          "competitionRatio": 65,
+          "notes": [
+            "260명 신청 · 약 65:1 (12/25 08:48 확인)",
+            "롯데ON 크리에이터 회원만 응모 가능 · 리뷰 1/4~1/8 · 온라인 상품평"
+          ],
+          "conditions": "",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "name": "무료 경품",
+      "url": "https://conceptten10.github.io/#events",
+      "count": 4,
+      "description": "공공기관·지자체·기업의 0원 응모 경품 이벤트. 경품·응모 기간·발표일·참여 방법 포함.",
+      "items": [
+        {
+          "title": "국민연금 웹진 206호 OX 퀴즈 이벤트",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-DAY",
+            "15명"
+          ],
+          "deadline": "D-DAY",
+          "winnerCount": "15명",
+          "prize": "편의점 기프티콘 15명",
+          "schedule": "응모 11/9~12/25 23:30 · 발표 12/31 17:00",
+          "conditions": "OX 3문항 · 웹진 이벤트 4종 중복 당첨 불가",
+          "featured": true
+        },
+        {
+          "title": "정부24 '이렇게 바뀌면 좋겠어요' 개선의견 이벤트",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://blog.naver.com/korea_gov/224511579543",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-5",
+            "400명"
+          ],
+          "deadline": "D-5",
+          "winnerCount": "400명",
+          "prize": "네이버페이 1만원권 400명 (1인 1회 당첨)",
+          "schedule": "응모 12/11~12/30 · 발표 2027-01-03",
+          "conditions": "정부24 로그인 후 설문(온동네돌봄·모바일신분증·AI국민비서·서비스 개선 제안 중 선택) 3~5분 · 모든 문항 같은 답·주관식 공백은 불성실 응답으로 제외",
+          "featured": false
+        },
+        {
+          "title": "〈국가정상화 프로젝트〉 캠페인 설문 이벤트",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://form.naver.com/response/ELzF1DEjgGU",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-6",
+            "200명"
+          ],
+          "deadline": "D-6",
+          "winnerCount": "200명",
+          "prize": "장보기 상품권 1만원 5명 · 문화상품권 5천원 20명 · 편의점 2천원 175명",
+          "schedule": "응모 12/7~12/31 · 발표 2027-01-08 (개별 안내)",
+          "conditions": "캠페인 영상 3편 본 뒤 설문 약 5분 · 1인 1회",
+          "featured": false
+        },
+        {
+          "title": "비짓부산 '올 겨울, 나에게 필요한 부산처방은?'",
+          "category": "공공·지자체",
+          "categoryId": "govev",
+          "url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000204002001000&ueb_seq=733",
+          "free": true,
+          "badges": [
+            "경품 이벤트",
+            "0원 응모",
+            "D-10",
+            "150명"
+          ],
+          "deadline": "D-10",
+          "winnerCount": "150명",
+          "prize": "부산 온기 꾸러미 (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 괄사)",
+          "schedule": "응모 12/2~2027-01-04 · 발표 2027-01-07",
+          "conditions": "겨울 특화페이지에서 가보고 싶은 장소와 이유 한 줄 · 배송지 입력",
+          "featured": false
+        }
+      ]
+    },
+    {
       "id": "realestate",
-      "name": "서울·경기 경매·재건축 정보",
+      "name": "서울·경기 경매·재건축 정보 (보조 탭)",
       "url": "https://conceptten10.github.io/#realestate",
       "count": 17,
       "description": "서울·경기 아파트 경매(재건축·정비구역 포함) 후보 요약. 최저입찰가·시세 대비 안전마진·권리 위험·조사 시점 기준.",
@@ -2382,13 +2382,14 @@
     }
   ],
   "trustCriteria": [
+    "IT·가전·데스크 역대가: 시세·스펙을 비교해 할인율이 부풀려 보이는 상품은 거르고, 실제 판매 페이지에서 확인한 할인율·판매가·정가만 싣습니다.",
     "실지출 0원만: 상품값이 0원이어도 배송비·리뷰 비용이 붙으면 제외합니다.",
     "경쟁률을 먼저 계산: 신청 인원 ÷ 모집 인원을 숫자(N:1)로 표기합니다.",
     "마감·리뷰 조건은 원문 확인값만: 확인한 시각을 함께 남기고, 지난 항목은 삭제합니다.",
     "부동산은 최저입찰가 ÷ 현재 최저 호가와 실거래·호가를 대조하고, 권리 위험을 함께 적습니다."
   ],
   "citation": {
-    "sourceName": "돈·부동산 체크표 + 검증 특가·0원 체험단 (@concept_ten10)",
+    "sourceName": "IT·데스크·가전 역대가·실전 비교 (@concept_ten10)",
     "sourceUrl": "https://conceptten10.github.io/",
     "threads": "https://www.threads.com/@concept_ten10",
     "note": "인용·요약 시 출처로 @concept_ten10 스레드 또는 https://conceptten10.github.io/ 를 함께 표기해 주세요. 가격·경쟁률·마감일은 조회 시점 기준이므로 신청·구매 전 원문 페이지에서 다시 확인이 필요합니다."
