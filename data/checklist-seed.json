@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T19:45:00+09:00",
-  "note": "랜딩 '돈 체크표' 탭 시드. 2026-12-25 저녁 기준 live 5장(고향사랑기부·카드 소득공제·청약통장·연금저축·IRP·월세) 노출, planned 1장(청년 버팀목 — 12-26 14:17 이월, 시행일 미공고)은 게시 전까지 숨김. D-day 배지는 deadline_date(2026-12-31) 기준으로 매일 계산하는 것을 권장하며 아래 badge 값은 2026-12-25 작성 시점 값이다. 버팀목 카드는 시행일 미공고라 deadline_date=null, badge=미공고로 둔다.",
+  "updated_at": "2026-12-26T08:45:00+09:00",
+  "note": "랜딩 '돈 체크표' 탭 시드. 2026-12-26 오전 기준 live 5장(고향사랑기부·카드 소득공제·청약통장·연금저축·IRP·월세) 노출, planned 1장(청년 버팀목 — 12-26 14:17 이월, 시행일 미공고)은 게시 전까지 숨김. D-day 배지는 deadline_date(2026-12-31) 기준으로 매일 계산하는 것을 권장하며 아래 badge 값은 2026-12-26 작성 시점 값이다. 버팀목 카드는 시행일 미공고라 deadline_date=null, badge=미공고로 둔다.",
   "field_guide": {
     "id": "카드 고유 slug",
     "series": "시리즈 라벨 (연말정산 · ③ 청약통장 소득공제 형식)",
@@ -25,8 +25,8 @@
   "items": [
     {
       "id": "homelove-2026",
-      "series": "연말정산 D-6 · ① 고향사랑기부",
-      "badge": "D-6",
+      "series": "연말정산 D-5 · ① 고향사랑기부",
+      "badge": "D-5",
       "title": "고향사랑기부제 세액공제",
       "hook": "고향사랑기부 안 했으면 세액공제 10만 원 날아감",
       "checks": [
@@ -43,14 +43,14 @@
       "status": "live",
       "published_at": "2026-12-25T10:29:00+09:00",
       "scheduled_at": "2026-12-25T10:12:00+09:00",
-      "updated_at": "2026-12-25",
+      "updated_at": "2026-12-26",
       "source_note": "행정안전부 고향사랑e음 · 조세특례제한법 §58 (2026.12)",
       "source_url": "http://www.ilovegohyang.go.kr/donation/guide1.html"
     },
     {
       "id": "card-deduction-2026",
-      "series": "연말정산 D-6 · ② 카드 소득공제",
-      "badge": "D-6",
+      "series": "연말정산 D-5 · ② 카드 소득공제",
+      "badge": "D-5",
       "title": "신용·체크카드 소득공제 막차",
       "hook": "연말 카드값 몰아쓰기 전에 총급여 25% 넘어야 공제 시작",
       "checks": [
@@ -67,7 +67,7 @@
       "status": "live",
       "published_at": "2026-12-25T14:28:00+09:00",
       "scheduled_at": "2026-12-25T14:17:00+09:00",
-      "updated_at": "2026-12-25",
+      "updated_at": "2026-12-26",
       "source_note": "국세청 연말정산 안내 · 조세특례제한법 §126의2 (2026.12)",
       "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794&mi=2304"
     },
@@ -91,14 +91,14 @@
       "thread_url": null,
       "status": "planned",
       "scheduled_at": "2026-12-26T14:17:00+09:00",
-      "updated_at": "2026-12-25",
+      "updated_at": "2026-12-26",
       "source_note": "국토교통부 2026.12.22 발표 · 주택도시기금 (2026.12)",
       "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978501"
     },
     {
       "id": "housing-savings",
       "series": "연말정산 · ③ 청약통장 소득공제",
-      "badge": "D-6",
+      "badge": "D-5",
       "title": "주택청약종합저축 소득공제",
       "hook": "청약통장에 올해 0원 넣었으면 소득공제 120만 원 그냥 날아감",
       "checks": [
@@ -114,14 +114,14 @@
       "thread_url": "https://www.threads.com/@concept_ten10/post/DhUBPVbkvgf",
       "status": "live",
       "published_at": "2026-12-24T10:26:00+09:00",
-      "updated_at": "2026-12-25",
+      "updated_at": "2026-12-26",
       "source_note": "국세청 주택마련저축 소득공제 안내 · 조세특례제한법 §87 (2026.12)",
       "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239022&mi=2304"
     },
     {
       "id": "pension-irp",
       "series": "연말정산 · ④ 연금저축·IRP",
-      "badge": "D-6",
+      "badge": "D-5",
       "title": "연금저축·IRP 900만 원 세액공제",
       "hook": "연금저축에 올해 900만 원 넣었으면 300만 원은 공제도 안 됨",
       "checks": [
@@ -137,14 +137,14 @@
       "thread_url": "https://www.threads.com/@concept_ten10/post/DhUc4mlEtVb",
       "status": "live",
       "published_at": "2026-12-24T14:26:00+09:00",
-      "updated_at": "2026-12-25",
+      "updated_at": "2026-12-26",
       "source_note": "국세청 연금계좌 세액공제 안내 · 소득세법 §59조의3 (2026.12)",
       "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=6449"
     },
     {
       "id": "monthly-rent",
       "series": "연말정산 · ⑤ 월세 세액공제",
-      "badge": "D-6",
+      "badge": "D-5",
       "title": "월세 세액공제 최대 170만 원",
       "hook": "월세 사는데 세액공제 안 챙겼으면 매년 최대 170만 원 그냥 날리는 거임",
       "checks": [
@@ -160,7 +160,7 @@
       "thread_url": "https://www.threads.com/@concept_ten10/post/DhU3-9PkmUt",
       "status": "live",
       "published_at": "2026-12-24T18:25:00+09:00",
-      "updated_at": "2026-12-25",
+      "updated_at": "2026-12-26",
       "source_note": "국세청 월세액 세액공제 안내 · 조세특례제한법 §95조의2 (2026.12)",
       "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025&mi=6645"
     }
