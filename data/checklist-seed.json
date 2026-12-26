@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T19:35:00+09:00",
-  "note": "랜딩 '돈 체크표' 탭 시드. 2026-12-26 저녁 기준 live 6장(고향사랑기부·카드 소득공제·청년 버팀목·청약통장·연금저축·IRP·월세) 전부 노출, planned 0장. 청년 버팀목은 12-26 15:17 부동산·돈 NEWS 카드뉴스 게시(DhZsJ63lgz6)로 live 전환했다. D-day 배지는 deadline_date(2026-12-31) 기준으로 매일 계산하는 것을 권장하며 아래 badge 값은 2026-12-26 작성 시점 값이다. 버팀목 카드는 시행일 미공고라 deadline_date=null, badge=미공고로 둔다.",
+  "updated_at": "2026-12-27T08:55:00+09:00",
+  "note": "랜딩 '돈 체크표' 탭 시드. 2026-12-27 오전 기준 live 6장(고향사랑기부·카드 소득공제·청년 버팀목·청약통장·연금저축·IRP·월세) 노출, planned 1장(jeonse-onehouse-2027 · 12-27 14:17 부동산·돈 NEWS 게시 예정 → 19:15 회차에 thread_url·published_at 채우고 live 전환하면 7장). D-day 배지는 deadline_date 기준으로 매일 계산하며 아래 badge 값은 2026-12-27 작성 시점 값이다. 버팀목 카드는 시행일 미공고라 deadline_date=null, badge=미공고로 둔다. jeonse-onehouse-2027은 deadline_date=2026-12-31(경과조치 마감) + effective_date=2027-01-01(시행일) — 1/1 이후 화면 배지는 '마감' 대신 '시행 중'으로 표시된다.",
   "field_guide": {
     "id": "카드 고유 slug",
     "series": "시리즈 라벨 (연말정산 · ③ 청약통장 소득공제 형식)",
@@ -12,7 +12,9 @@
     "key_number": "카드의 민트 핵심 숫자 1개",
     "key_number_note": "핵심 숫자 보충 설명",
     "deadline": "마감·시행 표기 (사람이 읽는 문장)",
+    "short": "체크표 목차·집계 칩용 짧은 라벨 (예: 고향사랑기부)",
     "deadline_date": "D-day 계산용 날짜 (YYYY-MM-DD, 미공고면 null)",
+    "effective_date": "시행일 (YYYY-MM-DD, 선택) — 기한 경과 후 배지를 '마감' 대신 '시행 중'으로 표시",
     "caveat": "주의·예외·미공고 사항",
     "thread_url": "카드뉴스 7장 스레드 원문 URL (게시 전 null)",
     "status": "live | planned",
@@ -25,8 +27,9 @@
   "items": [
     {
       "id": "homelove-2026",
-      "series": "연말정산 D-5 · ① 고향사랑기부",
-      "badge": "D-5",
+      "short": "고향사랑기부",
+      "series": "연말정산 · ① 고향사랑기부",
+      "badge": "D-4",
       "title": "고향사랑기부제 세액공제",
       "hook": "고향사랑기부 안 했으면 세액공제 10만 원 날아감",
       "checks": [
@@ -43,14 +46,15 @@
       "status": "live",
       "published_at": "2026-12-25T10:29:00+09:00",
       "scheduled_at": "2026-12-25T10:12:00+09:00",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "source_note": "행정안전부 고향사랑e음 · 조세특례제한법 §58 (2026.12)",
       "source_url": "http://www.ilovegohyang.go.kr/donation/guide1.html"
     },
     {
       "id": "card-deduction-2026",
-      "series": "연말정산 D-5 · ② 카드 소득공제",
-      "badge": "D-5",
+      "short": "카드 소득공제",
+      "series": "연말정산 · ② 카드 소득공제",
+      "badge": "D-4",
       "title": "신용·체크카드 소득공제 막차",
       "hook": "연말 카드값 몰아쓰기 전에 총급여 25% 넘어야 공제 시작",
       "checks": [
@@ -67,12 +71,13 @@
       "status": "live",
       "published_at": "2026-12-25T14:28:00+09:00",
       "scheduled_at": "2026-12-25T14:17:00+09:00",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "source_note": "국세청 연말정산 안내 · 조세특례제한법 §126의2 (2026.12)",
       "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794&mi=2304"
     },
     {
       "id": "buttermok-youth-2027",
+      "short": "청년 버팀목",
       "series": "2027 주거개편 · ① 버팀목",
       "badge": "미공고",
       "title": "청년 버팀목 전세대출 만 39세",
@@ -92,14 +97,40 @@
       "status": "live",
       "scheduled_at": "2026-12-26T14:17:00+09:00",
       "published_at": "2026-12-26T15:17:00+09:00",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "source_note": "국토교통부 2026.12.22 발표 · 주택도시기금 (2026.12)",
       "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978501"
     },
     {
+      "id": "jeonse-onehouse-2027",
+      "short": "1주택 전세대출",
+      "series": "2027 주거개편 · ② 1주택자 전세대출",
+      "badge": "D-4",
+      "title": "1주택자 전세대출 보증비율 80→70%",
+      "hook": "1주택자 전세대출 보증비율 80→70% · 세 놓고 사는 1주택자는 원칙 금지",
+      "checks": [
+        { "q": "수도권·규제지역 아파트 1주택이야?", "a": "부부합산 기준 · 1주택자" },
+        { "q": "그 집에 세입자가 살고 있어?", "a": "직계존비속에게 임대하면 제외" },
+        { "q": "부부 모두 실거주한 적 없어?", "a": "주민등록 전입 기준 · 하루라도 살았으면 제외" }
+      ],
+      "key_number": "80→70%",
+      "key_number_note": "1주택자 수도권·규제지역 80→70% · 그 외 90→80% · 무주택자 그대로(80%·90%) · HF·HUG·SGI 3사 공통",
+      "deadline": "12/31까지 계약금 증빙·은행 전산 접수면 종전 기준 (2027-01-01 시행 확정)",
+      "deadline_date": "2026-12-31",
+      "effective_date": "2027-01-01",
+      "caveat": "비거주 1주택자 3요건 다 예 → 신규·만기연장 원칙 금지 · 실거주하다 직장 이전·부모봉양으로 비거주면 제외 · 보증비율은 한도가 아니라 보증기관 책임 비율(2억 대출 1억6,000만→1억4,000만) · 보증비율 기준일은 거래 은행·보증기관 확인 · 6만 건·9.3조 원은 수도권·규제지역 아파트 보유 1주택자 전체 전세대출 규모(제한 대상만 아님) · 별개: 청년 버팀목(시행일 미공고)·DSR 소득산정(2027.1.25 예고)·청년미래보금자리론(미정)",
+      "thread_url": null,
+      "status": "planned",
+      "scheduled_at": "2026-12-27T14:17:00+09:00",
+      "updated_at": "2026-12-27",
+      "source_note": "금융위 보도자료(2026.8.13) · 행정지도 「주택담보대출에 대한 리스크 관리 기준」 · HUG 공지(2026.12.18)",
+      "source_url": "https://www.fsc.go.kr/po010101/87517"
+    },
+    {
       "id": "housing-savings",
+      "short": "청약통장",
       "series": "연말정산 · ③ 청약통장 소득공제",
-      "badge": "D-5",
+      "badge": "D-4",
       "title": "주택청약종합저축 소득공제",
       "hook": "청약통장에 올해 0원 넣었으면 소득공제 120만 원 그냥 날아감",
       "checks": [
@@ -115,14 +146,15 @@
       "thread_url": "https://www.threads.com/@concept_ten10/post/DhUBPVbkvgf",
       "status": "live",
       "published_at": "2026-12-24T10:26:00+09:00",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "source_note": "국세청 주택마련저축 소득공제 안내 · 조세특례제한법 §87 (2026.12)",
       "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239022&mi=2304"
     },
     {
       "id": "pension-irp",
+      "short": "연금저축·IRP",
       "series": "연말정산 · ④ 연금저축·IRP",
-      "badge": "D-5",
+      "badge": "D-4",
       "title": "연금저축·IRP 900만 원 세액공제",
       "hook": "연금저축에 올해 900만 원 넣었으면 300만 원은 공제도 안 됨",
       "checks": [
@@ -138,14 +170,15 @@
       "thread_url": "https://www.threads.com/@concept_ten10/post/DhUc4mlEtVb",
       "status": "live",
       "published_at": "2026-12-24T14:26:00+09:00",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "source_note": "국세청 연금계좌 세액공제 안내 · 소득세법 §59조의3 (2026.12)",
       "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=6449"
     },
     {
       "id": "monthly-rent",
+      "short": "월세 세액공제",
       "series": "연말정산 · ⑤ 월세 세액공제",
-      "badge": "D-5",
+      "badge": "D-4",
       "title": "월세 세액공제 최대 170만 원",
       "hook": "월세 사는데 세액공제 안 챙겼으면 매년 최대 170만 원 그냥 날리는 거임",
       "checks": [
@@ -161,7 +194,7 @@
       "thread_url": "https://www.threads.com/@concept_ten10/post/DhU3-9PkmUt",
       "status": "live",
       "published_at": "2026-12-24T18:25:00+09:00",
-      "updated_at": "2026-12-26",
+      "updated_at": "2026-12-27",
       "source_note": "국세청 월세액 세액공제 안내 · 조세특례제한법 §95조의2 (2026.12)",
       "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025&mi=6645"
     }

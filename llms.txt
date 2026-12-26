@@ -20,6 +20,7 @@
 한 페이지 안에서 상단 탭으로 나뉘며, 아래 해시로 바로 열립니다. 기본 활성 탭은 **#deals (IT·가전 특가)** 입니다.
 
 - [#deals — IT·가전·데스크 역대가 특가](https://conceptten10.github.io/#deals): **기본 탭.** 모니터·키보드·마우스·음향·충전·가전 역대가 특가를 기본 정렬(IT·가전·고단가순)로 먼저 보여줍니다. 쿠팡 특가와 쿠팡 밖의 **공식몰·비주류몰 초특가**(입장코드·배송비·유통기한·기간·교환/환불 조건 포함)를 함께 싣고, 분류(초특가 50%+ · 인기 트렌드 · 공식몰·비주류) · 제품군(IT·가전 · 식품·음료 · 생활·주방 · 뷰티·케어 · 육아·기타) 필터와 정렬(IT·가전·고단가순 · 할인율순 · 낮은 가격순)을 제공합니다. 카드마다 할인율, 판매가, 정가, 절약액을 표시합니다.
+- [#archive — 이번 주 비교표·뉴스](https://conceptten10.github.io/#archive): **#deals 탭 상단**의 미니 아카이브. 최근 7일 IT 뉴스·부동산 뉴스·스펙 비교 카드뉴스 7장을 제목 + 3줄 요약으로 정리하고 원문 스레드 7장으로 연결합니다(최대 6건, 시드 `data/archive-seed.json`).
 - [#trials — 0원 체험단](https://conceptten10.github.io/#trials): 11번가 · SSG닷컴 · 롯데ON · 무신사 · 퀘이사존의 0원 무료 체험단. 플랫폼별로 묶어 제공 내역, 마감일·발표일, 모집 인원, 신청 인원, 현재 경쟁률(약 N:1), 리뷰 조건(상품평만·블로그 필요 여부)과 반납·배송비 조건을 카드에 적습니다.
 - [#events — 무료 경품](https://conceptten10.github.io/#events): 공공기관 · 지자체 · 기업의 0원 응모 경품 이벤트. 경품 내역, 응모 기간, 발표일, 참여 방법(퀴즈 정답·설문·구독 등), 필요 계정을 적습니다. 마감 전이고 실제 응모가 가능한 건만 싣습니다.
 - [#realestate — 부동산 (보조 탭)](https://conceptten10.github.io/#realestate): 서울·경기 아파트 경매(재건축·정비구역 포함) 후보 요약. 최저입찰가, 감정가, 시세(최저 호가·실거래), 예상 실매입가와 안전마진, 권리 위험, 매각기일을 카드에 적고, 인터랙티브 지도(실제 정비구역 폴리곤 · GTX/신설노선 · 재개발/재건축 구역 · 개발 호재 토글), 실매입가·재건축 분담금 계산기, 권리분석 자가진단을 제공합니다. 이 섹션은 스레드에 올리지 않고 사이트에만 정리합니다.
@@ -36,7 +37,8 @@
 
 ## 기계가 읽는 피드
 
-- [data/feed.json](https://conceptten10.github.io/data/feed.json): 이 페이지에 올라 있는 현재 항목을 기계가 읽기 쉬운 JSON으로 제공합니다. `schema`(`conceptten10.feed/v1`), `counts`, `sections`(`deals` · `trials` · `events` · `realestate` 각각 `items` 배열), `trustCriteria`, `citation` 필드를 포함합니다.
+- [data/feed.json](https://conceptten10.github.io/data/feed.json): 이 페이지에 올라 있는 현재 항목을 기계가 읽기 쉬운 JSON으로 제공합니다. `schema`(`conceptten10.feed/v1`), `counts`, `sections`(`deals` · `archive` · `trials` · `events` · `realestate` 각각 `items` 배열), `trustCriteria`, `citation` 필드를 포함합니다.
+  - `archive` 항목: `id`, `kind`, `title`, `hook`, `bullets`, `url`, `publishedAt`, `status`, `sourceNote`
   - `trials` 항목: `title`, `platform`, `url`, `free`, `deadline`, `recruitment`, `provided`, `applicants`, `competitionRatio`, `notes`, `conditions`, `featured`
   - `events` 항목: `title`, `category`, `url`, `free`, `deadline`, `winnerCount`, `prize`, `schedule`, `conditions`, `featured`
   - `deals` 항목: `title`, `retailer`, `category`, `group`, `dealTags`, `discountPercent`, `price`, `originalPrice`, `saving`, `badges`, `notes`, `url`
