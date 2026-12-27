@@ -7,13 +7,13 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-27T08:53:19+09:00",
+  "generatedAt": "2026-12-27T19:27:24+09:00",
   "lastUpdated": "2026-12-27",
   "updateSchedule": "수시 갱신 (카드뉴스·특가 확인 회차마다)",
   "counts": {
     "trials": 2,
     "events": 3,
-    "deals": 69,
+    "deals": 68,
     "realEstate": 17,
     "archive": 3
   },
@@ -22,7 +22,7 @@
       "id": "deals",
       "name": "IT·가전·데스크 역대가 특가",
       "url": "https://conceptten10.github.io/#deals",
-      "count": 69,
+      "count": 68,
       "description": "IT·가전·고단가순 기본 정렬의 쿠팡 특가와 공식몰·비주류몰 초특가. 할인율·가격·원가·절약액 포함. 일부 링크는 파트너스 링크를 포함합니다.",
       "items": [
         {
@@ -47,29 +47,6 @@
             "다나와 정품 최저 103,900원(오늘의집)·네이버 공식스토어·쿠팡 119,000원보다 저렴 · 신규 가입 3,000원 적립 시 83,900원 · 최대 24개월 무상보증 · 구매금액 1% 적립 · 12-27 08:40 확인(86,900원·구매하기 활성·내일 출고·품절 표시 없음)"
           ],
           "url": "https://ankerkorea.co.kr/product/a6611/95/category/61/display/1/"
-        },
-        {
-          "title": "[보스 공식스토어] 보스 사운드링크 마이크로 스피커 2세대 페탈 핑크",
-          "retailer": "공식몰·비주류",
-          "category": "IT·가전",
-          "group": "it",
-          "groupName": "IT·가전",
-          "dealTags": [
-            "official"
-          ],
-          "discountPercent": 15,
-          "price": 118150,
-          "originalPrice": 139000,
-          "saving": 20850,
-          "badges": [
-            "보스 공식스토어 · 멤버십 15% 적립",
-            "공식몰·비주류"
-          ],
-          "notes": [
-            "정가 139,000원 · 네이버 멤버십 슈퍼적립 15%(20,850원) 반영 시 118,150원 · 무료배송 · 품절임박 2개 남음 · 오늘(12/27) 도착",
-            "로그인 알림동의 쿠폰 2종(2만원+5%)·NH카드 5%는 로그인 조건이라 미검증(클리앙 캡처 기준 107,100원) · 다나와·에누리 최저 118,680원(삼성카드 112,746원) · IP67·USB-C·최대 12시간 · 12-27 08:40 확인"
-          ],
-          "url": "https://brand.naver.com/bose/products/12957421179"
         },
         {
           "title": "Rotima 대용량 초음파 가습기 4L 무소음 무드등 간편 통세척, 화이트, J6",
@@ -1449,9 +1426,9 @@
             "대상 iPhone 11↑ · 설정 > 일반 > 소프트웨어 업데이트",
             "hotd0g은 이번 3건에 빠져 아직 미패치"
           ],
-          "url": null,
-          "publishedAt": null,
-          "status": "preview",
+          "url": "https://www.threads.com/@concept_ten10/post/DhbvNNakoHW",
+          "publishedAt": "2026-12-27T10:22:41+09:00",
+          "status": "live",
           "sourceNote": "Apple 지원 150281 (2026.12.23) · Apple 보안 출시 버전 100100"
         },
         {
@@ -1464,9 +1441,9 @@
             "비거주 1주택자 3요건 해당 시 신규·만기연장 원칙 금지",
             "12/31까지 계약금 증빙·은행 전산 접수면 종전 기준"
           ],
-          "url": null,
-          "publishedAt": null,
-          "status": "preview",
+          "url": "https://www.threads.com/@concept_ten10/post/DhcK_xUEi0e",
+          "publishedAt": "2026-12-27T14:25:31+09:00",
+          "status": "live",
           "sourceNote": "금융위 보도자료(2026.8.13) · 행정지도 「주택담보대출에 대한 리스크 관리 기준」 · HUG 공지(2026.12.18)"
         },
         {
@@ -1479,9 +1456,9 @@
             "4는 햅틱 센스 패널 · USB-C 수신기 · 논러버 코팅",
             "최대 70일 · 125Hz · 8000DPI는 3S와 그대로"
           ],
-          "url": null,
-          "publishedAt": null,
-          "status": "preview",
+          "url": "https://www.threads.com/@concept_ten10/post/DhcmWMnH_oM",
+          "publishedAt": "2026-12-27T18:24:31+09:00",
+          "status": "live",
           "sourceNote": "로지텍 공식 페이지(mx-master-4·mx-master-3s) · 다나와 가격비교(2026.12.27)"
         }
       ]
@@ -1492,7 +1469,7 @@
       "url": "https://conceptten10.github.io/#trials",
       "count": 2,
       "description": "11번가·SSG닷컴·롯데ON·무신사·퀘이사존 무료 체험단. 모집 인원·현재 경쟁률·마감일·리뷰/반납 조건 포함.",
-      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-27 08:50 확인 기준",
+      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-27 19:30 확인 기준",
       "items": [
         {
           "title": "해피문데이 유기농 순면 커버 체험단 (팬티라이너 롱 40P·생리대 중형 16P·대형 16P·입는 오버나이트 M·L 6P 중 택1)",
