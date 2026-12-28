@@ -772,7 +772,7 @@
   })(window, document, "clarity", "script", "ztpg7kpbrz");
 </script>
 </head>
-<body data-stamp="2026-12-28 09:10">
+<body data-stamp="2026-12-28 19:25">
 <div class="wrap">
 
   <header class="hero">
@@ -794,14 +794,14 @@
         <button type="button" class="sb-chip nav" data-goto="trials">🎁 0원 체험단 <b id="sbTrials">2</b></button>
         <button type="button" class="sb-chip nav" data-goto="events">🎯 무료 경품 <b id="sbEvents">3</b></button>
         <button type="button" class="sb-chip nav" data-goto="realestate">🏠 부동산 <b id="sbReal">20</b></button>
-        <button type="button" class="sb-chip nav" data-goto="checklist">📌 돈 체크표 <b id="sbCheck">7</b></button>
+        <button type="button" class="sb-chip nav" data-goto="checklist">📌 돈 체크표 <b id="sbCheck">8</b></button>
         <button type="button" class="sb-chip nav hot" id="sbDdayChip" data-goto="trials">오늘 마감 <b id="sbDday">0</b></button>
         <button type="button" class="sb-chip nav cknew" id="sbCkNew" data-goto="checklist" data-ckjump="" hidden>🆕 <span id="sbCkName">체크표</span> <b id="sbCkWhen"></b></button>
       </div>
       <div class="sb-sub">
         <span>경쟁률 최저 <b id="sbMin">20</b>대 1 · 평균 <b id="sbAvg">44</b>대 1</span>
         <span class="sep"></span>
-        <span>기준 <b id="sbStamp">2026-12-28 09:10</b></span>
+        <span>기준 <b id="sbStamp">2026-12-28 19:25</b></span>
         <span class="sep"></span>
         <span>자정까지 <b id="sbLeft">--:--:--</b></span>
       </div>
@@ -824,7 +824,7 @@
 
     <a class="ideasban" href="ideas/" data-track="ideas">
       <span class="ib-ic">💡</span>
-      <span class="ib-txt"><b>데스크·가젯 모음</b><small>모니터 받침대·케이블 정리·미니 가전 65선</small></span>
+      <span class="ib-txt"><b>데스크·가젯 모음</b><small>모니터 받침대·케이블 정리·미니 가전 70선</small></span>
       <span class="ib-go">보기 →</span>
     </a>
 
@@ -843,7 +843,7 @@
         <span class="em">🏠</span><span class="lb f">부동산</span><span class="lb s">부동산</span><span class="n" data-tabn="realestate">20</span>
       </button>
       <button class="mtab" type="button" role="tab" id="mtab-checklist" aria-controls="checklist" aria-selected="false" data-main="checklist">
-        <span class="em">📌</span><span class="lb f">돈 체크표</span><span class="lb s">체크표</span><span class="n" data-tabn="checklist">7</span>
+        <span class="em">📌</span><span class="lb f">돈 체크표</span><span class="lb s">체크표</span><span class="n" data-tabn="checklist">8</span>
       </button>
     </nav>
 
@@ -852,7 +852,7 @@
     <section id="checklist" class="pane" role="tabpanel" aria-labelledby="mtab-checklist" hidden>
       <div class="sec-head">
         <h2>돈 체크표 · 3줄 자격 체크</h2>
-        <span class="count">7장</span>
+        <span class="count">8장</span>
       </div>
       <p class="sec-note">카드뉴스 7장을 3줄 체크표로 먼저 보기 · 마감·주의·출처는 카드 안 · <span id="ckStamp">2026-12-28</span> 기준</p>
       <div class="ck-list" id="ckList"></div>
@@ -865,7 +865,7 @@
         <h2>오늘의 알짜 무료 체험단</h2>
         <span class="count">1건</span>
       </div>
-      <p class="sec-note">플랫폼별로 모았습니다 · 선정되면 <b>0원 무료</b> · 블로그·인스타 리뷰 없이 참여 · 2026-12-28 09:10 확인 기준</p>
+      <p class="sec-note">플랫폼별로 모았습니다 · 선정되면 <b>0원 무료</b> · 블로그·인스타 리뷰 없이 참여 · 2026-12-28 19:25 확인 기준</p>
 
       <div class="tabs" role="tablist" aria-label="체험단 플랫폼">
         <button class="tab on" data-filter="all" type="button">전체<span class="n">1</span></button>
@@ -923,7 +923,7 @@
         <h2>지금 응모되는 무료 경품 이벤트</h2>
         <span class="count">3건</span>
       </div>
-      <p class="sec-note">가입 없이 <b>0원</b> 응모(정부24 건만 로그인 필요) · 응모 링크는 주최 기관 페이지만 · 2026-12-28 09:10 확인</p>
+      <p class="sec-note">가입 없이 <b>0원</b> 응모(정부24 건만 로그인 필요) · 응모 링크는 주최 기관 페이지만 · 2026-12-28 19:25 확인</p>
 
       <div class="tabs" role="tablist" aria-label="이벤트 분류">
         <button class="tab on" data-filter="all" type="button">전체<span class="n">3</span></button>
@@ -4727,7 +4727,7 @@
       ckJump(id, 'ck-index');
     });
     window.CHECKLIST_SEED = null;
-    fetch('data/checklist-seed.json?v=261228-am').then(function(r){ return r.json(); }).then(function(d){ window.CHECKLIST_SEED = d; renderChecklist(); });
+    fetch('data/checklist-seed.json?v=261228-pm').then(function(r){ return r.json(); }).then(function(d){ window.CHECKLIST_SEED = d; renderChecklist(); });
   })();
 </script>
 
@@ -4762,7 +4762,7 @@
       var sec = document.getElementById('archive'); if (sec) sec.hidden = items.length === 0;
     }
     window.ARCHIVE_SEED = null;
-    fetch('data/archive-seed.json?v=261228-am').then(function(r){ return r.json(); }).then(function(d){ window.ARCHIVE_SEED = d; renderArchive(); }).catch(function(){});
+    fetch('data/archive-seed.json?v=261228-pm').then(function(r){ return r.json(); }).then(function(d){ window.ARCHIVE_SEED = d; renderArchive(); }).catch(function(){});
     document.addEventListener('click', function (e) {
       var k = e.target && e.target.closest ? e.target.closest('.ar-ck[data-ckjump]') : null;
       if (k) {

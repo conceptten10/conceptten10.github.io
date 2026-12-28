@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T09:10:00+09:00",
-  "note": "랜딩 '돈 체크표' 탭 시드. 2026-12-28 09:10 기준 live 7장(고향사랑기부·카드 소득공제·청년 버팀목·1주택 전세대출·청약통장·연금저축·IRP·월세) 노출, planned 1장(rent-dsr-2027 — 2026-12-28 14:17 게시 후 19:15 회차에 live 전환). D-day 배지는 deadline_date 기준으로 매일 계산하며 아래 badge 값은 작성 시점 값이다. 버팀목 카드는 시행일 미공고라 deadline_date=null, badge=미공고로 둔다. jeonse-onehouse-2027·rent-dsr-2027은 deadline_date=2026-12-31(경과조치 마감) + effective_date=2027-01-01(시행일) — 1/1 이후 화면 배지는 '마감' 대신 '시행 중'으로 표시된다.",
+  "updated_at": "2026-12-28T19:25:00+09:00",
+  "note": "랜딩 '돈 체크표' 탭 시드. 2026-12-28 19:25 기준 live 8장(고향사랑기부·카드 소득공제·청년 버팀목·1주택 전세대출·청약통장·연금저축·IRP·월세·월세 1,400만 vs DSR) 노출, planned 0장. rent-dsr-2027은 2026-12-28 14:29:44 게시분(DhewRdPnzfr)을 19:25 회차에 live 전환했다. D-day 배지는 deadline_date 기준으로 매일 계산하며 아래 badge 값은 작성 시점 값이다. 버팀목 카드는 시행일 미공고라 deadline_date=null, badge=미공고로 둔다. jeonse-onehouse-2027·rent-dsr-2027은 deadline_date=2026-12-31(경과조치 마감) + effective_date=2027-01-01(시행일) — 1/1 이후 화면 배지는 '마감' 대신 '시행 중'으로 표시된다.",
   "field_guide": {
     "id": "카드 고유 slug",
     "series": "시리즈 라벨 (연말정산 · ③ 청약통장 소득공제 형식)",
@@ -218,10 +218,10 @@
       "deadline_date": "2026-12-31",
       "effective_date": "2027-01-01",
       "caveat": "확정은 월세 한도 1,400만(조특법 제95조의2, 법률 제22152호 12/22 공포, 2027.1.1 시행)뿐 · DSR 소득산정은 금감원 사전예고 4585(의견 ~12/31, 1/25 예정) 단계 · 지방 스트레스 DSR 2단계 연장은 금융위 공고 2026-848(의견 12/28 마감, 예고) · 청년 17% 나이 기준은 시행령 미공포 · 12월 선납은 2026년 귀속(한도 1,000만) · 지급일 기준(2026.12.31 이체 vs 2027.01.01 이체) · 자격: 총급여 8,000만(종합소득 7,000만) 이하 · 12/31 무주택 세대주 · 85㎡ 이하 또는 기준시가 4억 · 계약서 주소 = 주민등록 주소",
-      "thread_url": null,
-      "status": "planned",
+      "thread_url": "https://www.threads.com/@concept_ten10/post/DhewRdPnzfr",
+      "status": "live",
       "scheduled_at": "2026-12-28T14:17:00+09:00",
-      "published_at": null,
+      "published_at": "2026-12-28T14:29:44+09:00",
       "updated_at": "2026-12-28",
       "source_note": "조특법 제95조의2(2027.1.1 시행) · 국세청(2026.12.23) · 금감원 사전예고 4585 · 금융위 공고 2026-848",
       "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025&mi=6645"

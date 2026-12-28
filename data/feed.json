@@ -7,7 +7,7 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-28T09:11:23+09:00",
+  "generatedAt": "2026-12-28T19:26:09+09:00",
   "lastUpdated": "2026-12-28",
   "updateSchedule": "수시 갱신 (카드뉴스·특가 확인 회차마다)",
   "counts": {
@@ -1422,9 +1422,9 @@
             "삼성디스플레이 27형 QD-OLED 듀얼 600/1,100Hz · 31.5형 4K 트리플 360/520/680Hz",
             "1,100Hz는 패널 발표 — 완제품 가격·출시 미정"
           ],
-          "url": null,
-          "publishedAt": null,
-          "status": "preview",
+          "url": "https://www.threads.com/@concept_ten10/post/DheZH6vloFb",
+          "publishedAt": "2026-12-28T11:07:27+09:00",
+          "status": "live",
           "sourceNote": "LG 뉴스룸(12.16) · 삼성디스플레이 뉴스룸(12.27) · 삼성 뉴스룸 · 하이센스(12.17) · TCL(12.16)"
         },
         {
@@ -1437,25 +1437,25 @@
             "2027년 지급분부터 17% 최대 238만 원 · 월 약 117만 원까지 공제 대상",
             "지급일 기준: 2026.12.31 이체 = 2026년 귀속(1,000만) · 2027.01.01 이체 = 2027년 귀속(1,400만)"
           ],
-          "url": null,
-          "publishedAt": null,
-          "status": "preview",
+          "url": "https://www.threads.com/@concept_ten10/post/DhewRdPnzfr",
+          "publishedAt": "2026-12-28T14:29:44+09:00",
+          "status": "live",
           "sourceNote": "조특법 제95조의2(2027.1.1 시행) · 국세청(12.23) · 금감원 예고 4585 · 금융위 공고 2026-848"
         },
         {
           "id": "roborock-s10-s9-x60",
           "kind": "스펙 비교",
-          "title": "로보락 S10 vs S9 MaxV Ultra vs 드리미 X60 Ultra",
+          "title": "로보락 S10 MaxV Ultra vs S9 MaxV Ultra vs 드리미 X60 Ultra",
           "hook": "151만 vs 119만 vs 99만 · 필요한 사람만 S10, 대부분은 S9나 X60",
           "bullets": [
             "S10 1,509,900원 · 흡입 36,000Pa · 문턱 8.8cm · 진동 14N · 100℃ 도크",
             "S9 1,190,000원 · 22,000Pa · 다나와 리뷰 10,669건 · 80℃ 도크",
             "드리미 X60 화이트 990,000원 · 35,000Pa · 듀얼 회전 230RPM · 15N"
           ],
-          "url": null,
-          "publishedAt": null,
-          "status": "preview",
-          "sourceNote": "로보락·드리미 공식 스펙 · 다나와 가격비교(2026.12.28 01시)"
+          "url": "https://www.threads.com/@concept_ten10/post/DhfLvCmH7jc",
+          "publishedAt": "2026-12-28T18:29:42+09:00",
+          "status": "live",
+          "sourceNote": "로보락·드리미 공식 스펙 · 다나와 가격비교(2026.12.28 18시)"
         }
       ]
     },
@@ -1465,7 +1465,7 @@
       "url": "https://conceptten10.github.io/#trials",
       "count": 1,
       "description": "11번가·SSG닷컴·롯데ON·무신사·퀘이사존 무료 체험단. 모집 인원·현재 경쟁률·마감일·리뷰/반납 조건 포함.",
-      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-28 09:10 확인 기준",
+      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-28 19:25 확인 기준",
       "items": [
         {
           "title": "[케라스타즈] 크로놀로지스트 헤어오일 75ml",
