@@ -716,6 +716,8 @@
   .ck-confirmed b{color:var(--mint);font-weight:800;margin-right:4px}
   .ck-src{margin:6px 0 0;font-size:10.5px;color:var(--muted)}
   .ck-go{display:flex;align-items:center;justify-content:center;margin-top:11px;min-height:44px;border-radius:12px;background:var(--ink);color:#fff;font-size:13px;font-weight:800;text-decoration:none}
+  .ck-deal{display:flex;align-items:center;justify-content:center;margin-top:8px;min-height:44px;border-radius:12px;background:#fff;border:1px solid var(--line);color:var(--ink);font-size:13px;font-weight:800;text-decoration:none}
+  .ck-deal:active{background:#f1f3f6}
 
   /* ===== 2026-12-27 체크표 목차 칩 + 카드 앵커 ===== */
   .ck-index{display:flex;flex-wrap:wrap;gap:6px;margin:0}
@@ -743,6 +745,8 @@
   .ar-bullets li{position:relative;padding-left:10px;font-size:11px;color:var(--sub);line-height:1.45;letter-spacing:-.01em}
   .ar-bullets li::before{content:"";position:absolute;left:0;top:6px;width:4px;height:4px;border-radius:50%;background:#9aa3ad}
   .ar-src{margin:4px 0 0;font-size:9.5px;color:var(--muted);line-height:1.4}
+  .ar-ck{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:32px;border-radius:10px;background:#fff;border:1px solid var(--line);color:var(--ink);font-size:11.5px;font-weight:800;text-decoration:none}
+  .ar-ck + .ar-go{margin-top:6px}
   .ar-go{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:34px;border-radius:10px;background:var(--ink);color:#fff;font-size:12px;font-weight:800;text-decoration:none}
   .ar-go.off{background:#eef0f3;color:var(--muted)}
   .sb-chip[hidden]{display:none}
@@ -768,7 +772,7 @@
   })(window, document, "clarity", "script", "ztpg7kpbrz");
 </script>
 </head>
-<body data-stamp="2026-12-27 19:30">
+<body data-stamp="2026-12-28 09:10">
 <div class="wrap">
 
   <header class="hero">
@@ -780,24 +784,24 @@
         <svg viewBox="0 0 192 192" aria-hidden="true"><path fill="#fff" d="M141.5 90.4c-.6-.3-1.2-.6-1.8-.9-1.1-20.1-12.1-31.6-30.5-31.7h-.3c-11 0-20.2 4.7-25.9 13.3l10.2 7c4.2-6.4 10.8-7.8 15.7-7.8h.2c6 .1 10.5 1.8 13.4 5.2 2.2 2.5 3.6 5.9 4.3 10.3-4.5-.8-9.3-.9-14.5-.6-14.6.8-24 9.3-23.4 21 .3 5.9 3.3 11 8.3 14.4 4.3 2.8 9.7 4.2 15.4 3.8 7.5-.5 13.4-3.3 17.5-8.2 3.1-3.8 5.1-8.6 6-14.5 3.6 2.2 6.3 5.1 7.8 8.6 2.5 6 2.7 15.9-5.3 23.9-7 7-15.4 10-28.1 10.1-14.1-.1-24.8-4.6-31.8-13.4-6.6-8.3-10-20.2-10.2-35.4.2-15.2 3.6-27.1 10.3-35.4 7-8.8 17.7-13.3 31.8-13.4 14.2.1 25.1 4.7 32.2 13.5 3.5 4.3 6.1 9.8 7.9 16.2l12.1-3.2c-2.2-8.5-5.7-15.9-10.4-22-9.2-11.3-23.3-17.1-40.7-17.2h-.2c-17.4.1-31.3 6-40.2 17.4-7.9 10.1-12 24.2-12.2 41.8v.3c.2 17.6 4.3 31.6 12.2 41.7 8.9 11.4 22.8 17.3 40.2 17.4h.2c15.5-.1 26.9-4.3 36.4-13.2 11.6-11.6 11.2-26.1 7.4-35-2.7-6.3-7.8-11.5-14.7-14.9zM88.9 108c-.2-4.2 1.9-8.5 8.5-8.9h.6c3.3 0 6.4.6 9.2 1.8-1 11.9-6.3 18.1-14.3 18.6-1.3.1-2.5 0-3.6-.3-1.7-.5-2.9-1.4-3.6-3-.5-1.4-.9-3.1-.8-5.2z"/></svg>
         @concept_ten10
       </a>
-      <span class="stamp">최종 업데이트 2026-12-27</span>
+      <span class="stamp">최종 업데이트 2026-12-28</span>
     </div>
 
     <!-- 집계 바: 숫자는 스크립트가 카드 목록에서 다시 계산한다 (정기 갱신 뒤에도 자동 반영) -->
     <div class="statbar" id="statBar">
       <div class="sb-row">
-        <button type="button" class="sb-chip nav" data-goto="deals">🔥 IT·가전 특가 <b id="sbDeals">68</b></button>
+        <button type="button" class="sb-chip nav" data-goto="deals">🔥 IT·가전 특가 <b id="sbDeals">65</b></button>
         <button type="button" class="sb-chip nav" data-goto="trials">🎁 0원 체험단 <b id="sbTrials">2</b></button>
         <button type="button" class="sb-chip nav" data-goto="events">🎯 무료 경품 <b id="sbEvents">3</b></button>
-        <button type="button" class="sb-chip nav" data-goto="realestate">🏠 부동산 <b id="sbReal">17</b></button>
-        <button type="button" class="sb-chip nav" data-goto="checklist">📌 돈 체크표 <b id="sbCheck">6</b></button>
+        <button type="button" class="sb-chip nav" data-goto="realestate">🏠 부동산 <b id="sbReal">20</b></button>
+        <button type="button" class="sb-chip nav" data-goto="checklist">📌 돈 체크표 <b id="sbCheck">7</b></button>
         <button type="button" class="sb-chip nav hot" id="sbDdayChip" data-goto="trials">오늘 마감 <b id="sbDday">0</b></button>
         <button type="button" class="sb-chip nav cknew" id="sbCkNew" data-goto="checklist" data-ckjump="" hidden>🆕 <span id="sbCkName">체크표</span> <b id="sbCkWhen"></b></button>
       </div>
       <div class="sb-sub">
         <span>경쟁률 최저 <b id="sbMin">20</b>대 1 · 평균 <b id="sbAvg">44</b>대 1</span>
         <span class="sep"></span>
-        <span>기준 <b id="sbStamp">2026-12-27 19:30</b></span>
+        <span>기준 <b id="sbStamp">2026-12-28 09:10</b></span>
         <span class="sep"></span>
         <span>자정까지 <b id="sbLeft">--:--:--</b></span>
       </div>
@@ -827,19 +831,19 @@
     <!-- ============ 상단 메인 탭 ============ -->
     <nav class="maintabs" id="mainTabs" role="tablist" aria-label="전체 분류">
       <button class="mtab on" type="button" role="tab" id="mtab-deals" aria-controls="coupang" aria-selected="true" data-main="deals">
-        <span class="em">🔥</span><span class="lb f">IT·가전 특가</span><span class="lb s">IT·가전</span><span class="n" data-tabn="deals">68</span>
+        <span class="em">🔥</span><span class="lb f">IT·가전 특가</span><span class="lb s">IT·가전</span><span class="n" data-tabn="deals">65</span>
       </button>
       <button class="mtab" type="button" role="tab" id="mtab-trials" aria-controls="trials" aria-selected="false" data-main="trials">
-        <span class="em">🎁</span><span class="lb f">0원 체험단</span><span class="lb s">체험단</span><span class="n" data-tabn="trials">2</span>
+        <span class="em">🎁</span><span class="lb f">0원 체험단</span><span class="lb s">체험단</span><span class="n" data-tabn="trials">1</span>
       </button>
       <button class="mtab" type="button" role="tab" id="mtab-events" aria-controls="events" aria-selected="false" data-main="events">
         <span class="em">🎯</span><span class="lb f">무료 경품</span><span class="lb s">경품</span><span class="n" data-tabn="events">3</span>
       </button>
       <button class="mtab" type="button" role="tab" id="mtab-realestate" aria-controls="realestate" aria-selected="false" data-main="realestate">
-        <span class="em">🏠</span><span class="lb f">부동산</span><span class="lb s">부동산</span><span class="n" data-tabn="realestate">17</span>
+        <span class="em">🏠</span><span class="lb f">부동산</span><span class="lb s">부동산</span><span class="n" data-tabn="realestate">20</span>
       </button>
       <button class="mtab" type="button" role="tab" id="mtab-checklist" aria-controls="checklist" aria-selected="false" data-main="checklist">
-        <span class="em">📌</span><span class="lb f">돈 체크표</span><span class="lb s">체크표</span><span class="n" data-tabn="checklist">6</span>
+        <span class="em">📌</span><span class="lb f">돈 체크표</span><span class="lb s">체크표</span><span class="n" data-tabn="checklist">7</span>
       </button>
     </nav>
 
@@ -848,9 +852,9 @@
     <section id="checklist" class="pane" role="tabpanel" aria-labelledby="mtab-checklist" hidden>
       <div class="sec-head">
         <h2>돈 체크표 · 3줄 자격 체크</h2>
-        <span class="count">6장</span>
+        <span class="count">7장</span>
       </div>
-      <p class="sec-note">카드뉴스 7장을 3줄 체크표로 먼저 보기 · 마감·주의·출처는 카드 안 · <span id="ckStamp">2026-12-27</span> 기준</p>
+      <p class="sec-note">카드뉴스 7장을 3줄 체크표로 먼저 보기 · 마감·주의·출처는 카드 안 · <span id="ckStamp">2026-12-28</span> 기준</p>
       <div class="ck-list" id="ckList"></div>
       <noscript><p class="empty">체크표는 스크립트가 켜져 있어야 보입니다.</p></noscript>
     </section>
@@ -859,13 +863,12 @@
     <section id="trials" class="pane" role="tabpanel" aria-labelledby="mtab-trials" hidden>
       <div class="sec-head">
         <h2>오늘의 알짜 무료 체험단</h2>
-        <span class="count">2건</span>
+        <span class="count">1건</span>
       </div>
-      <p class="sec-note">플랫폼별로 모았습니다 · 선정되면 <b>0원 무료</b> · 블로그·인스타 리뷰 없이 참여 · 2026-12-27 19:30 확인 기준</p>
+      <p class="sec-note">플랫폼별로 모았습니다 · 선정되면 <b>0원 무료</b> · 블로그·인스타 리뷰 없이 참여 · 2026-12-28 09:10 확인 기준</p>
 
       <div class="tabs" role="tablist" aria-label="체험단 플랫폼">
-        <button class="tab on" data-filter="all" type="button">전체<span class="n">2</span></button>
-        <button class="tab" data-filter="ssg" type="button">SSG닷컴<span class="n">1</span></button>
+        <button class="tab on" data-filter="all" type="button">전체<span class="n">1</span></button>
         <button class="tab" data-filter="lotteon" type="button">롯데ON<span class="n">1</span></button>
       </div>
 
@@ -873,44 +876,11 @@
         <span class="sl">정렬</span>
         <button class="srt on" type="button" data-sort="default">기본순</button>
         <button class="srt" type="button" data-sort="deadline">마감 임박순</button>
-        <span class="viewN">2건</span>
+        <span class="viewN">1건</span>
       </div>
 
       <div class="pane-body" id="trialsBody">
       <!-- TRIALS_START -->
-      <!-- SSG닷컴 -->
-      <div class="group" data-cat="ssg">
-        <div class="group-head"><span class="pdot pssg"></span><span class="gname">SSG닷컴 체험단</span><span class="gmeta">1건 · 댓글 응모 · MY SSG 리뷰</span></div>
-        <div class="list">
-
-          <a class="item pick" href="https://event.ssg.com/eventDetail.ssg?nevntId=1000000024999&amp;domainSiteNo=6005" target="_blank" rel="noopener">
-            <span class="pick-tag">오늘의 1픽</span>
-            <img class="thumb" src="assets/img/ssg-happymonday.jpg" alt="해피문데이 유기농 순면 커버 체험단 (5종 중 택1)" loading="lazy" width="84" height="84">
-            <div class="body">
-              <h3 class="title">해피문데이 유기농 순면 커버 체험단 (팬티라이너 롱 40P·생리대 중형 16P·대형 16P·입는 오버나이트 M·L 6P 중 택1)</h3>
-              <div class="badges">
-                <span class="badge pssg">SSG닷컴</span>
-                <span class="badge free">0원 무료</span>
-                <span class="badge dday">D-DAY</span>
-                <span class="badge count">250명 (5종×50명)</span>
-              </div>
-              <div class="meta">제공 <b>유기농 순면 커버 5종 중 택1</b> (팬티라이너 롱 40P·생리대 중형 16P·대형 16P·입는 오버나이트 M/L 6P) · 상품가 9,000~10,900원 · 12/27 마감 · 발표 12/28</div>
-              <div class="meta">댓글 <b>5,070건</b> 응모 중 · 약 <b>20:1</b> (12/26 08:40 확인)</div>
-              <div class="cond">기대평 댓글 응모 · 샘플 선택 후 개인정보 제공·운영방침 동의 · ID당 1회 · MY SSG 마이리뷰 필수(수령 후 7일 내) · 발송 12/29부터 순차</div>
-              <span class="go">체험단 응모</span>
-            </div>
-          </a>
-
-
-
-
-
-
-          
-          
-        </div>
-      </div>
-
       <!-- 롯데ON -->
       <div class="group" data-cat="lotteon">
         <div class="group-head"><span class="pdot plotte"></span><span class="gname">롯데ON 체험단</span><span class="gmeta">1건 · 상품평 리뷰 · 온앤더클럽</span></div>
@@ -925,7 +895,7 @@
               <div class="badges">
                 <span class="badge plotte">롯데ON</span>
                 <span class="badge free">0원 무료</span>
-                <span class="badge dday">D-12</span>
+                <span class="badge dday">D-11</span>
                 <span class="badge count">4명 모집</span>
               </div>
               <div class="meta">제공 <b>헤어오일 75ml</b> (정가 106,000원) · 12/16~01/08 · 발표 12/21</div>
@@ -953,7 +923,7 @@
         <h2>지금 응모되는 무료 경품 이벤트</h2>
         <span class="count">3건</span>
       </div>
-      <p class="sec-note">가입 없이 <b>0원</b> 응모(정부24 건만 로그인 필요) · 응모 링크는 주최 기관 페이지만 · 2026-12-27 19:30 확인</p>
+      <p class="sec-note">가입 없이 <b>0원</b> 응모(정부24 건만 로그인 필요) · 응모 링크는 주최 기관 페이지만 · 2026-12-28 09:10 확인</p>
 
       <div class="tabs" role="tablist" aria-label="이벤트 분류">
         <button class="tab on" data-filter="all" type="button">전체<span class="n">3</span></button>
@@ -983,7 +953,7 @@
               <div class="badges">
                 <span class="badge evt">경품 이벤트</span>
                 <span class="badge free">0원 응모</span>
-                <span class="badge dday">D-3</span>
+                <span class="badge dday">D-2</span>
                 <span class="badge count">400명</span>
               </div>
               <div class="meta">경품 <b>네이버페이 1만원권 400명</b> (1인 1회 당첨)</div>
@@ -1000,7 +970,7 @@
               <div class="badges">
                 <span class="badge evt">경품 이벤트</span>
                 <span class="badge free">0원 응모</span>
-                <span class="badge dday">D-4</span>
+                <span class="badge dday">D-3</span>
                 <span class="badge count">200명</span>
               </div>
               <div class="meta">경품 <b>장보기 상품권 1만원 5명 · 문화상품권 5천원 20명 · 편의점 2천원 175명</b></div>
@@ -1017,7 +987,7 @@
               <div class="badges">
                 <span class="badge evt">경품 이벤트</span>
                 <span class="badge free">0원 응모</span>
-                <span class="badge dday">D-8</span>
+                <span class="badge dday">D-7</span>
                 <span class="badge count">150명</span>
               </div>
               <div class="meta">경품 <b>부산 온기 꾸러미</b> (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 괄사)</div>
@@ -1041,13 +1011,13 @@
     <section id="coupang" class="pane" role="tabpanel" aria-labelledby="mtab-deals">
       <div class="sec-head">
         <h2>🔥 IT·가전·데스크 역대가 특가</h2>
-        <span class="count" id="cpCount">68건</span>
+        <span class="count" id="cpCount">65건</span>
       </div>
-      <p class="sec-note">IT·가전·고단가순 기본 정렬 · 특가 <b>68건</b>(쿠팡 55건 + 공식몰·비주류 13건) · 쿠팡 가격은 2026-12-13~15 확인 기준 · 결제 직전 금액을 꼭 다시 확인하세요</p>
+      <p class="sec-note">IT·가전·고단가순 기본 정렬 · 특가 <b>65건</b>(쿠팡 52건 + 공식몰·비주류 13건) · 쿠팡 가격은 2026-12-13~15 확인 기준 · 결제 직전 금액을 꼭 다시 확인하세요</p>
 
       <!-- ============ 미니 아카이브: 이번 주 비교표·뉴스 (data/archive-seed.json) ============ -->
       <section id="archive" class="ar-sec" aria-label="이번 주 비교표·뉴스">
-        <div class="ar-head"><h3>🗂 이번 주 비교표·뉴스</h3><span class="count" id="arCount">3편</span></div>
+        <div class="ar-head"><h3>🗂 이번 주 비교표·뉴스</h3><span class="count" id="arCount">6편</span></div>
         <p class="sec-note">스레드에 올린 카드뉴스·비교 리뷰 7장을 3줄로 요약 · 옆으로 넘겨 보세요</p>
         <div class="ar-row" id="arRow"></div>
       </section>
@@ -1057,26 +1027,26 @@
         <button class="srt on" type="button" data-sort="default">IT·가전·고단가순</button>
         <button class="srt" type="button" data-sort="discount">할인율순</button>
         <button class="srt" type="button" data-sort="price">낮은 가격순</button>
-        <span class="viewN">68건</span>
+        <span class="viewN">65건</span>
       </div>
 
       <div class="filters">
         <div class="frow">
           <span class="flabel">분류</span>
           <div class="tabs wrap" role="tablist" aria-label="특가 분류" data-filtergroup="deal">
-            <button class="tab on" data-filter="all" type="button">전체<span class="n">68</span></button>
-            <button class="tab" data-filter="hot" type="button">초특가 50%+<span class="n">45</span></button>
-            <button class="tab" data-filter="trend" type="button">인기 트렌드<span class="n">26</span></button>
+            <button class="tab on" data-filter="all" type="button">전체<span class="n">65</span></button>
+            <button class="tab" data-filter="hot" type="button">초특가 50%+<span class="n">43</span></button>
+            <button class="tab" data-filter="trend" type="button">인기 트렌드<span class="n">28</span></button>
             <button class="tab" data-filter="official" type="button">공식몰·비주류<span class="n">13</span></button>
           </div>
         </div>
         <div class="frow">
           <span class="flabel">제품군</span>
           <div class="tabs wrap" role="tablist" aria-label="제품군" data-filtergroup="group">
-            <button class="tab on" data-filter="all" type="button">전체<span class="n">68</span></button>
+            <button class="tab on" data-filter="all" type="button">전체<span class="n">65</span></button>
             <button class="tab" data-filter="it" type="button">IT·가전<span class="n">33</span></button>
             <button class="tab" data-filter="food" type="button">식품·음료<span class="n">8</span></button>
-            <button class="tab" data-filter="life" type="button">생활·주방<span class="n">15</span></button>
+            <button class="tab" data-filter="life" type="button">생활·주방<span class="n">12</span></button>
             <button class="tab" data-filter="beauty" type="button">뷰티·케어<span class="n">9</span></button>
             <button class="tab" data-filter="baby" type="button">육아·기타<span class="n">3</span></button>
           </div>
@@ -1305,15 +1275,6 @@
               <span class="go">공식몰 특가 보기</span>
             </div>
           </a>
-          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnxLrA1v2" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp2-l2.jpg" alt="퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필, 1.8L, 2개" loading="lazy" width="84" height="84">
-            <div class="body">
-              <h3 class="title">퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필, 1.8L, 2개</h3>
-              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
-              <div class="price-row"><span class="discount">66%</span><span class="price">14,120원</span><span class="was">42,400원</span></div>
-              <span class="go">쿠팡 최저가 확인</span>
-            </div>
-          </a>
           <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnzsQaEVh" target="_blank" rel="noopener sponsored">
             <img class="thumb" src="assets/img/cp2-l3.jpg" alt="버블업 딥 클린 초고농축 캡슐세탁세제 120개입" loading="lazy" width="84" height="84">
             <div class="body">
@@ -1449,16 +1410,7 @@
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
-          <a class="item" data-deal="hot" data-group="life" href="https://link.coupang.com/a/jmnER3AtI4" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp2-l6.jpg" alt="액츠 퍼펙트 딥클린 액상세제 리필, 2L, 2개" loading="lazy" width="84" height="84">
-            <div class="body">
-              <h3 class="title">액츠 퍼펙트 딥클린 액상세제 리필, 2L, 2개</h3>
-              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
-              <div class="price-row"><span class="discount">55%</span><span class="price">9,280원</span><span class="was">20,800원</span></div>
-              <span class="go">쿠팡 최저가 확인</span>
-            </div>
-          </a>
-                    <a class="item" data-deal="hot trend" data-group="beauty" href="https://link.coupang.com/a/jmnTLoadqu" target="_blank" rel="noopener sponsored">
+                              <a class="item" data-deal="hot trend" data-group="beauty" href="https://link.coupang.com/a/jmnTLoadqu" target="_blank" rel="noopener sponsored">
             <img class="thumb" src="assets/img/cp2-b6.jpg" alt="메디힐 데일리 솔루션 수분 진정 탄력 마스크팩 3종 세트, 30개입" loading="lazy" width="84" height="84">
             <div class="body">
               <h3 class="title">메디힐 데일리 솔루션 수분 진정 탄력 마스크팩 3종 세트, 30개입</h3>
@@ -1568,20 +1520,20 @@
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
-          <a class="item" data-deal="" data-group="life" href="https://link.coupang.com/a/jkNx18e39E" target="_blank" rel="noopener sponsored">
+          <a class="item" data-deal="trend" data-group="life" href="https://link.coupang.com/a/jkNx18e39E" target="_blank" rel="noopener sponsored">
             <img class="thumb" src="assets/img/cp-tissue.jpg" alt="코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개" loading="lazy" width="84" height="84">
             <div class="body">
               <h3 class="title">코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개</h3>
-              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
+              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">44%</span><span class="price">21,990원</span><span class="was">39,900원</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
-          <a class="item" data-deal="" data-group="it" href="https://link.coupang.com/a/jtz01Dd5A4" target="_blank" rel="noopener sponsored">
+          <a class="item" data-deal="trend" data-group="it" href="https://link.coupang.com/a/jtz01Dd5A4" target="_blank" rel="noopener sponsored">
             <img class="thumb" src="assets/img/cp2-i21.jpg" alt="로지텍 G304 LIGHTSPEED 게이밍 무선 마우스 M-R0071 + 피트 세트, 블랙" loading="lazy" width="84" height="84">
             <div class="body">
               <h3 class="title">로지텍 G304 LIGHTSPEED 게이밍 무선 마우스 M-R0071 + 피트 세트, 블랙</h3>
-              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge free">무료배송</span></div>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge free">무료배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">43%</span><span class="price">38,850원</span><span class="was">69,000원</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
@@ -1589,11 +1541,11 @@
           <a class="item official" data-deal="official" data-group="it" href="https://bitl.bz/BGWwOp" target="_blank" rel="noopener">
             <img class="thumb" src="assets/img/gnista-g27u144cm.jpg" alt="주연테크 긱스타 G27U144CM 27인치 4K UHD 144Hz 모니터" loading="lazy" width="84" height="84">
             <div class="body">
-              <h3 class="title">[G마켓] 주연테크 긱스타 G27U144CM 27인치 4K UHD 144Hz 모니터 (USB-C PD 100W·HDR600)</h3>
-              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge official">지마켓 · 정가 40%↓</span><span class="badge deal">공식몰·비주류</span></div>
-              <div class="price-row"><span class="discount">40%</span><span class="price">299,000원</span><span class="was">499,000원</span></div>
-              <div class="meta">나노IPS · USB-C PD 100W · KVM · 멀티스탠드(피벗·높낮이) · 무료배송</div>
-              <div class="cond">현대카드+스마일페이 9% 결제할인 시 272,090원 · 다나와 최저 298,990원(무결점 347,240원) · 무결점 옵션 추가금 · 상품평 아직 없는 신상</div>
+              <h3 class="title">[G마켓] 주연테크 긱스타 G27U144CM 27인치 4K UHD 144Hz 모니터 (멀티스탠드·USB-C PD 100W·HDR600)</h3>
+              <div class="badges"><span class="badge cat">IT·가전</span><span class="badge official">지마켓 · 6%↓</span><span class="badge deal">공식몰·비주류</span></div>
+              <div class="price-row"><span class="discount">6%</span><span class="price">349,000원</span><span class="was">371,270원</span></div>
+              <div class="meta">나노IPS · USB-C PD 100W · KVM · 멀티스탠드(피벗·높낮이) · 무료배송(롯데택배) · 오늘출발 오후 1시 전 주문 시</div>
+              <div class="cond">기존가 371,270원 → 349,000원(지마켓 표기 할인률 5%) · 현대카드+스마일페이 9% 결제할인 시 317,590원 · 에누리 최저 348,990원(12/28) · 무결점 옵션은 추가구성 상품 · 상품평 6개(평점 4.8) · 2개 이상 구매 시 개당 1,000원 할인 · 12/28 08:50 확인(구매하기 활성·품절 표시 없음) · 이 링크는 멀티스탠드 포함 G27U144CM(지마켓 4890423635) · 스탠드 미포함 G27U144CM_NS는 별도 상품</div>
               <span class="go">G마켓 최저가 확인</span>
             </div>
           </a>
@@ -1632,15 +1584,6 @@
               <h3 class="title">개성상인 녹용 홍삼 스틱 + 쇼핑백, 300ml, 1세트</h3>
               <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">36%</span><span class="price">15,900원</span><span class="was">24,900원</span></div>
-              <span class="go">쿠팡 최저가 확인</span>
-            </div>
-          </a>
-          <a class="item" data-deal="" data-group="life" href="https://link.coupang.com/a/jkNzACS3jw" target="_blank" rel="noopener sponsored">
-            <img class="thumb" src="assets/img/cp-downy.jpg" alt="피죤 강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개" loading="lazy" width="84" height="84">
-            <div class="body">
-              <h3 class="title">피죤 강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개</h3>
-              <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
-              <div class="price-row"><span class="discount">36%</span><span class="price">17,900원</span><span class="was">28,200원</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1744,7 +1687,7 @@
         <h2>🏠 부동산 정보</h2>
         <span class="count">경매 · 재건축</span>
       </div>
-      <p class="sec-note">서울·경기 아파트 경매 알짜 물건과 실매입가·분담금 계산기 · 기준 2026-12-27</p>
+      <p class="sec-note">서울·경기 아파트 경매 알짜 물건과 실매입가·분담금 계산기 · 기준 2026-12-28</p>
 
       <div class="re-intro">
         <b>물건은 검증해서, 판단은 직접</b>
@@ -1835,7 +1778,7 @@
         <p class="re-map-note">핀을 누르면 사건·가격·권리 주의사항 팝업이 열립니다 · 핀 색은 권리 난이도(초록=단순, 파랑=단순~추천, 주황=주의) · <b>정비구역 폴리곤</b>을 켜면 서울 전역 정비구역의 실제 구역 경계가 사업 단계별 색으로 그려지고, 구역을 누르면 단계 타임라인·세대수 상세가 열립니다. 검색창에서 구역·동 이름(신림2, 은마, 압구정 등)으로 찾을 수 있고 <b>⛶ 전체화면</b>으로 크게 볼 수도 있습니다. 점선 원은 주요 구역 위치를 반경으로 근사한 별도 표시입니다.</p>
       </div>
 
-      <div class="re-sub"><h3>① 알짜 매물 카드</h3><span class="c" id="reCount">17건</span></div>
+      <div class="re-sub"><h3>① 알짜 매물 카드</h3><span class="c" id="reCount">20건</span></div>
       <p class="re-note">권리·시세를 확인한 건만 올립니다 · 등기부·매각물건명세서 원문은 입찰 전 직접 열람하세요</p>
 
       <!-- REALESTATE_START :: 새벽 경매 조사가 이 사이 카드만 교체합니다 -->
@@ -2285,6 +2228,83 @@
           <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
         </div>
       </article>
+      <article class="re-card" data-estate="25" data-lat="37.0814325" data-lng="127.0633221" data-title="동부아파트" data-name="평택시 독곡동 동부아파트 104동 1층 102호" data-min="11809" data-margin="34" data-risk="단순" data-tags="추천 재매각" data-addr="경기 평택시 지산3로 75 (독곡동 475 동부아파트)" data-case="2025타경42773 · 수원지법 평택지원 경매1계 임의경매" data-date="2027-01-18(월) 10:00 · 6차 재매각" data-market="18557" data-market-label="예상분석가" data-real="12290" data-warn="미납관리비 3개월 82만 원 인수 · 12층 중 1층 저층 · 1994년 준공 노후 · 5차 낙찰자 대금 미납 재매각 이력 · 토지거래허가구역 표기 확인">
+        <div class="top">
+          <div class="nm"><b>평택시 독곡동 동부아파트 104동 1층 102호</b><span>전용 99.63㎡(30.14평) · 1994년 · 12층 중 1층 · 336세대 6개동 · 송탄역 1.0km</span></div>
+          <span class="re-badge safe">추천</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">2억 4,100만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">1억 1,809만</span></div>
+          <div><span class="k">예상분석가</span><span class="v">1억 8,557만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2025타경42773 <small>수원지법 평택지원 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-18(월) 10:00 <small>6차 · 5차 대금 미납 재매각</small></span></div>
+          <div><span class="k">실매입</span><span class="v">1억 2,290만 <small>취득세 1.1%·명도·법무·미납관리비 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">6,270만 <small>34% (예상분석가 1억 8,557만 대비)</small></span></div>
+          <div><span class="k">권리</span><span class="v">단순 <small>임차 없음 · 인수 권리 없음 · 미납관리비 82만 원</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 2억 4,100만원이 2026년 99.6㎡ 실거래(2억 2,700만~2억 5,800만원)와 비슷한 수준인데, 3차에서 낙찰(1억 6,210만원·67%)됐다가 낙찰자 대금 미납으로 다시 나온 6차 재매각 물건입니다. 최저가 1억 1,809만원(49%)·실매입 약 1억 2,290만원으로 예상분석가 1억 8,557만원 대비 33.8%(6,270만원) 저렴하고, 99.6㎡ 실거래 2억 4,000만원(2026.07 3층) 대비 46~52% 낮습니다.</p>
+        <div class="re-warn"><b>주의</b><p>소멸기준일(2016-03-25, 중소기업은행 근저당 1억 7,640만원) 이후 가압류·근저당·임의경매는 전부 소멸했고 인수 권리·지상권이 없으며 임차내역도 없습니다. 다만 미납관리비 3개월 82만 원(2026-07-10 조사)을 인수하고, 5차 낙찰자의 대금 미납으로 재매각된 이력이 있어 잔금 조건을 확인하세요. 12층 중 1층 저층·1994년 준공 노후 하자, 토지거래계약허가구역 표기(외국인 등)·장기수선충당금, 등기부·매각물건명세서 원문 미열람.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="25">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="25">📍 지도에서 보기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
+      <article class="re-card" data-estate="26" data-lat="37.3451307" data-lng="127.3385839" data-title="쌍용아파트" data-name="광주시 곤지암읍 쌍용아파트 105동 1층 103호" data-min="20580" data-margin="31" data-risk="주의" data-tags="조건부 매각허가불허가" data-addr="경기 광주시 곤지암로 120 (곤지암읍 곤지암리 459 쌍용1차아파트)" data-case="2025타경52755 · 수원지법 성남지원 경매3계 임의경매" data-date="2027-01-18(월) 10:00 · 5차(매각허가 불허가 후 재진행)" data-market="30660" data-market-label="예상분석가" data-real="21080" data-warn="2026-12-07 매각결정 불허가 → 5차 재진행(최저가 2억 580만 유지) · 임차인 곽정현 대항력 없음(보증금 2,000만·점유 중 → 명도 협의) · 22층 중 1층 · 1998년 준공 · 매각 자체 불확실 가능">
+        <div class="top">
+          <div class="nm"><b>광주시 곤지암읍 쌍용아파트 105동 1층 103호</b><span>전용 134.94㎡(40.82평) · 1998년 · 22층 중 1층 · 440세대 4개동 · 경강선 곤지암역 905m</span></div>
+          <span class="re-badge warn">조건부</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">4억 2,000만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">2억 580만</span></div>
+          <div><span class="k">예상분석가</span><span class="v">3억 660만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2025타경52755 <small>수원지법 성남지원 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-18(월) 10:00 <small>5차 · 12/07 매각허가 불허가</small></span></div>
+          <div><span class="k">실매입</span><span class="v">2억 1,080만 <small>취득세 1.1%·명도·법무 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">9,580만 <small>31% (예상분석가 3억 660만 대비)</small></span></div>
+          <div><span class="k">권리</span><span class="v">주의 <small>매각허가 불허가 후 재진행 · 임차인 대항 없음(점유 중)</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 4억 2,000만원이 134.94㎡ 실거래(2026.08 3억 5,000만원·2026.07 3억 6,000만원)보다 높게 산정돼 2회 유찰됐고, 3차(11/30)에서 2억 6,500만원(63%)에 낙찰됐다가 12/07 매각허가 불허가로 같은 최저가 2억 580만원(49%)에 다시 나왔습니다. 실매입 약 2억 1,080만원으로 예상분석가 3억 660만원 대비 31.2%(9,580만원), 실거래 대비 40~41% 낮습니다.</p>
+        <div class="re-warn"><b>주의</b><p>소멸기준일(2022-09-30, 전지은 가압류 2억 9,000만원) 이후 가압류·근저당(경기신용보증재단 5,850만원)·강제경매·압류는 전부 소멸했고 인수 권리·지상권은 없습니다. 임차인 곽정현(보증금 2,000만·차임 100만)은 경매기입등기 이후 전입·확정일자 없어 대항력이 없으나 점유 중이라 명도 협의가 필요할 수 있습니다. 2026-12-07 매각허가 불허가 사유(2026-07-06 채권자 기일변경신청과의 관련)와 집행정지 재신청 여부를 확인하세요. 22층 중 1층·1998년 준공 노후, 등기부·매각물건명세서 원문 미열람.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="26">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="26">📍 지도에서 보기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
+      <article class="re-card" data-estate="27" data-lat="37.4334555" data-lng="127.1563896" data-title="성남자이" data-name="성남시 중원구 하대원동 성남자이 107동 6층 604호" data-min="47460" data-margin="15" data-risk="주의" data-tags="조건부 집행정지 개인회생" data-addr="경기 성남시 중원구 둔촌대로 363 (하대원동 539 성남자이)" data-case="2024타경52323 · 수원지법 성남지원 경매3계 임의경매" data-date="2027-01-18(월) 10:00 · 4차(매각허가 불허가 후 재진행)" data-market="56952" data-market-label="예상분석가" data-real="48250" data-warn="2025-01-02·2026-06-12 강제집행정지(중지)결정문 제출 · 관련 개인회생 2024개회291707·2026개회111609 · 2차 116% 낙찰 후 매각허가 불허가 · 채무자 점유(명도 필요) · 안전마진 15% 경계">
+        <div class="top">
+          <div class="nm"><b>성남시 중원구 하대원동 성남자이 107동 6층 604호</b><span>전용 84.99㎡(25.71평) · 2007년 · 16층 중 6층 · 910세대 14개동 · 신흥역 1.1km</span></div>
+          <span class="re-badge warn">조건부</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">6억 7,800만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">4억 7,460만</span></div>
+          <div><span class="k">예상분석가</span><span class="v">5억 6,952만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2024타경52323 <small>수원지법 성남지원 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-18(월) 10:00 <small>4차 · 매각허가 불허가</small></span></div>
+          <div><span class="k">실매입</span><span class="v">4억 8,250만 <small>취득세 1.1%·명도·법무 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">8,700만 <small>15% (예상분석가 5억 6,952만 대비)</small></span></div>
+          <div><span class="k">권리</span><span class="v">주의 <small>강제집행정지 2회 · 개인회생 2건 · 채무자 점유</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 6억 7,800만원(2024-02 시점)이 85㎡ 실거래(2026년 7억 7,000만~9억 원)보다 낮게 잡혔는데도 2차(2026-06-08)에서 7억 8,948만원(116%)에 낙찰됐다가 매각허가 불허가로 같은 최저가 4억 7,460만원(70%)에 다시 나왔습니다. 실매입 약 4억 8,250만원으로 예상분석가 5억 6,952만원 대비 15.3%(8,700만원) 저렴하지만 안전마진은 경계선이고, 실거래 대비로는 37~46% 낮습니다.</p>
+        <div class="re-warn"><b>주의</b><p>소멸기준일(2021-09-10, 비엔케이저축은행 근저당 9억 5,400만원) 이후 근저당·임의경매는 전부 소멸했고 인수 권리·지상권·임차내역은 없습니다. 다만 2025-01-02·2026-06-12 채무자겸소유자 강제집행정지(중지)결정문이 제출돼 있고 관련 개인회생 2024개회291707·2026개회111609이 있어 진행 상태를 반드시 확인하세요. 2차 낙찰(116%) 후 매각허가 불허가 이력, 채무자(소유자) 점유로 명도 필요, 관리비 미납 없음(2024-11-25), 6층·등기부·매각물건명세서 원문 미열람.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="27">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="27">📍 지도에서 보기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
       <!-- REALESTATE_END -->
 
       <div class="re-sub"><h3>② 실매입가 · 분담금 계산기</h3><span class="c">입력 즉시 계산</span></div>      <p class="re-note">경매는 '실매입가·안전마진', 재건축은 '총투자금·예상 차익'으로 나눠 계산합니다</p>
@@ -2313,6 +2333,9 @@
             <button class="re-preset" type="button" data-preset="22">종로 대아파크빌 401</button>
             <button class="re-preset" type="button" data-preset="23">강서 그랜드아이파크 1202</button>
             <button class="re-preset" type="button" data-preset="24">강남 삼성브르넨 1201</button>
+            <button class="re-preset" type="button" data-preset="25">평택 동부아파트 102</button>
+            <button class="re-preset" type="button" data-preset="26">곤지암 쌍용 105-103</button>
+            <button class="re-preset" type="button" data-preset="27">성남자이 107-604</button>
           </div>
           <div class="re-form">
             <div class="re-row"><label for="reBid">최저입찰가<small>만원 단위 · 예상 입찰가로 바꿔도 됩니다</small></label><div class="re-in"><input id="reBid" type="number" inputmode="numeric" step="1" min="0" value="13240"><span>만원</span></div></div>
@@ -2490,7 +2513,7 @@
   /* ===== 2026-12-16 리뉴얼: 오늘의 핵심 픽 · 메인 탭 · 해시 딥링크 · 정렬 · 더보기 ===== */
   (function () {
     'use strict';
-    var LIMIT = 9;
+    var LIMIT = 12;
     var CAMP = (function () { try { return new URLSearchParams(location.search).get('utm_campaign') || ''; } catch (e) { return ''; } })();
     var PANE = { checklist: 'checklist', trials: 'trials', events: 'events', deals: 'coupang', realestate: 'realestate' };
     var HASH = { '#checklist': 'checklist', '#deals': 'deals', '#coupang': 'deals', '#archive': 'deals', '#events': 'events', '#trials': 'trials', '#realestate': 'realestate', '#estate': 'realestate' };
@@ -2829,6 +2852,7 @@
         if (typeof gtag === 'function') gtag('event', 'tab_view', { tab: tab, via: via || 'init', campaign: CAMP });
       }
     }
+    window.activateMain = activate;
     function tabFromHash(h) { return HASH[(h || '').toLowerCase()] || null; }
     function ckHashId() {
       var h = location.hash || '';
@@ -3158,7 +3182,10 @@
       '21': { bid: 34447, tax: '1.1', clean: 200, fee: 389, market: 56240, label: '김포 초당마을 303' },
       '22': { bid: 44224, tax: '1.1', clean: 200, fee: 0, market: 65500, label: '종로 대아파크빌 401' },
       '23': { bid: 80000, tax: '1.1', clean: 200, fee: 0, market: 121250, label: '강서 그랜드아이파크 1202' },
-      '24': { bid: 209280, tax: '1.1', clean: 200, fee: 0, market: 271410, label: '강남 삼성브르넨 1201' }
+      '24': { bid: 209280, tax: '1.1', clean: 200, fee: 0, market: 271410, label: '강남 삼성브르넨 1201' },
+      '25': { bid: 11809, tax: '1.1', clean: 200, fee: 82, market: 18557, label: '평택 동부아파트 102' },
+      '26': { bid: 20580, tax: '1.1', clean: 200, fee: 0, market: 30660, label: '곤지암 쌍용 105-103' },
+      '27': { bid: 47460, tax: '1.1', clean: 200, fee: 0, market: 56952, label: '성남자이 107-604' }
     };
 
     /* ---------- 경매 마진 ---------- */
@@ -4634,7 +4661,8 @@
       var nav = idx.length ? '<nav class="ck-index" aria-label="이번 주 체크표">' + idx.map(function(it){
         return '<a class="ck-jump" href="#ck-' + esc(it.id) + '" data-ckjump="' + esc(it.id) + '">' + esc(it.short || it.title) + ' <b>' + esc(ckDday(it)) + '</b></a>';
       }).join('') + '</nav>' : '';
-      root.innerHTML = nav + items.map(function(it){
+      /* 카드 순서도 목차(idx, 마감일 정렬)와 동일하게 렌더 */
+      root.innerHTML = nav + idx.map(function(it){
         return '<article class="ck-card" id="ck-' + esc(it.id) + '" data-id="' + esc(it.id) + '">'
           + '<div class="ck-top"><span class="ck-series">' + esc(it.series) + '</span><span class="ck-badge">' + esc(ckDday(it)) + '</span></div>'
           + '<h3 class="ck-title">' + esc(it.title) + '</h3>'
@@ -4648,6 +4676,7 @@
           + (it.confirmed_2027 ? '<p class="ck-confirmed"><b>2027-01-01 확정 · 별개</b>' + esc(it.confirmed_2027) + '</p>' : '')
           + '<p class="ck-src">' + esc(it.source_note) + '</p>'
           + '<a class="ck-go" href="' + esc(it.thread_url || '#') + '" target="_blank" rel="noopener" data-track="checklist">카드뉴스 7장 보기 →</a>'
+          + '<a class="ck-deal" href="' + esc(it.related_deal_url || '#deals') + '" data-ck-id="' + esc(it.id) + '" data-track="ck-deal"' + (it.related_deal_url ? ' target="_blank" rel="noopener"' : ' data-goto="deals"') + '>이번 주 IT·가전 특가 보기 →</a>'
           + '</article>';
       }).join('');
       var n = document.querySelector('[data-tabn="checklist"]'); if (n) n.textContent = items.length;
@@ -4676,6 +4705,20 @@
       }
     }
     document.addEventListener('click', function (e) {
+      var d = e.target && e.target.closest ? e.target.closest('.ck-deal[data-ck-id]') : null;
+      if (d) {
+        if (typeof gtag === 'function') gtag('event', 'checklist_to_deals', { item: d.getAttribute('data-ck-id'), campaign: CAMP });
+        if (d.hasAttribute('target')) return; /* related_deal_url: 외부 링크 기본 이동 */
+        e.preventDefault();
+        try { history.replaceState(null, '', location.pathname + location.search + '#deals'); } catch (err) {}
+        if (typeof window.activateMain === 'function') window.activateMain('deals', 'ck-deal');
+        var nav = document.getElementById('mainTabs');
+        if (nav) {
+          var top = nav.getBoundingClientRect().top;
+          if (top < -1 || top > 10) window.scrollTo({ top: window.pageYOffset + top - 8, behavior: 'smooth' });
+        }
+        return;
+      }
       var a = e.target && e.target.closest ? e.target.closest('.ck-jump[data-ckjump]') : null;
       if (!a) return;
       e.preventDefault();
@@ -4684,7 +4727,7 @@
       ckJump(id, 'ck-index');
     });
     window.CHECKLIST_SEED = null;
-    fetch('data/checklist-seed.json?v=261227-pm').then(function(r){ return r.json(); }).then(function(d){ window.CHECKLIST_SEED = d; renderChecklist(); });
+    fetch('data/checklist-seed.json?v=261228-am').then(function(r){ return r.json(); }).then(function(d){ window.CHECKLIST_SEED = d; renderChecklist(); });
   })();
 </script>
 
@@ -4704,20 +4747,33 @@
         var go = (it.status === 'live' && /^https?:\/\//.test(url))
           ? '<a class="ar-go" href="' + esc(url) + '" target="_blank" rel="noopener" data-track="archive" data-archive-id="' + esc(it.id) + '">스레드 7장 보기 →</a>'
           : '<span class="ar-go off" aria-disabled="true">정리 중</span>';
+        var ck = it.checklist_id
+          ? '<a class="ar-ck" href="#ck-' + esc(it.checklist_id) + '" data-ckjump="' + esc(it.checklist_id) + '" data-track="archive-ck">체크표 3줄로 보기 →</a>'
+          : '';
         return '<article class="' + cls + '" data-archive-id="' + esc(it.id) + '">'
           + '<div class="ar-top"><span class="ar-kind">' + esc(it.kind) + '</span><span class="ar-badge">' + esc(it.badge || '') + '</span></div>'
           + '<h4 class="ar-title">' + esc(it.title) + '</h4>'
           + '<p class="ar-hook">' + esc(it.hook || '') + '</p>'
           + '<ul class="ar-bullets">' + (it.bullets || []).slice(0, 3).map(function(b){ return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>'
           + '<p class="ar-src">' + esc(it.source_note || '') + '</p>'
-          + go + '</article>';
+          + ck + go + '</article>';
       }).join('');
       var cnt = document.getElementById('arCount'); if (cnt) cnt.textContent = items.length + '편';
       var sec = document.getElementById('archive'); if (sec) sec.hidden = items.length === 0;
     }
     window.ARCHIVE_SEED = null;
-    fetch('data/archive-seed.json?v=261227-pm').then(function(r){ return r.json(); }).then(function(d){ window.ARCHIVE_SEED = d; renderArchive(); }).catch(function(){});
+    fetch('data/archive-seed.json?v=261228-am').then(function(r){ return r.json(); }).then(function(d){ window.ARCHIVE_SEED = d; renderArchive(); }).catch(function(){});
     document.addEventListener('click', function (e) {
+      var k = e.target && e.target.closest ? e.target.closest('.ar-ck[data-ckjump]') : null;
+      if (k) {
+        e.preventDefault();
+        var cid = k.getAttribute('data-ckjump');
+        var exists = !!document.getElementById('ck-' + cid);
+        if (exists) { try { history.replaceState(null, '', location.pathname + location.search + '#ck-' + cid); } catch (err) {} }
+        if (typeof window.activateMain === 'function') window.activateMain('checklist', 'archive');
+        if (exists && typeof window.ckJump === 'function') window.ckJump(cid, 'archive');
+        return;
+      }
       var a = e.target && e.target.closest ? e.target.closest('a[data-archive-id]') : null;
       if (!a || typeof gtag !== 'function') return;
       gtag('event', 'archive_click', { id: a.getAttribute('data-archive-id'), via: 'archive', campaign: CAMP });

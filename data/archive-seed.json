@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T19:30:00+09:00",
-  "note": "랜딩 '이번 주 비교표·뉴스' 미니 아카이브 시드(최근 7일 최대 6건, 12-27 시작 3편). status=live 는 게시 완료(thread_url·published_at 필수 → '스레드 7장 보기 →' 링크), preview 는 게시 예정('정리 중' 비활성), planned 는 렌더 제외. 2026-12-27 19:30 회차에 3편 모두 실제 thread_url·published_at·badge(게시 시각)로 live 전환 완료. 7일 지난 항목은 삭제, 당일 발행 카드 3줄 요약을 추가한다.",
+  "updated_at": "2026-12-28T09:10:00+09:00",
+  "note": "랜딩 '이번 주 비교표·뉴스' 미니 아카이브 시드(최근 7일 최대 6건). status=live 는 게시 완료(thread_url·published_at 필수 → '스레드 7장 보기 →' 링크), preview 는 게시 예정('정리 중' 비활성), planned 는 렌더 제외. 2026-12-27 19:30 회차에 12/27 3편을 live 전환했고, 2026-12-28 09:10 회차에 12/28 게시 예정 3편(ces-2027·rent-dsr-2027·roborock-s10-s9-x60)을 preview로 추가해 총 6장(12/27 live 3 + 12/28 preview 3). 12/28 19:15 회차가 실제 thread_url·published_at을 채워 live 전환한다. 7일 지난 항목은 삭제, 당일 발행 카드 3줄 요약을 추가한다.",
   "field_guide": {
     "id": "카드 고유 slug (앵커·GA4 archive_click id)",
     "kind": "IT NEWS | 부동산 NEWS | 스펙 비교",
@@ -13,6 +13,7 @@
     "bullets": "핵심 요약 3줄 [문자열 3개]",
     "thread_url": "스레드 7장 원문 URL (게시 전 null)",
     "published_at": "게시 시각 KST ISO8601 (게시 전 null)",
+    "checklist_id": "연결할 체크표 id (선택 · 있으면 카드에 '체크표 3줄로 보기 →' 앵커를 단다 · checklist-seed.json의 live 항목 id와 일치해야 한다)",
     "source_note": "출처 1줄",
     "status": "live | preview | planned"
   },
@@ -70,6 +71,61 @@
       "published_at": "2026-12-27T18:24:31+09:00",
       "source_note": "로지텍 공식 페이지(mx-master-4·mx-master-3s) · 다나와 가격비교(2026.12.27)",
       "status": "live"
+    },
+    {
+      "id": "ces-2027",
+      "kind": "IT NEWS",
+      "palette": "blue",
+      "badge": "오늘 10:12",
+      "series": "IT NEWS · CES 2027 개막 D-9",
+      "title": "CES 2027 개막 D-9: LG 116형 마이크로 RGB · 삼성D 1,100Hz QD-OLED",
+      "hook": "개막 전에 뭐가 나오는지 시간순으로 정리 · 1/5 삼성 더 퍼스트 룩 · 1/6 LG 월드 프리미어",
+      "bullets": [
+        "LG 116형 4색 마이크로 RGB AI(MRGB99) · LED 33%↓ · BT.2020 130%(면적비)",
+        "삼성디스플레이 27형 QD-OLED 듀얼 600/1,100Hz · 31.5형 4K 트리플 360/520/680Hz",
+        "1,100Hz는 패널 발표 — 완제품 가격·출시 미정"
+      ],
+      "thread_url": null,
+      "published_at": null,
+      "source_note": "LG 뉴스룸(12.16) · 삼성디스플레이 뉴스룸(12.27) · 삼성 뉴스룸 · 하이센스(12.17) · TCL(12.16)",
+      "status": "preview"
+    },
+    {
+      "id": "rent-dsr-2027",
+      "kind": "부동산 NEWS",
+      "palette": "orange",
+      "badge": "오늘 14:17",
+      "series": "2027 주거·세제 · ① 월세 1,400만 vs DSR",
+      "title": "2027년 1월: 월세 세액공제 1,400만 확정 vs DSR 소득산정 예고",
+      "hook": "확정은 월세 세액공제 한도 1,000→1,400만뿐 · DSR 소득산정 개편은 예고 단계",
+      "bullets": [
+        "확정: 월세 세액공제 한도 1,000→1,400만 원(조특법 12/22 공포, 2027.1.1 시행)",
+        "2027년 지급분부터 17% 최대 238만 원 · 월 약 117만 원까지 공제 대상",
+        "지급일 기준: 2026.12.31 이체 = 2026년 귀속(1,000만) · 2027.01.01 이체 = 2027년 귀속(1,400만)"
+      ],
+      "thread_url": null,
+      "published_at": null,
+      "checklist_id": "rent-dsr-2027",
+      "source_note": "조특법 제95조의2(2027.1.1 시행) · 국세청(12.23) · 금감원 예고 4585 · 금융위 공고 2026-848",
+      "status": "preview"
+    },
+    {
+      "id": "roborock-s10-s9-x60",
+      "kind": "스펙 비교",
+      "palette": "mint",
+      "badge": "오늘 18:13",
+      "series": "버전 비교 · 로보락 S10 vs S9 vs 드리미 X60",
+      "title": "로보락 S10 vs S9 MaxV Ultra vs 드리미 X60 Ultra",
+      "hook": "151만 vs 119만 vs 99만 · 필요한 사람만 S10, 대부분은 S9나 X60",
+      "bullets": [
+        "S10 1,509,900원 · 흡입 36,000Pa · 문턱 8.8cm · 진동 14N · 100℃ 도크",
+        "S9 1,190,000원 · 22,000Pa · 다나와 리뷰 10,669건 · 80℃ 도크",
+        "드리미 X60 화이트 990,000원 · 35,000Pa · 듀얼 회전 230RPM · 15N"
+      ],
+      "thread_url": null,
+      "published_at": null,
+      "source_note": "로보락·드리미 공식 스펙 · 다나와 가격비교(2026.12.28 01시)",
+      "status": "preview"
     }
   ]
 }
