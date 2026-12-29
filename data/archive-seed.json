@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T08:35:00+09:00",
-  "note": "랜딩 '이번 주 비교표·뉴스' 미니 아카이브 시드(최근 7일 최대 6건). status=live 는 게시 완료(thread_url·published_at 필수 → '스레드 7장 보기 →' 링크), preview 는 게시 예정('정리 중' 비활성), planned 는 렌더 제외. 2026-12-29 08:35 회차에 7일 지난 12/27 3편(ios-2731·jeonse-onehouse-2027·mx-master-4-vs-3s)을 삭제하고, 12/29 게시 예정 3편(salefesta-2027·paycheck-2027·macmini-m6-vs-m5pro)을 preview로 맨 앞에 추가해 총 6장(12/29 preview 3 + 12/28 live 3). 12/29 19:15 회차가 실제 thread_url·published_at을 채워 live 전환한다. 7일 지난 항목은 삭제, 당일 발행 카드 3줄 요약을 추가한다.",
+  "updated_at": "2026-12-30T07:26:00+09:00",
+  "note": "랜딩 '이번 주 비교표·뉴스' 미니 아카이브 시드(최근 7일 최대 6건). status=live 는 게시 완료(thread_url·published_at 필수 → '스레드 7장 보기 →' 링크), preview 는 게시 예정('정리 중' 비활성), planned 는 렌더 제외. 2026-12-30 07:26 보충 회차(12/29 19:15 크레딧 소진 누락분): 12/29 게시 완료 2편을 live로 전환(salefesta-2027 Dhg48A9Ejwc 10:23:56 · paycheck-2027 DhhUaEcHyWw 14:23:58). macmini-m6-vs-m5pro는 12/30 18:13 이월로 preview 유지. 총 6장(12/29 live 2 + 12/29 preview 1 + 12/28 live 3). 12/30 18:13 게시 후 macmini를 live 전환한다. 7일 지난 항목은 삭제, 당일 발행 카드 3줄 요약을 추가한다.",
   "field_guide": {
     "id": "카드 고유 slug (앵커·GA4 archive_click id)",
     "kind": "IT NEWS | 부동산 NEWS | 스펙 비교",
@@ -22,7 +22,7 @@
       "id": "salefesta-2027",
       "kind": "IT NEWS",
       "palette": "blue",
-      "badge": "오늘 10:12",
+      "badge": "12/29 10:23",
       "series": "IT NEWS · 2027 삼성 세일 페스타",
       "title": "2027 삼성 세일 페스타: 1/1~2/15 46일 · 23개 품목 · 스마트폰 첫 포함",
       "hook": "가전·TV·냉장고 바꾸려고 기다렸으면 · 2개 이상 사면 최대 700만 원 상당 포인트",
@@ -31,29 +31,29 @@
         "스마트폰은 자급제만(폴드8 울트라·폴드8·플립8·S26 시리즈) · PC·태블릿·정수기·사이니지는 AI 구독 시",
         "최대 700만 원은 할인이 아니라 삼성전자 포인트 · 2개 이상 다품목 조건"
       ],
-      "thread_url": null,
-      "published_at": null,
+      "thread_url": "https://www.threads.com/@concept_ten10/post/Dhg48A9Ejwc",
+      "published_at": "2026-12-29T10:23:56+09:00",
       "source_note": "삼성전자 뉴스룸 보도자료(2026.12.28)",
-      "status": "preview"
+      "status": "live"
     },
     {
       "id": "paycheck-2027",
       "kind": "부동산 NEWS",
       "palette": "orange",
-      "badge": "오늘 14:17",
+      "badge": "12/29 14:23",
       "series": "2027 주거·세제 · ② 1월 월급·청구서 숫자 5개",
       "title": "2027.1.1 확정, 1월 월급·청구서 숫자 5개",
       "hook": "최저임금 10,700원 · 국민연금 10% · 장기요양 13.90% · 청년 월세 17%",
       "bullets": [
         "최저임금 10,700원(월 2,236,300) · 국민연금 10%(직장인 5%) · 장기요양 13.90% · 건강보험 7.19% 동결",
         "기준중위소득 6.7%↑ 4인 6,929,885원 · 아동수당 10세 미만 · 월세 17%·한도 1,400만(법률 제22152호)",
-        "미정 4개: 지방 스트레스 DSR(예고) · 스트레스 금리(미발표) · 청년 시행령(미공포) · 12/29 본회의 지방세 4법"
+        "12/29 본회의: 지방세특례제한법 통과(231/231 · 생애최초 취득세 200→300만·오피스텔, 전기차 2027년 90만·2028~29년 70만) vs 지방세법(재산세 특례)·지방세기본법 등 5건 필리버스터 미처리 · 12/31 공포 전 시행 미확정(DSR·금리·청년 시행령 미정)"
       ],
-      "thread_url": null,
-      "published_at": null,
+      "thread_url": "https://www.threads.com/@concept_ten10/post/DhhUaEcHyWw",
+      "published_at": "2026-12-29T14:23:58+09:00",
       "checklist_id": "jan2027-paycheck",
       "source_note": "고용노동부 고시 제2026-60호 · 국민연금법 부칙 · 조특법 제95조의2(법률 제22152호)",
-      "status": "preview"
+      "status": "live"
     },
     {
       "id": "macmini-m6-vs-m5pro",
