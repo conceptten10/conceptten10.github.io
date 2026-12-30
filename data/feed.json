@@ -7,12 +7,12 @@
   "threadsHandle": "@concept_ten10",
   "language": "ko",
   "timezone": "Asia/Seoul",
-  "generatedAt": "2026-12-30T07:26:05+09:00",
-  "lastUpdated": "2026-12-30",
+  "generatedAt": "2026-12-31T06:59:03+09:00",
+  "lastUpdated": "2026-12-31",
   "updateSchedule": "수시 갱신 (카드뉴스·특가 확인 회차마다)",
   "counts": {
     "trials": 1,
-    "events": 3,
+    "events": 2,
     "deals": 65,
     "realEstate": 23,
     "archive": 6
@@ -1368,6 +1368,36 @@
       "description": "최근 7일 IT 뉴스·부동산 뉴스·스펙 비교 카드뉴스 7장을 3줄로 요약한 미니 아카이브. 원문 스레드 링크 포함(게시 전 항목은 status=preview·url=null).",
       "items": [
         {
+          "id": "nothing-phone-4c",
+          "kind": "IT NEWS",
+          "title": "Nothing Phone (4c): ₹23,999(약 34만 원) · 3.5mm 잭 복귀",
+          "hook": "4GB+128GB 단일 · 6.67\" 120Hz LCD · Dimensity 6300 · 5,200mAh·18W · 2027.1.8 인도 판매",
+          "bullets": [
+            "가격 ₹23,999(약 34만 원) · 4GB+128GB 단일 · 은행 할인 ₹2,000 시 ₹21,999",
+            "6.67\" 120Hz HD+ LCD · Dimensity 6300 · 5,200mAh·18W · 50MP+5MP/전면 8MP · IP52",
+            "3.5mm 잭·microSD 2TB · Nothing OS 4.1c(Android 16) · 1/8 인도 판매·국내 출시 미정"
+          ],
+          "url": "https://www.threads.com/@concept_ten10/post/DhjemHHnzkT",
+          "publishedAt": "2026-12-30T10:31:39+09:00",
+          "status": "live",
+          "sourceNote": "Nothing India 공식 제품 페이지(2026.12.28 발표)"
+        },
+        {
+          "id": "sunset-laws-8",
+          "kind": "부동산 NEWS",
+          "title": "12/29 국회 일몰법 8건: 3건 통과 · 5건 필리버스터",
+          "hook": "생애최초 취득세 300만·전기차 90만 통과, 재산세 특례 3년 연장은 미처리 · 공포 전 시행 미확정",
+          "bullets": [
+            "지방세특례제한법 통과(231/231): 40세 미만 생애최초 취득세 200→300만(오피스텔 포함) · 전기차 2027년 90만·2028~29년 70만",
+            "지방세법(재산세 특례 3년 연장)·지방세기본법 등 5건은 필리버스터 미처리 · 청년고용촉진·예금자보호 통과",
+            "통과 3법도 12/31 이송·공포 전엔 효력 미확정 · 지방 스트레스 DSR(금융위 848호 예고)·청년 월세 시행령·2027 상반기 스트레스 금리 미확정"
+          ],
+          "url": "https://www.threads.com/@concept_ten10/post/Dhj6e5zFizO",
+          "publishedAt": "2026-12-30T14:36:00+09:00",
+          "status": "live",
+          "sourceNote": "국회 본회의 결과(12.29) · 금융위 공고 제2026-848호(예고) · 국세청"
+        },
+        {
           "id": "salefesta-2027",
           "kind": "IT NEWS",
           "title": "2027 삼성 세일 페스타: 1/1~2/15 46일 · 23개 품목 · 스마트폰 첫 포함",
@@ -1413,36 +1443,6 @@
           "sourceNote": "Apple 공식 스펙(2026.12.29) · 다나와 가격비교(2026.12.29)"
         },
         {
-          "id": "ces-2027",
-          "kind": "IT NEWS",
-          "title": "CES 2027 개막 D-9: LG 116형 마이크로 RGB · 삼성D 1,100Hz QD-OLED",
-          "hook": "개막 전에 뭐가 나오는지 시간순으로 정리 · 1/5 삼성 더 퍼스트 룩 · 1/6 LG 월드 프리미어",
-          "bullets": [
-            "LG 116형 4색 마이크로 RGB AI(MRGB99) · LED 33%↓ · BT.2020 130%(면적비)",
-            "삼성디스플레이 27형 QD-OLED 듀얼 600/1,100Hz · 31.5형 4K 트리플 360/520/680Hz",
-            "1,100Hz는 패널 발표 — 완제품 가격·출시 미정"
-          ],
-          "url": "https://www.threads.com/@concept_ten10/post/DheZH6vloFb",
-          "publishedAt": "2026-12-28T11:07:27+09:00",
-          "status": "live",
-          "sourceNote": "LG 뉴스룸(12.16) · 삼성디스플레이 뉴스룸(12.27) · 삼성 뉴스룸 · 하이센스(12.17) · TCL(12.16)"
-        },
-        {
-          "id": "rent-dsr-2027",
-          "kind": "부동산 NEWS",
-          "title": "2027년 1월: 월세 세액공제 1,400만 확정 vs DSR 소득산정 예고",
-          "hook": "확정은 월세 세액공제 한도 1,000→1,400만뿐 · DSR 소득산정 개편은 예고 단계",
-          "bullets": [
-            "확정: 월세 세액공제 한도 1,000→1,400만 원(조특법 12/22 공포, 2027.1.1 시행)",
-            "2027년 지급분부터 17% 최대 238만 원 · 월 약 117만 원까지 공제 대상",
-            "지급일 기준: 2026.12.31 이체 = 2026년 귀속(1,000만) · 2027.01.01 이체 = 2027년 귀속(1,400만)"
-          ],
-          "url": "https://www.threads.com/@concept_ten10/post/DhewRdPnzfr",
-          "publishedAt": "2026-12-28T14:29:44+09:00",
-          "status": "live",
-          "sourceNote": "조특법 제95조의2(2027.1.1 시행) · 국세청(12.23) · 금감원 예고 4585 · 금융위 공고 2026-848"
-        },
-        {
           "id": "roborock-s10-s9-x60",
           "kind": "스펙 비교",
           "title": "로보락 S10 MaxV Ultra vs S9 MaxV Ultra vs 드리미 X60 Ultra",
@@ -1465,7 +1465,7 @@
       "url": "https://conceptten10.github.io/#trials",
       "count": 1,
       "description": "11번가·SSG닷컴·롯데ON·무신사·퀘이사존 무료 체험단. 모집 인원·현재 경쟁률·마감일·리뷰/반납 조건 포함.",
-      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-30 07:26 확인 기준",
+      "checkNote": "플랫폼별로 모았습니다 · 선정되면 0원 무료 · 블로그·인스타 리뷰 없이 참여 · 2026-12-31 06:57 확인 기준",
       "items": [
         {
           "title": "[케라스타즈] 크로놀로지스트 헤어오일 75ml",
@@ -1476,10 +1476,10 @@
           "badges": [
             "롯데ON",
             "0원 무료",
-            "D-9",
+            "D-8",
             "4명 모집"
           ],
-          "deadline": "D-9",
+          "deadline": "D-8",
           "recruitment": "4명 모집",
           "provided": "헤어오일 75ml (정가 106,000원) · 12/16~01/08 · 발표 12/21",
           "applicants": 266,
@@ -1497,28 +1497,9 @@
       "id": "events",
       "name": "무료 경품",
       "url": "https://conceptten10.github.io/#events",
-      "count": 3,
+      "count": 2,
       "description": "공공기관·지자체·기업의 0원 응모 경품 이벤트. 경품·응모 기간·발표일·참여 방법 포함.",
       "items": [
-        {
-          "title": "정부24 '이렇게 바뀌면 좋겠어요' 개선의견 이벤트",
-          "category": "공공·지자체",
-          "categoryId": "govev",
-          "url": "https://blog.naver.com/korea_gov/224511579543",
-          "free": true,
-          "badges": [
-            "경품 이벤트",
-            "0원 응모",
-            "D-DAY",
-            "400명"
-          ],
-          "deadline": "D-DAY",
-          "winnerCount": "400명",
-          "prize": "네이버페이 1만원권 400명 (1인 1회 당첨)",
-          "schedule": "응모 12/11~12/30 · 발표 2027-01 3주차 (개별 안내)",
-          "conditions": "정부24 로그인 후 설문(온동네돌봄·모바일신분증·AI국민비서·서비스 개선 제안 중 선택) 3~5분 · 모든 문항 같은 답·주관식 공백은 불성실 응답으로 제외",
-          "featured": true
-        },
         {
           "title": "〈국가정상화 프로젝트〉 캠페인 설문 이벤트",
           "category": "공공·지자체",
@@ -1528,15 +1509,15 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-1",
+            "D-DAY",
             "200명"
           ],
-          "deadline": "D-1",
+          "deadline": "D-DAY",
           "winnerCount": "200명",
           "prize": "장보기 상품권 1만원 5명 · 문화상품권 5천원 20명 · 편의점 2천원 175명",
           "schedule": "응모 12/7~12/31 · 발표 2027-01-08 (개별 안내)",
           "conditions": "캠페인 영상 3편 본 뒤 설문 약 5분 · 1인 1회",
-          "featured": false
+          "featured": true
         },
         {
           "title": "비짓부산 '올 겨울, 나에게 필요한 부산처방은?'",
@@ -1547,10 +1528,10 @@
           "badges": [
             "경품 이벤트",
             "0원 응모",
-            "D-5",
+            "D-4",
             "150명"
           ],
-          "deadline": "D-5",
+          "deadline": "D-4",
           "winnerCount": "150명",
           "prize": "부산 온기 꾸러미 (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 괄사)",
           "schedule": "응모 12/2~2027-01-04 · 발표 2027-01-07",
