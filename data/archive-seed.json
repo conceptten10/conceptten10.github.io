@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:30:00+09:00",
-  "note": "랜딩 '이번 주 비교표·뉴스' 미니 아카이브 시드(최근 7일 최대 6건). 2026-12-31 19:30 저녁 회차: 12/31 게시 카드뉴스 4편을 live로 반영 — Mac mini M6 vs M5 Pro(Dhl5gjUEo3o 09:05) live 전환 · 12/31 일몰법 속보+1/1 돈·부동산(DhmCJoXn_M5 10:20, checklist jan2027-paycheck) · 고향사랑기부제 여수시 10만 원(DhmVuQHFtNA 13:12, 오늘 23:30 마감, checklist homelove-2026) · LG 2027 그램 프로(Dhm5kJall_b 18:24). 최대 6건 유지 위해 오래된 12/28 roborock·12/29 salefesta-2027·paycheck-2027 삭제. 12/31 23:30 마감 후 yeosu-gohyang-2026은 다음 회차에서 삭제. status=live 는 게시 완료(thread_url·published_at 필수 → '스레드 7장 보기 →' 링크), preview 는 게시 예정('정리 중' 비활성), planned 는 렌더 제외.",
+  "updated_at": "2027-01-01T08:10:00+09:00",
+  "note": "랜딩 '이번 주 비교표·뉴스' 미니 아카이브 시드(최근 7일 최대 6건). 2027-01-01 08:10 오전 회차: 1/1 게시 큐 3편을 preview로 맨 앞에 반영 — 삼성 2027 사운드바 HW-Q1000J(블루, 오늘 10:12) · 일몰법 5건 공포·2027.1.1 시행 확정(오렌지, 오늘 14:17, checklist jan2027-paycheck) · 갤럭시 워치 3종 비교(다크+민트, 오늘 18:13). 12/31 23:30 마감한 yeosu-gohyang-2026과 오래된 12/30 2편(sunset-laws-8·nothing-phone-4c)은 삭제해 6편 유지(1/1 preview 3 + 12/31 live 3). status=live 는 게시 완료(thread_url·published_at 필수 → '스레드 7장 보기 →' 링크), preview 는 게시 예정('정리 중' 비활성, badge '오늘 HH:MM' → statbar 오늘 카드뉴스 칩 카운트), planned 는 렌더 제외.",
   "field_guide": {
     "id": "카드 고유 slug (앵커·GA4 archive_click id)",
     "kind": "IT NEWS | 부동산 NEWS | 스펙 비교",
@@ -19,6 +19,61 @@
   },
   "items": [
     {
+      "id": "hw-q1000j-2027",
+      "kind": "IT NEWS",
+      "palette": "blue",
+      "badge": "오늘 10:12",
+      "series": "IT NEWS · 삼성 2027 사운드바 HW-Q1000J",
+      "title": "삼성 2027 사운드바 HW-Q1000J: 13.2.4채널 + 하단 채널 3층 서라운드",
+      "hook": "듀얼 8인치 서브우퍼 · 모듈러 오디오 타사 TV 확장 · 가격·국내 출시일 미공개",
+      "bullets": [
+        "채널 11.1.4 → 13.2.4 · 하단 채널 신설 '3층 서라운드'(2.6인치) · 2027년 상반기 출시",
+        "듀얼 8인치 서브우퍼 1→2대 · 모듈러 오디오 시스템으로 타사 TV까지 확장",
+        "AI 다이내믹 베이스 컨트롤은 Q990F부터 탑재(Q1000J '최초' 아님) · 가격·국내 출시일·총 드라이버 수 미공개"
+      ],
+      "thread_url": null,
+      "published_at": null,
+      "source_note": "삼성전자 뉴스룸(2026.12.31 보도자료) · 2027.01.01 00:55 기준",
+      "status": "preview"
+    },
+    {
+      "id": "sunset-5-passed-2027",
+      "kind": "부동산 NEWS",
+      "palette": "orange",
+      "badge": "오늘 14:17",
+      "series": "부동산·돈 NEWS · 일몰법 5건 공포",
+      "title": "일몰법 5건 통과·공포 → 2027.1.1 시행 확정 · 3건 폐기",
+      "hook": "12/31 21:00 제57회 임시국무회의 공포 · 1세대 1주택 재산세 특례 3년 연장 · 생애최초 취득세 300만",
+      "bullets": [
+        "통과 5건: 1세대 1주택 재산세 특례 3년 연장(2029년 말까지) · 생애최초 취득세 200→300만(오피스텔 포함) · 전기차 90만 · 청년고용촉진 · 예금자보호 · 지방주거복지세 신설",
+        "폐기 3건: 지자체 기금관리기본법 · 세종시특별법 · 지방교육재정교부금법 → 1월 재발의",
+        "고향사랑기부제 2027 권역 차등 시행 확정(행안부 고시 제2026-66호 229곳 · 3권역 10~20만 55% · 4권역 20만 초과 27.5%) · 미확정 3종(금융위 848호·상반기 스트레스 금리·청년 월세 시행령)은 별도"
+      ],
+      "thread_url": null,
+      "published_at": null,
+      "checklist_id": "jan2027-paycheck",
+      "source_note": "제57회 임시국무회의(2026.12.31 21:00) · 행안부 고시 제2026-66호 · 2027.01.01 00:15 기준",
+      "status": "preview"
+    },
+    {
+      "id": "galaxy-watch-3way-2027",
+      "kind": "스펙 비교",
+      "palette": "mint",
+      "badge": "오늘 18:13",
+      "series": "버전 비교 · 갤럭시 워치 울트라2 vs 워치8 클래식 vs 워치9",
+      "title": "갤럭시 워치 울트라2 vs 워치8 클래식 vs 워치9: 885,320 · 394,790 · 419,000원",
+      "hook": "울트라2 885,320 vs 워치8 클래식 394,790 vs 워치9 40mm 419,000 · 11번가 워치8 클래식 자급제 386,100원",
+      "bullets": [
+        "울트라2 885,320원 · 워치8 클래식 394,790원 · 워치9 40mm 419,000원 (12/31 가격 변동 0)",
+        "11번가 워치8 클래식 자급제 386,100원 — 게시 직전 재확인 후 반영",
+        "가격은 12/31 확인값 기준 · 게시 직전 재확인 예정 · 전작 대비 변화량(Δ·%)은 카드뉴스에서 한 줄 비교"
+      ],
+      "thread_url": null,
+      "published_at": null,
+      "source_note": "다나와·11번가 가격 확인(2026.12.31) · 2027.01.01 기준",
+      "status": "preview"
+    },
+    {
       "id": "grampro-2027",
       "kind": "IT NEWS",
       "palette": "blue",
@@ -34,25 +89,6 @@
       "thread_url": "https://www.threads.com/@concept_ten10/post/Dhm5kJall_b",
       "published_at": "2026-12-31T18:24:51+09:00",
       "source_note": "LG전자 뉴스룸(2026.12.29) · 2026.12.31 18:24 기준",
-      "status": "live"
-    },
-    {
-      "id": "yeosu-gohyang-2026",
-      "kind": "부동산 NEWS",
-      "palette": "orange",
-      "badge": "오늘 23:30 마감",
-      "series": "부동산·돈 NEWS · 고향사랑기부제 여수시 10만 원",
-      "title": "고향사랑기부제 여수시 10만 원: 세액공제 10만 + 답례품 3만 + 쿠폰 최대 2만",
-      "hook": "오늘 23:30 마감(결제 완료 기준) · 12:55 기준 67% 남음 · 여수시 거주자는 기부 불가",
-      "bullets": [
-        "10만 원 기부 → 세액공제 10만 원(100%) + 여수시 증량 답례품 3만 P + 네이버페이 쿠폰 최대 2만 원",
-        "쿠폰 2만 원은 선착순 1만 원(4,000명) + 추가 추첨 1만 원(참여 인원 25%·최대 1,000명) · 지급 2027-01-07 이후",
-        "오늘 23:30 고향사랑e음 온라인 결제 완료 기준 · 카드 결제 가능(카드 실적 제외) · 여수시·전남광주통합특별시 거주자는 기부 불가"
-      ],
-      "thread_url": "https://www.threads.com/@concept_ten10/post/DhmVuQHFtNA",
-      "published_at": "2026-12-31T13:12:00+09:00",
-      "checklist_id": "homelove-2026",
-      "source_note": "행정안전부 고향사랑e음 여수시 이벤트(2026.12.31 13:05 확인)",
       "status": "live"
     },
     {
@@ -90,43 +126,6 @@
       "thread_url": "https://www.threads.com/@concept_ten10/post/Dhl5gjUEo3o",
       "published_at": "2026-12-31T09:05:00+09:00",
       "source_note": "Apple 공식 스펙(2026.12.29) · 다나와 가격비교(2026.12.29)",
-      "status": "live"
-    },
-    {
-      "id": "sunset-laws-8",
-      "kind": "부동산 NEWS",
-      "palette": "orange",
-      "badge": "12/30 14:36",
-      "series": "부동산·돈 NEWS · 12/29 국회 일몰법 8건",
-      "title": "12/29 국회 일몰법 8건: 3건 통과 · 5건 필리버스터",
-      "hook": "생애최초 취득세 300만·전기차 90만 통과, 재산세 특례 3년 연장은 미처리 · 공포 전 시행 미확정",
-      "bullets": [
-        "지방세특례제한법 통과(231/231): 40세 미만 생애최초 취득세 200→300만(오피스텔 포함) · 전기차 2027년 90만·2028~29년 70만",
-        "지방세법(재산세 특례 3년 연장)·지방세기본법 등 5건은 필리버스터 미처리 · 청년고용촉진·예금자보호 통과",
-        "통과 3법도 12/31 이송·공포 전엔 효력 미확정 · 지방 스트레스 DSR(금융위 848호 예고)·청년 월세 시행령·2027 상반기 스트레스 금리 미확정"
-      ],
-      "thread_url": "https://www.threads.com/@concept_ten10/post/Dhj6e5zFizO",
-      "published_at": "2026-12-30T14:36:00+09:00",
-      "checklist_id": "jan2027-paycheck",
-      "source_note": "국회 본회의 결과(12.29) · 금융위 공고 제2026-848호(예고) · 국세청",
-      "status": "live"
-    },
-    {
-      "id": "nothing-phone-4c",
-      "kind": "IT NEWS",
-      "palette": "blue",
-      "badge": "12/30 10:31",
-      "series": "IT NEWS · Nothing Phone (4c) 인도 발표",
-      "title": "Nothing Phone (4c): ₹23,999(약 34만 원) · 3.5mm 잭 복귀",
-      "hook": "4GB+128GB 단일 · 6.67\" 120Hz LCD · Dimensity 6300 · 5,200mAh·18W · 2027.1.8 인도 판매",
-      "bullets": [
-        "가격 ₹23,999(약 34만 원) · 4GB+128GB 단일 · 은행 할인 ₹2,000 시 ₹21,999",
-        "6.67\" 120Hz HD+ LCD · Dimensity 6300 · 5,200mAh·18W · 50MP+5MP/전면 8MP · IP52",
-        "3.5mm 잭·microSD 2TB · Nothing OS 4.1c(Android 16) · 1/8 인도 판매·국내 출시 미정"
-      ],
-      "thread_url": "https://www.threads.com/@concept_ten10/post/DhjemHHnzkT",
-      "published_at": "2026-12-30T10:31:39+09:00",
-      "source_note": "Nothing India 공식 제품 페이지(2026.12.28 발표)",
       "status": "live"
     }
   ]
