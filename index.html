@@ -770,6 +770,38 @@
   .ctabar .cta-t{flex:1 1 auto;min-width:0;font-size:13px;font-weight:800;letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .ctabar .cta-p{flex:0 0 auto;font-size:14px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
   .ctabar .cta-go{flex:0 0 auto;font-size:12px;font-weight:800;background:rgba(255,255,255,.2);border-radius:8px;padding:5px 8px;white-space:nowrap}
+  /* ===== 2027-01-02 모바일 첫 화면 퍼널: 히어로 압축 · 아카이브 기본 접기 · 신선도 배지 ===== */
+  .badge.chk.stale{background:#fff5e6;color:#b4690e}
+  .badge.chk.stale::before{content:"⏱";font-size:9px;margin-right:2px}
+  .ar-toggle{display:none}
+  @media (max-width:640px){
+    .hero{padding:10px 0 6px}
+    .hero .pill{font-size:10.5px;padding:4px 9px;gap:5px}
+    .hero h1{margin:7px 0 3px;font-size:20px;line-height:1.22}
+    .hero p{font-size:11.5px;line-height:1.42;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .hero-links{margin-top:7px;gap:8px}
+    .hero-links .acct{padding:6px 10px;font-size:12px;border-radius:9px}
+    .hero-links .stamp{font-size:10.5px}
+    .hero .statbar{margin-top:9px;padding:8px 10px 7px;border-radius:14px}
+    .hero .sb-row{gap:4px}
+    .hero .sb-chip{padding:4px 7px;font-size:10.5px;border-radius:8px;gap:3px}
+    .hero .sb-chip b{font-size:12px}
+    .hero .sb-sub{margin-top:6px;gap:5px 6px;font-size:10px}
+    .hero .sb-sub .sep{height:8px}
+
+    /* 아카이브: 기본 접기(요약 1줄 + 토글) — 카드는 JS가 그대로 렌더, 열면 가로 스크롤 */
+    .ar-sec{scroll-margin-top:calc(var(--mtab-h,52px) + 8px);margin-top:12px;margin-bottom:2px}
+    .ar-sec .ar-head{margin-bottom:0}
+    .ar-sec .ar-head h3{font-size:14px}
+    .ar-sec:not(.ar-open) .sec-note{display:none}
+    .ar-sec:not(.ar-open) .ar-row{display:none}
+    .ar-toggle{display:flex;align-items:center;gap:8px;width:100%;margin:6px 0 0;padding:9px 11px;font-family:inherit;cursor:pointer;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+    .ar-toggle .ar-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px}
+    .ar-toggle .ar-tx b{font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .ar-toggle .ar-tx small{font-size:10.5px;color:var(--muted);letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .ar-toggle .ar-caret{flex:0 0 auto;font-size:12px;color:var(--sub);transition:transform .15s ease}
+    .ar-sec.ar-open .ar-toggle .ar-caret{transform:rotate(180deg)}
+  }
 </style>
 
 <!-- Google Analytics 4 (GA4) -->
@@ -790,7 +822,7 @@
   })(window, document, "clarity", "script", "ztpg7kpbrz");
 </script>
 </head>
-<body data-stamp="2027-01-01 19:30">
+<body data-stamp="2027-01-02 08:45">
 <div class="wrap">
 
   <header class="hero">
@@ -802,7 +834,7 @@
         <svg viewBox="0 0 192 192" aria-hidden="true"><path fill="#fff" d="M141.5 90.4c-.6-.3-1.2-.6-1.8-.9-1.1-20.1-12.1-31.6-30.5-31.7h-.3c-11 0-20.2 4.7-25.9 13.3l10.2 7c4.2-6.4 10.8-7.8 15.7-7.8h.2c6 .1 10.5 1.8 13.4 5.2 2.2 2.5 3.6 5.9 4.3 10.3-4.5-.8-9.3-.9-14.5-.6-14.6.8-24 9.3-23.4 21 .3 5.9 3.3 11 8.3 14.4 4.3 2.8 9.7 4.2 15.4 3.8 7.5-.5 13.4-3.3 17.5-8.2 3.1-3.8 5.1-8.6 6-14.5 3.6 2.2 6.3 5.1 7.8 8.6 2.5 6 2.7 15.9-5.3 23.9-7 7-15.4 10-28.1 10.1-14.1-.1-24.8-4.6-31.8-13.4-6.6-8.3-10-20.2-10.2-35.4.2-15.2 3.6-27.1 10.3-35.4 7-8.8 17.7-13.3 31.8-13.4 14.2.1 25.1 4.7 32.2 13.5 3.5 4.3 6.1 9.8 7.9 16.2l12.1-3.2c-2.2-8.5-5.7-15.9-10.4-22-9.2-11.3-23.3-17.1-40.7-17.2h-.2c-17.4.1-31.3 6-40.2 17.4-7.9 10.1-12 24.2-12.2 41.8v.3c.2 17.6 4.3 31.6 12.2 41.7 8.9 11.4 22.8 17.3 40.2 17.4h.2c15.5-.1 26.9-4.3 36.4-13.2 11.6-11.6 11.2-26.1 7.4-35-2.7-6.3-7.8-11.5-14.7-14.9zM88.9 108c-.2-4.2 1.9-8.5 8.5-8.9h.6c3.3 0 6.4.6 9.2 1.8-1 11.9-6.3 18.1-14.3 18.6-1.3.1-2.5 0-3.6-.3-1.7-.5-2.9-1.4-3.6-3-.5-1.4-.9-3.1-.8-5.2z"/></svg>
         @concept_ten10
       </a>
-      <span class="stamp">최종 업데이트 2027-01-01</span>
+      <span class="stamp">최종 업데이트 2027-01-02</span>
     </div>
 
     <!-- 집계 바: 숫자는 스크립트가 카드 목록에서 다시 계산한다 (정기 갱신 뒤에도 자동 반영) -->
@@ -811,7 +843,7 @@
         <button type="button" class="sb-chip nav" data-goto="deals">🔥 IT·가전 특가 <b id="sbDeals">65</b></button>
         <button type="button" class="sb-chip nav" data-goto="trials">🎁 0원 체험단 <b id="sbTrials">1</b></button>
         <button type="button" class="sb-chip nav" data-goto="events">🎯 무료 경품 <b id="sbEvents">1</b></button>
-        <button type="button" class="sb-chip nav" data-goto="realestate">🏠 부동산 <b id="sbReal">22</b></button>
+        <button type="button" class="sb-chip nav" data-goto="realestate">🏠 부동산 <b id="sbReal">28</b></button>
         <button type="button" class="sb-chip nav" data-goto="checklist">📌 돈 체크표 <b id="sbCheck">9</b></button>
         <button type="button" class="sb-chip nav hot" id="sbDdayChip" data-goto="trials">오늘 마감 <b id="sbDday">0</b></button>
         <button type="button" class="sb-chip nav cknew" id="sbCkNew" data-goto="checklist" data-ckjump="" hidden>🆕 <span id="sbCkName">체크표</span> <b id="sbCkWhen"></b></button>
@@ -820,7 +852,7 @@
       <div class="sb-sub">
         <span>경쟁률 최저 <b id="sbMin">20</b>대 1 · 평균 <b id="sbAvg">44</b>대 1</span>
         <span class="sep"></span>
-        <span>기준 <b id="sbStamp">2027-01-01 19:30</b></span>
+        <span>기준 <b id="sbStamp">2027-01-02 08:45</b></span>
         <span class="sep"></span>
         <span>자정까지 <b id="sbLeft">--:--:--</b></span>
       </div>
@@ -859,7 +891,7 @@
         <span class="em">🎯</span><span class="lb f">무료 경품</span><span class="lb s">경품</span><span class="n" data-tabn="events">1</span>
       </button>
       <button class="mtab" type="button" role="tab" id="mtab-realestate" aria-controls="realestate" aria-selected="false" data-main="realestate">
-        <span class="em">🏠</span><span class="lb f">부동산</span><span class="lb s">부동산</span><span class="n" data-tabn="realestate">22</span>
+        <span class="em">🏠</span><span class="lb f">부동산</span><span class="lb s">부동산</span><span class="n" data-tabn="realestate">28</span>
       </button>
       <button class="mtab" type="button" role="tab" id="mtab-checklist" aria-controls="checklist" aria-selected="false" data-main="checklist">
         <span class="em">📌</span><span class="lb f">돈 체크표</span><span class="lb s">체크표</span><span class="n" data-tabn="checklist">9</span>
@@ -884,7 +916,7 @@
         <h2>오늘의 알짜 무료 체험단</h2>
         <span class="count">1건</span>
       </div>
-      <p class="sec-note">플랫폼별로 모았습니다 · 선정되면 <b>0원 무료</b> · 블로그·인스타 리뷰 없이 참여 · 2027-01-01 19:30 확인 기준</p>
+      <p class="sec-note">플랫폼별로 모았습니다 · 선정되면 <b>0원 무료</b> · 블로그·인스타 리뷰 없이 참여 · 2027-01-02 08:45 확인 기준</p>
 
       <div class="tabs" role="tablist" aria-label="체험단 플랫폼">
         <button class="tab on" data-filter="all" type="button">전체<span class="n">1</span></button>
@@ -914,7 +946,7 @@
               <div class="badges">
                 <span class="badge plotte">롯데ON</span>
                 <span class="badge free">0원 무료</span>
-                <span class="badge dday">D-7</span>
+                <span class="badge dday">D-6</span>
                 <span class="badge count">4명 모집</span>
               </div>
               <div class="meta">제공 <b>헤어오일 75ml</b> (정가 106,000원) · 12/16~01/08 · 발표 12/21</div>
@@ -942,7 +974,7 @@
         <h2>지금 응모되는 무료 경품 이벤트</h2>
         <span class="count">1건</span>
       </div>
-      <p class="sec-note">가입 없이 <b>0원</b> 응모 · 응모 링크는 주최 기관 페이지만 · 2027-01-01 19:30 확인</p>
+      <p class="sec-note">가입 없이 <b>0원</b> 응모 · 응모 링크는 주최 기관 페이지만 · 2027-01-02 08:45 확인</p>
 
       <div class="tabs" role="tablist" aria-label="이벤트 분류">
         <button class="tab on" data-filter="all" type="button">전체<span class="n">1</span></button>
@@ -973,7 +1005,7 @@
               <div class="badges">
                 <span class="badge evt">경품 이벤트</span>
                 <span class="badge free">0원 응모</span>
-                <span class="badge dday">D-3</span>
+                <span class="badge dday">D-2</span>
                 <span class="badge count">150명</span>
               </div>
               <div class="meta">경품 <b>부산 온기 꾸러미</b> (부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 괄사)</div>
@@ -999,12 +1031,16 @@
         <h2>🔥 IT·가전·데스크 역대가 특가</h2>
         <span class="count" id="cpCount">65건</span>
       </div>
-      <p class="sec-note">IT·가전·고단가순 기본 정렬 · 특가 <b>65건</b>(쿠팡 52건 + 공식몰·비주류 13건) · 공식몰·비주류 13건은 카드별 <b>확인 시각</b> 표시 · 쿠팡 52건 가격은 2026-12-13~15 조사분(쿠팡 재확인 차단) · 결제 직전 금액을 꼭 다시 확인하세요</p>
+      <p class="sec-note">IT·가전·고단가순 기본 정렬 · 특가 <b>65건</b>(쿠팡 52건 + 공식몰·비주류 13건) · 공식몰·비주류 13건은 카드별 <b>확인 시각</b> 표시 · 쿠팡 52건은 <b>2026-12-13~15 조사 가격</b>(이후 재확인 차단, 최신 가격과 다를 수 있음) · 결제 직전 금액을 꼭 다시 확인하세요</p>
 
       <!-- ============ 미니 아카이브: 이번 주 비교표·뉴스 (data/archive-seed.json) ============ -->
       <section id="archive" class="ar-sec" aria-label="이번 주 비교표·뉴스">
         <div class="ar-head"><h3>🗂 이번 주 비교표·뉴스</h3><span class="count" id="arCount">6편</span></div>
         <p class="sec-note">스레드에 올린 카드뉴스·비교 리뷰 7장을 3줄로 요약 · 옆으로 넘겨 보세요</p>
+        <button type="button" class="ar-toggle" id="arToggle" aria-expanded="false" aria-controls="arRow">
+          <span class="ar-tx"><b id="arToggleT">오늘 카드뉴스 보기</b><small id="arToggleS"></small></span>
+          <span class="ar-caret" aria-hidden="true">▾</span>
+        </button>
         <div class="ar-row" id="arRow"></div>
       </section>
 
@@ -1038,6 +1074,13 @@
             <button class="tab" data-filter="baby" type="button">육아·기타<span class="n">3</span></button>
           </div>
         </div>
+        <div class="frow">
+          <span class="flabel">가격</span>
+          <div class="tabs wrap" role="tablist" aria-label="가격대" data-filtergroup="price">
+            <button class="tab on" data-filter="all" type="button">전체</button>
+            <button class="tab" data-filter="price50" type="button" aria-label="5만 원 이상 특가만 보기">5만 원+<span class="n">13</span></button>
+          </div>
+        </div>
       </div>
       </div>
 
@@ -1062,6 +1105,7 @@
               <p class="hook">4L 대용량 무드등 가습기 · 26,900원 (86%↓)</p>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">86%</span><span class="price">26,900원</span><span class="was">198,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1072,6 +1116,7 @@
               <p class="hook">500ml 무선 듀얼미스트 · 18,800원</p>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">84%</span><span class="price">18,800원</span><span class="was">119,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1082,6 +1127,7 @@
               <p class="hook">30,000mAh + 케이블 4개 · 24,900원</p>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge free">무료배송</span></div>
               <div class="price-row"><span class="discount">84%</span><span class="price">24,900원</span><span class="was">159,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1092,6 +1138,7 @@
               <p class="hook">ENC 노이즈캔슬링 · 15,900원 (82%↓)</p>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">82%</span><span class="price">15,900원</span><span class="was">91,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1102,6 +1149,7 @@
               <p class="hook">30,000mAh PD 22.5W · 20,900원</p>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">82%</span><span class="price">20,900원</span><span class="was">119,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1112,6 +1160,7 @@
               <p class="hook">사운드바 82%↓ · 17,600원 (정가 99,800원)</p>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">82%</span><span class="price">17,600원</span><span class="was">99,800원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1122,6 +1171,7 @@
               <p class="hook">150개입 7,400원 · 한 알에 49원꼴</p>
               <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">81%</span><span class="price">7,400원</span><span class="was">40,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1132,6 +1182,7 @@
               <p class="hook">필립스 ENC 이어폰 · 19,800원 (80%↓)</p>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">80%</span><span class="price">19,800원</span><span class="was">99,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1142,6 +1193,7 @@
               <p class="hook">200ml 24개 7,900원 · 개당 329원꼴</p>
               <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">78%</span><span class="price">7,900원</span><span class="was">36,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1151,6 +1203,7 @@
               <h3 class="title">제이엠솔루션 마스크팩 4종 세트(골든캐비어·버드네스트·핑크스네일·젤리피쉬), 40개입</h3>
               <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">75%</span><span class="price">19,710원</span><span class="was">80,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1160,6 +1213,7 @@
               <h3 class="title">스피디 슬림 듀얼 10000 보조배터리 + C타입 케이블, BND-2PCPPB100A, 블랙</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">74%</span><span class="price">8,420원</span><span class="was">33,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1169,6 +1223,7 @@
               <h3 class="title">코코도르 시그니처 디퓨저, 블랙체리, 200ml, 4개</h3>
               <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">74%</span><span class="price">18,230원</span><span class="was">72,800원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1178,6 +1233,7 @@
               <h3 class="title">삼성전자 0.3m 케이블 포함 C타입 PD PPS 유선 3포트 초고속 충전 보조배터리 45W, EB-P4520XUEGKR</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">73%</span><span class="price">41,330원</span><span class="was">156,170원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1187,6 +1243,7 @@
               <h3 class="title">동원 미네마인 스파클링 고밀도 강탄산, 500ml, 20개</h3>
               <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">72%</span><span class="price">9,770원</span><span class="was">36,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1196,6 +1253,7 @@
               <h3 class="title">닥터지 더모이스처 배리어디 인텐스 크림, 100ml, 6개</h3>
               <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">71%</span><span class="price">64,370원</span><span class="was">228,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1205,6 +1263,7 @@
               <h3 class="title">순샘 구연산 자몽향 주방세제 리필, 1.6L, 2개</h3>
               <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">70%</span><span class="price">7,600원</span><span class="was">26,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1214,6 +1273,7 @@
               <h3 class="title">뉴스타 가열식 가습기 대용량 10L 복합식 냉온습 듀얼 저소음 타이머 안전잠금, 화이트, RD802</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">70%</span><span class="price">59,900원</span><span class="was">199,900원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1223,6 +1283,7 @@
               <h3 class="title">스피디 15W 고속 무선충전 거치대, 블랙, 1개</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">69%</span><span class="price">7,990원</span><span class="was">26,630원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1232,6 +1293,7 @@
               <h3 class="title">AHC 온리포맨 스킨케어 2종 + 쇼핑백 세트</h3>
               <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">69%</span><span class="price">15,120원</span><span class="was">49,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1241,6 +1303,7 @@
               <h3 class="title">로보락 H60 무선 스틱청소기, 화이트, H10A3A</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge free">무료배송</span></div>
               <div class="price-row"><span class="discount">68%</span><span class="price">94,000원</span><span class="was">299,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1250,6 +1313,7 @@
               <h3 class="title">해피바스 오리지널 컬렉션 비누 체리블로섬향, 90g, 8개입</h3>
               <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">68%</span><span class="price">7,500원</span><span class="was">23,800원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1271,6 +1335,7 @@
               <h3 class="title">버블업 딥 클린 초고농축 캡슐세탁세제 120개입</h3>
               <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">65%</span><span class="price">6,800원</span><span class="was">19,800원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1280,6 +1345,7 @@
               <h3 class="title">QCY 스마트워치 GT PRO, 블랙, 5.2cm</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">무료배송</span></div>
               <div class="price-row"><span class="discount">64%</span><span class="price">39,900원</span><span class="was">112,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1289,6 +1355,7 @@
               <h3 class="title">카밀 핸드 앤 네일 크림 클래식, 100ml, 3개</h3>
               <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">64%</span><span class="price">7,740원</span><span class="was">21,600원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1298,6 +1365,7 @@
               <h3 class="title">카밀 핸드크림 클래식, 133ml, 3개</h3>
               <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">64%</span><span class="price">8,440원</span><span class="was">23,700원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1307,6 +1375,7 @@
               <h3 class="title">달바 화이트 트러플 너리싱 트리트먼트 마스크, 25ml, 5개입</h3>
               <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">64%</span><span class="price">8,890원</span><span class="was">25,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1316,6 +1385,7 @@
               <h3 class="title">HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, L(135x180cm)</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">64%</span><span class="price">28,900원</span><span class="was">82,300원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1325,6 +1395,7 @@
               <h3 class="title">HanilMedical 거실용 온돌마루 전기매트 난초, 대형(230x183cm)</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">64%</span><span class="price">123,400원</span><span class="was">347,500원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1334,6 +1405,7 @@
               <h3 class="title">홈플래닛 PTC 타워 리모컨 온풍기, DQ2133R, 화이트</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge free">무료배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">63%</span><span class="price">39,990원</span><span class="was">111,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1343,6 +1415,7 @@
               <h3 class="title">[27년형 국내생산] 한일의료기 헤리티지 EMF 탄소매트 전기장판, 더블 135x180cm</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">62%</span><span class="price">89,800원</span><span class="was">239,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1352,6 +1425,7 @@
               <h3 class="title">인라이프 포켓형 국내생산 마이 프렌즈 핫팩 100g, 30개</h3>
               <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">61%</span><span class="price">9,200원</span><span class="was">24,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1361,6 +1435,7 @@
               <h3 class="title">뷰카 퍼펙트 딥클린 세탁 액상세제 본품, 3L, 2개</h3>
               <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">61%</span><span class="price">9,890원</span><span class="was">25,900원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1370,6 +1445,7 @@
               <h3 class="title">퐁퐁 베이킹소다 주방세제 민트향 리필형, 1.2L, 4개</h3>
               <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">60%</span><span class="price">9,400원</span><span class="was">23,600원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1379,6 +1455,7 @@
               <h3 class="title">필립스 3000 시리즈 무선 전기 주전자, HD9318/00</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge free">무료배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">56%</span><span class="price">19,690원</span><span class="was">45,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1388,6 +1465,7 @@
               <h3 class="title">리벤스 스페셜 민트 유아물티슈 캡형, 100매, 10개</h3>
               <div class="badges"><span class="badge cat">육아·기타</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">56%</span><span class="price">6,970원</span><span class="was">15,900원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1397,6 +1475,7 @@
               <h3 class="title">홈플래닛 초음파 가습기 4L, RD210/화이트</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">56%</span><span class="price">21,780원</span><span class="was">49,500원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1406,6 +1485,7 @@
               <h3 class="title">메디힐 데일리 솔루션 수분 진정 탄력 마스크팩 3종 세트, 30개입</h3>
               <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">55%</span><span class="price">20,250원</span><span class="was">45,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1415,6 +1495,7 @@
               <h3 class="title">더블유드레스룸 퍼퓸 핸드크림 97, 50ml, 2개</h3>
               <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">54%</span><span class="price">11,000원</span><span class="was">24,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1424,6 +1505,7 @@
               <h3 class="title">일월 워셔블 카본 온열 전기매트 체크 그레이, 싱글(90x180cm)</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">53%</span><span class="price">37,900원</span><span class="was">81,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1433,6 +1515,7 @@
               <h3 class="title">프릴 시크릿오브 베이킹소다 퓨어레몬향 주방세제, 700ml</h3>
               <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">52%</span><span class="price">5,180원</span><span class="was">10,900원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1442,6 +1525,7 @@
               <h3 class="title">코멧 시그니처 아기물티슈 엠보싱 캡형, 100매, 10개</h3>
               <div class="badges"><span class="badge cat">육아·기타</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">51%</span><span class="price">11,690원</span><span class="was">23,900원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1451,6 +1535,7 @@
               <h3 class="title">비비고 든든한섬만두 (냉동), 320g, 2개</h3>
               <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓프레시</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">50%</span><span class="price">6,980원</span><span class="was">13,960원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1460,6 +1545,7 @@
               <h3 class="title">조지아 크래프트 아메리카노, 470ml, 24개</h3>
               <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">49%</span><span class="price">23,020원</span><span class="was">46,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1469,6 +1555,7 @@
               <h3 class="title">버츠비 모이스춰라이징 립밤, 허니, 4.25g, 2개</h3>
               <div class="badges"><span class="badge cat">뷰티·케어</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">48%</span><span class="price">6,640원</span><span class="was">13,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1490,6 +1577,7 @@
               <h3 class="title">블루나 본 퓨어 저자극 물티슈 캡형, 100매, 10개</h3>
               <div class="badges"><span class="badge cat">육아·기타</span><span class="badge rocket">로켓배송</span></div>
               <div class="price-row"><span class="discount">47%</span><span class="price">6,980원</span><span class="was">13,400원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1499,6 +1587,7 @@
               <h3 class="title">곰곰 아메리카노 다크로스트, 1g, 100개입</h3>
               <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">47%</span><span class="price">10,570원</span><span class="was">20,060원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1508,6 +1597,7 @@
               <h3 class="title">에코파워탭 순동 고용량 16A 개별스위치 멀티탭 4구 CSG-40415 + 안전커버, 2m</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">44%</span><span class="price">14,200원</span><span class="was">25,500원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1517,6 +1607,7 @@
               <h3 class="title">코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개</h3>
               <div class="badges"><span class="badge cat">생활·주방</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">44%</span><span class="price">21,990원</span><span class="was">39,900원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1526,6 +1617,7 @@
               <h3 class="title">로지텍 G304 LIGHTSPEED 게이밍 무선 마우스 M-R0071 + 피트 세트, 블랙</h3>
               <div class="badges"><span class="badge cat">IT·가전</span><span class="badge free">무료배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">43%</span><span class="price">38,850원</span><span class="was">69,000원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1547,6 +1639,7 @@
               <h3 class="title">G7 블랙 커피, 2g, 100개입</h3>
               <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">39%</span><span class="price">17,520원</span><span class="was">28,900원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1568,6 +1661,7 @@
               <h3 class="title">비비고 찰보리 감자만두 (냉동), 300g, 2개</h3>
               <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓프레시</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">38%</span><span class="price">8,640원</span><span class="was">13,960원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1577,6 +1671,7 @@
               <h3 class="title">개성상인 녹용 홍삼 스틱 + 쇼핑백, 300ml, 1세트</h3>
               <div class="badges"><span class="badge cat">식품·음료</span><span class="badge rocket">로켓배송</span><span class="badge trend">트렌드</span></div>
               <div class="price-row"><span class="discount">36%</span><span class="price">15,900원</span><span class="was">24,900원</span></div>
+              <div class="pbadges"><span class="badge chk stale" title="쿠팡 재확인 차단 · 2026-12-13~15 조사 가격">2026-12-13~15 조사</span></div>
               <span class="go">쿠팡 최저가 확인</span>
             </div>
           </a>
@@ -1693,7 +1788,7 @@
         <h2>🏠 부동산 정보</h2>
         <span class="count">경매 · 재건축</span>
       </div>
-      <p class="sec-note">서울·경기 아파트 경매 알짜 물건과 실매입가·분담금 계산기 · 기준 2027-01-01 19:30</p>
+      <p class="sec-note">서울·경기 아파트 경매 알짜 물건과 실매입가·분담금 계산기 · 기준 2027-01-02 08:45</p>
 
       <div class="re-intro">
         <b>물건은 검증해서, 판단은 직접</b>
@@ -1701,7 +1796,7 @@
         <div class="meta">
           <span class="re-tag hot">입찰·결제는 직접</span>
           <span class="re-tag">조사·검증만 대행</span>
-          <span class="re-tag">2026-12-29 조사분</span>
+          <span class="re-tag">2027-01-02 조사분</span>
         </div>
       </div>
 
@@ -1716,9 +1811,9 @@
           <button class="re-full-btn" id="reFullBtn" type="button" aria-pressed="false">⛶ 전체화면</button>
         </div>
         <div class="re-map-bar" role="group" aria-label="지도 필터">
-          <button class="re-map-chip on" type="button" data-map-filter="all" aria-pressed="true">전체 보기(<span id="reMapAllN">22</span>)</button>
-          <button class="re-map-chip" type="button" data-map-filter="pick" aria-pressed="false">추천만(<span id="reMapPickN">8</span>)</button>
-          <button class="re-map-chip" type="button" data-map-filter="zone" aria-pressed="false">재건축·정비구역(<span id="reMapZoneN">1</span>)</button>
+          <button class="re-map-chip on" type="button" data-map-filter="all" aria-pressed="true">전체 보기(<span id="reMapAllN">28</span>)</button>
+          <button class="re-map-chip" type="button" data-map-filter="pick" aria-pressed="false">추천만(<span id="reMapPickN">10</span>)</button>
+          <button class="re-map-chip" type="button" data-map-filter="zone" aria-pressed="false">재건축·정비구역(<span id="reMapZoneN">2</span>)</button>
           <button class="re-map-chip" type="button" id="rePolyToggle" aria-pressed="false">정비구역 폴리곤<span id="rePolyN"></span></button>
           <button class="re-map-chip" type="button" data-re-type="재개발" aria-pressed="false">재개발만</button>
           <button class="re-map-chip" type="button" data-re-type="재건축" aria-pressed="false">재건축만</button>
@@ -1784,7 +1879,7 @@
         <p class="re-map-note">핀을 누르면 사건·가격·권리 주의사항 팝업이 열립니다 · 핀 색은 권리 난이도(초록=단순, 파랑=단순~추천, 주황=주의) · <b>정비구역 폴리곤</b>을 켜면 서울 전역 정비구역의 실제 구역 경계가 사업 단계별 색으로 그려지고, 구역을 누르면 단계 타임라인·세대수 상세가 열립니다. 검색창에서 구역·동 이름(신림2, 은마, 압구정 등)으로 찾을 수 있고 <b>⛶ 전체화면</b>으로 크게 볼 수도 있습니다. 점선 원은 주요 구역 위치를 반경으로 근사한 별도 표시입니다.</p>
       </div>
 
-      <div class="re-sub"><h3>① 알짜 매물 카드</h3><span class="c" id="reCount">22건</span></div>
+      <div class="re-sub"><h3>① 알짜 매물 카드</h3><span class="c" id="reCount">28건</span></div>
       <p class="re-note">권리·시세를 확인한 건만 올립니다 · 등기부·매각물건명세서 원문은 입찰 전 직접 열람하세요</p>
 
       <!-- REALESTATE_START :: 새벽 경매 조사가 이 사이 카드만 교체합니다 -->
@@ -2152,32 +2247,6 @@
           <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
         </div>
       </article>
-      <article class="re-card" data-estate="25" data-lat="37.0814325" data-lng="127.0633221" data-title="동부아파트" data-name="평택시 독곡동 동부아파트 104동 1층 102호" data-min="11809" data-margin="34" data-risk="단순" data-tags="추천 재매각" data-addr="경기 평택시 지산3로 75 (독곡동 475 동부아파트)" data-case="2025타경42773 · 수원지법 평택지원 경매1계 임의경매" data-date="2027-01-18(월) 10:00 · 6차 재매각" data-market="18557" data-market-label="예상분석가" data-real="12290" data-warn="미납관리비 3개월 82만 원 인수 · 12층 중 1층 저층 · 1994년 준공 노후 · 5차 낙찰자 대금 미납 재매각 이력 · 토지거래허가구역 표기 확인">
-        <div class="top">
-          <div class="nm"><b>평택시 독곡동 동부아파트 104동 1층 102호</b><span>전용 99.63㎡(30.14평) · 1994년 · 12층 중 1층 · 336세대 6개동 · 송탄역 1.0km</span></div>
-          <span class="re-badge safe">추천</span>
-        </div>
-        <div class="re-price">
-          <div><span class="k">감정가</span><span class="v">2억 4,100만</span></div>
-          <div><span class="k">최저입찰가</span><span class="v hi">1억 1,809만</span></div>
-          <div><span class="k">예상분석가</span><span class="v">1억 8,557만</span></div>
-        </div>
-        <div class="re-kv">
-          <div><span class="k">사건</span><span class="v">2025타경42773 <small>수원지법 평택지원 · 임의경매</small></span></div>
-          <div><span class="k">매각기일</span><span class="v">2027-01-18(월) 10:00 <small>6차 · 5차 대금 미납 재매각</small></span></div>
-          <div><span class="k">실매입</span><span class="v">1억 2,290만 <small>취득세 1.1%·명도·법무·미납관리비 포함</small></span></div>
-          <div><span class="k">안전마진</span><span class="v">6,270만 <small>34% (예상분석가 1억 8,557만 대비)</small></span></div>
-          <div><span class="k">권리</span><span class="v">단순 <small>임차 없음 · 인수 권리 없음 · 미납관리비 82만 원</small></span></div>
-        </div>
-        <p class="re-why"><b>왜 싼가</b> 감정가 2억 4,100만원이 2026년 99.6㎡ 실거래(2억 2,700만~2억 5,800만원)와 비슷한 수준인데, 3차에서 낙찰(1억 6,210만원·67%)됐다가 낙찰자 대금 미납으로 다시 나온 6차 재매각 물건입니다. 최저가 1억 1,809만원(49%)·실매입 약 1억 2,290만원으로 예상분석가 1억 8,557만원 대비 33.8%(6,270만원) 저렴하고, 99.6㎡ 실거래 2억 4,000만원(2026.07 3층) 대비 46~52% 낮습니다.</p>
-        <div class="re-warn"><b>주의</b><p>소멸기준일(2016-03-25, 중소기업은행 근저당 1억 7,640만원) 이후 가압류·근저당·임의경매는 전부 소멸했고 인수 권리·지상권이 없으며 임차내역도 없습니다. 다만 미납관리비 3개월 82만 원(2026-07-10 조사)을 인수하고, 5차 낙찰자의 대금 미납으로 재매각된 이력이 있어 잔금 조건을 확인하세요. 12층 중 1층 저층·1994년 준공 노후 하자, 토지거래계약허가구역 표기(외국인 등)·장기수선충당금, 등기부·매각물건명세서 원문 미열람.</p></div>
-        <div class="re-cta2">
-          <button type="button" data-preset="25">이 값으로 계산하기</button>
-          <button type="button" class="re-mapbtn" data-map-go="25">📍 지도에서 보기</button>
-          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
-        </div>
-      </article>
-
       <article class="re-card" data-estate="26" data-lat="37.3451307" data-lng="127.3385839" data-title="쌍용아파트" data-name="광주시 곤지암읍 쌍용아파트 105동 1층 103호" data-min="20580" data-margin="31" data-risk="주의" data-tags="조건부 매각허가불허가" data-addr="경기 광주시 곤지암로 120 (곤지암읍 곤지암리 459 쌍용1차아파트)" data-case="2025타경52755 · 수원지법 성남지원 경매3계 임의경매" data-date="2027-01-18(월) 10:00 · 5차(매각허가 불허가 후 재진행)" data-market="30660" data-market-label="예상분석가" data-real="21080" data-warn="2026-12-07 매각결정 불허가 → 5차 재진행(최저가 2억 580만 유지) · 임차인 곽정현 대항력 없음(보증금 2,000만·점유 중 → 명도 협의) · 22층 중 1층 · 1998년 준공 · 매각 자체 불확실 가능">
         <div class="top">
           <div class="nm"><b>광주시 곤지암읍 쌍용아파트 105동 1층 103호</b><span>전용 134.94㎡(40.82평) · 1998년 · 22층 중 1층 · 440세대 4개동 · 경강선 곤지암역 905m</span></div>
@@ -2359,6 +2428,188 @@
         </div>
       </article>
 
+      <article class="re-card" data-estate="33" data-lat="37.6937448" data-lng="126.7562107" data-title="덕이동태영" data-name="고양시 일산서구 덕이동 태영아파트 104동 7층 702호" data-min="18179" data-margin="30" data-risk="단순" data-tags="추천" data-addr="경기 고양시 일산서구 덕이동 1521 (태영아파트)" data-case="2025타경2305 · 의정부지법 고양지원 경매13계 임의경매" data-date="2027-01-20(수) 10:00 · 3차(2회 유찰)" data-market="26712" data-market-label="예상분석가" data-real="18650" data-warn="7층 하자·채광 확인 · 2003년 준공 292세대 · 미납관리비 없음(2026-06-04 이후 변동 재확인) · 등기부·명세서 원문 미열람">
+        <div class="top">
+          <div class="nm"><b>고양시 일산서구 덕이동 태영아파트 104동 7층 702호</b><span>전용 84.79㎡(25.65평) · 2003년 · 15층 중 7층 · 292세대 · 덕이동 탄중로101번길</span></div>
+          <span class="re-badge safe">추천</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">3억 7,100만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">1억 8,179만</span></div>
+          <div><span class="k">예상분석가</span><span class="v">2억 6,712만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2025타경2305 <small>의정부지법 고양지원 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-20(수) 10:00 <small>3차 · 2회 유찰</small></span></div>
+          <div><span class="k">실매입</span><span class="v">1억 8,650만 <small>취득세 1.1%·명도·법무 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">8,062만 <small>30% (실거래 2억 9,000~3억 3,000만 대비 36~43%↓)</small></span></div>
+          <div><span class="k">권리</span><span class="v">단순 <small>임차 없음 · 인수 권리 없음 · 미납관리비 없음(2026-06-04)</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 3억 7,100만원이 실거래(2026.03~07 2억 9,000~3억 3,000만원)보다 높게 잡혀 2회 유찰됐고, 3차 최저가는 1억 8,179만원(49%)입니다. 인근 3개월 매각가율 72.09% 기준 예상분석가 2억 6,712만원 대비 약 8,060만원 저렴하고, 실거래 85㎡ 2억 9,000~3억 3,000만원 대비 36~43% 낮습니다.</p>
+        <div class="re-warn"><b>주의</b><p>소멸기준일(2013-04-01) 이후 권리는 전부 소멸하며 임차내역·미납관리비(2026-06-04 기준)는 없습니다. 다만 미납관리비·장기수선충당금은 2026-06 이후 변동 여부를 관리사무소에 재확인하고, 15층 중 7층 하자·채광, 등기부등본·매각물건명세서 원문은 입찰 전에 직접 확인하세요.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="33">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="33">📍 지도에서 보기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
+      <article class="re-card" data-estate="34" data-lat="37.8290200" data-lng="126.8360800" data-title="동광모닝스카이" data-name="파주시 파주읍 연풍리 동광모닝스카이아파트 102동 10층 1001호" data-min="9849" data-margin="20" data-risk="단순" data-tags="조건부 절대액경계" data-addr="경기 파주시 파주읍 연풍리 483 (동광모닝스카이아파트)" data-case="2026타경61064 · 의정부지법 고양지원 경매13계 임의경매" data-date="2027-01-20(수) 10:00 · 3차(2회 유찰)" data-market="12864" data-market-label="예상분석가" data-real="10230" data-warn="차액 2,630만으로 절대액 3,000만 기준 소폭 미달 경계 · 미납관리비 인수 가능(금액 미확인) · 10층 하자 · 유동화채권 배당 내역 확인 · 등기부·명세서 원문 미열람">
+        <div class="top">
+          <div class="nm"><b>파주시 파주읍 연풍리 동광모닝스카이아파트 102동 10층 1001호</b><span>전용 84.95㎡(25.70평) · 2009년 · 15층 중 10층 · 227세대 · 파주읍 연풍리</span></div>
+          <span class="re-badge warn">조건부</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">2억 100만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">9,849만</span></div>
+          <div><span class="k">예상분석가</span><span class="v">1억 2,864만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2026타경61064 <small>의정부지법 고양지원 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-20(수) 10:00 <small>3차 · 2회 유찰</small></span></div>
+          <div><span class="k">실매입</span><span class="v">1억 230만 <small>취득세 1.1%·명도·법무 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">2,634만 <small>20% (실거래 1억 7,900~1억 9,000만 대비 43~46%↓)</small></span></div>
+          <div><span class="k">권리</span><span class="v">단순 <small>임차 없음 · 인수 권리 없음 · 미납관리비 인수 가능(금액 미확인)</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 2억 100만원이 실거래(2026.03~05 1억 7,900~1억 9,000만원)보다 높게 잡혀 1·2차 유찰됐고, 3차 최저가는 9,849만원(49%)입니다. 3개월 2건 매각가율 64.99% 기준 예상분석가 1억 2,864만원 대비 약 2,630만원 저렴하고(20.5%↓), 실거래 대비 43~46% 낮습니다. 다만 차액 2,630만원은 절대액 3,000만원 기준에는 소폭 미달하는 경계선입니다.</p>
+        <div class="re-warn"><b>주의</b><p>소멸기준일(2016-06-24) 이후 권리는 전부 소멸하고 임차내역은 없지만 미납관리비는 인수 가능합니다(금액 미확인 — 관리사무소 확인). 상환청구권이 유동화채권이라 배당 내역을 함께 확인하고, 10층 하자·채광과 등기부등본·매각물건명세서 원문은 입찰 전에 직접 확인하세요.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="34">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="34">📍 지도에서 보기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
+      <article class="re-card" data-estate="35" data-lat="37.2487800" data-lng="127.4971200" data-title="현대5차" data-name="이천시 대월면 사동리 현대5차아파트 501동 4층 403호" data-min="8722" data-margin="27" data-risk="단순" data-tags="추천 재매각 보증금30%" data-addr="경기 이천시 대월면 사동리 386-72 (현대5차아파트)" data-case="2025타경31294 · 수원지법 여주지원 경매3계 임의경매" data-date="2027-01-20(수) 10:00 · 6차 재매각" data-market="12460" data-market-label="예상분석가" data-real="9090" data-warn="6차 재매각(직전 낙찰 대금 미납) · 보증금 30% 특별조건 · 소유자 2인 각 1/2 지분(지분매각 태그 없음·일괄매각) 정리 확인 · 미납관리비 인수 가능 · 1997년 준공 4층 하자 · 등기부·명세서 원문 미열람">
+        <div class="top">
+          <div class="nm"><b>이천시 대월면 사동리 현대5차아파트 501동 4층 403호</b><span>전용 84.97㎡(25.70평) · 1997년 · 19층 중 4층 · 296세대 · 이천 대월면 사동리</span></div>
+          <span class="re-badge safe">추천</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">1억 7,800만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">8,722만</span></div>
+          <div><span class="k">예상분석가</span><span class="v">1억 2,460만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2025타경31294 <small>수원지법 여주지원 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-20(수) 10:00 <small>6차 · 재매각(대금 미납) · 보증금 30%</small></span></div>
+          <div><span class="k">실매입</span><span class="v">9,090만 <small>취득세 1.1%·명도·법무 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">3,370만 <small>27% (실거래 1억 4,000~1억 7,000만 대비 35~46%↓)</small></span></div>
+          <div><span class="k">권리</span><span class="v">단순 <small>임차 없음 · 인수 권리 없음 · 미납관리비 인수 가능</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 1억 7,800만원이 실거래(2026.03~07 1억 3,000~1억 7,000만원)보다 높고 1997년 준공 노후 단지라 유찰이 이어졌으며, 직전 낙찰자의 대금 미납으로 6차 재매각에 나왔습니다. 최저가 8,722만원(49%)은 예상분석가 1억 2,460만원 대비 약 3,370만원 저렴하고, 실거래 대비 35~46% 낮습니다.</p>
+        <div class="re-warn"><b>주의</b><p>6차 재매각(보증금 30% 특별조건)이라 입찰 전 보증금 준비와 재매각 사유(대금 미납)를 확인하세요. 소유자가 2인(각 1/2 지분)이지만 지분매각 태그는 없어 토지·건물 일괄매각으로 보입니다 — 공유자 지분 정리 여부를 법원·등기부로 확인하고, 미납관리비·1997년 준공 4층 하자·채광, 등기부·매각물건명세서 원문을 직접 확인하세요.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="35">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="35">📍 지도에서 보기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
+      <article class="re-card" data-estate="36" data-lat="37.8933500" data-lng="127.0607667" data-title="지행역휴먼빌" data-name="동두천시 지행동 지행역휴먼빌아파트 101동 8층 803호" data-min="23520" data-margin="28" data-risk="단순" data-tags="추천" data-addr="경기 동두천시 행선로 52 (지행동 308 지행역휴먼빌아파트)" data-case="2025타경72389 · 의정부지법 경매7계 임의경매" data-date="2027-01-20(수) 10:30 · 3차(2회 유찰)" data-market="33600" data-market-label="예상분석가" data-real="24050" data-warn="45평 대형으로 수요층이 좁아 환금성 확인 · 148㎡ 실거래 매칭 제한(123㎡ 대체) · 미납관리비 없음(2026-02-20 이후 재확인) · 8층 하자 · 등기부·명세서 원문 미열람">
+        <div class="top">
+          <div class="nm"><b>동두천시 지행동 지행역휴먼빌아파트 101동 8층 803호</b><span>전용 148.93㎡(45.05평) · 2009년 · 15층 중 8층 · 272세대 · 지행역 인근</span></div>
+          <span class="re-badge safe">추천</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">4억 8,000만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">2억 3,520만</span></div>
+          <div><span class="k">예상분석가</span><span class="v">3억 3,600만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2025타경72389 <small>의정부지법 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-20(수) 10:30 <small>3차 · 2회 유찰</small></span></div>
+          <div><span class="k">실매입</span><span class="v">2억 4,050만 <small>취득세 1.1%·명도·법무 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">9,550만 <small>28% (12개월 3억 5,520만 대비 32.3%↓)</small></span></div>
+          <div><span class="k">권리</span><span class="v">단순 <small>임차 없음 · 인수 권리 없음 · 미납관리비 없음(2026-02-20)</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 4억 8,000만원이 실거래(85㎡ 2억 3,300~2억 7,000만원 · 123㎡ 3억 7,500만원)보다 높게 잡혀 2회 유찰됐고, 3차 최저가는 2억 3,520만원(49%)입니다. 3개월 4건 매각가율 70.76% 기준 예상분석가 3억 3,600만원 대비 약 9,550만원 저렴하고, 12개월 3억 5,520만원 대비 32.3%↓·123㎡ 실거래 대비 36%↓입니다.</p>
+        <div class="re-warn"><b>주의</b><p>소멸기준일(2020-10-15) 이후 권리는 전부 소멸하며 임차내역·미납관리비(2026-02-20 기준)는 없습니다. 45평 대형이라 수요층이 좁아 환금성을 확인해야 하고, 148㎡ 실거래 매칭이 제한돼 123㎡ 실거래로 대체했습니다. 미납관리비 재확인·15층 중 8층 하자·등기부·매각물건명세서 원문은 입찰 전에 직접 확인하세요.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="36">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="36">📍 지도에서 보기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
+      <article class="re-card" data-estate="37" data-lat="37.7419690" data-lng="127.0534830" data-title="의정부 시민아파트" data-name="의정부시 의정부동 시민아파트 14층 1404호" data-min="13328" data-margin="39" data-risk="주의" data-tags="조건부 개인회생 경매중지" data-addr="경기 의정부시 호국로1346번길 125 (의정부동 30-9)" data-case="2023타경2513 · 의정부지법 경매3계 임의경매" data-date="2027-01-14(목) 10:30 · 3차(2회 유찰·재진행)" data-market="22848" data-market-label="예상분석가(3개월)" data-real="13750" data-warn="개인회생 관련사건 2023개회231624·2024개회231624 · 2024-06-03 소유자 경매중지신청서 제출(매각 불확실) · 72세대 소형·일반상업지역 환금성 · 미납관리비 인수 가능 · 6개월 통계 기준 18.5% 경계 · 등기부·명세서 원문 미열람">
+        <div class="top">
+          <div class="nm"><b>의정부시 의정부동 시민아파트 14층 1404호</b><span>전용 84.27㎡(25.49평) · 2010년 · 15층 중 14층 · 72세대 1개동 · 일반상업지역 · 의정부제일시장 동측</span></div>
+          <span class="re-badge warn">조건부</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">2억 7,200만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">1억 3,328만</span></div>
+          <div><span class="k">예상분석가(3개월)</span><span class="v">2억 2,848만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2023타경2513 <small>의정부지법 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-14(목) 10:30 <small>3차 · 2회 유찰(재진행)</small></span></div>
+          <div><span class="k">실매입</span><span class="v">1억 3,750만 <small>취득세 1.1%·명도·법무 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">9,098만 <small>39% (6개월 1억 6,864만 대비 18.5%↓)</small></span></div>
+          <div><span class="k">권리</span><span class="v">주의 <small>개인회생·경매중지신청 이력 · 임차 없음 · 미납관리비 인수 가능</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 2억 7,200만원(2023-05 가격시점)이 실거래(2021~2024년 1억 9,000~2억 4,500만원·거래 공백)와 차이가 있고 개인회생·경매중지 신청으로 2회 유찰돼 3차 최저가 1억 3,328만원(49%)입니다. 3개월 인근통계 2억 2,848만원 대비 39.8%↓로 보이지만 6개월 1억 6,864만원 대비로는 18.5%↓, 실거래 2억 2,000~2억 4,500만원 대비 37~44%↓입니다.</p>
+        <div class="re-warn"><b>주의</b><p>관련사건 2023개회231624·2024개회231624(개인회생)와 2024-06-03 소유자의 경매중지신청서 제출 이력이 있어 매각 자체가 불확실합니다 — 대법원 사건검색·법원에서 진행 상태와 효력을 먼저 확인하세요. 72세대 소형 단지·일반상업지역이라 환금성을 따져야 하고, 미납관리비 인수 가능(금액 미상)·15층 중 14층 하자·등기부등본·매각물건명세서 원문 미열람도 확인하세요.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="37">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="37">📍 지도에서 보기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
+      <article class="re-card" data-estate="38" data-lat="37.5345690" data-lng="126.8850680" data-title="목동신시가지 611동" data-name="서울 양천구 목동 목동신시가지아파트 611동 2층 206호" data-min="138880" data-margin="23" data-risk="주의" data-tags="조건부 재건축 상속공유 토지거래허가" data-addr="서울 양천구 목동동로 430 (목동 911 목동신시가지아파트 611동)" data-case="2025타경11570 · 서울남부지법 경매6계 임의경매" data-date="2027-01-20(수) 10:00 · 3차(2회 유찰)" data-market="186620" data-market-label="예상분석가" data-real="144011" data-warn="재건축 정비사업(조합) 관련 사실조회 회신서 첨부 — 조합원 지위 승계 가능 여부·추가분담금 확인 필수 · 상속 공유 지분 매각 범위 확인 · 토지거래허가구역·개발행위허가제한구역 · 20층 중 2층 저층 하자 · 등기부·명세서 원문 미열람">
+        <div class="top">
+          <div class="nm"><b>서울 양천구 목동 목동신시가지아파트 611동 2층 206호</b><span>전용 47.94㎡(14.50평) · 1986년 · 20층 중 2층 · 목동신시가지 6단지(15개동 1,362세대)</span></div>
+          <span class="re-badge warn">조건부</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">21억 7,000만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">13억 8,880만</span></div>
+          <div><span class="k">예상분석가</span><span class="v">18억 6,620만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2025타경11570 <small>서울남부지법 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-20(수) 10:00 <small>3차 · 2회 유찰</small></span></div>
+          <div><span class="k">실매입</span><span class="v">14억 4,011만 <small>취득세 3.5%·명도·법무 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">4억 2,609만 <small>23% (실거래 22억 8,000~23억 3,000만 대비 38~40%↓)</small></span></div>
+          <div><span class="k">권리</span><span class="v">주의 <small>재건축 조합원 지위 승계 확인 필요 · 상속 공유 · 임차 없음</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 21억 7,000만원이 실거래(2026.06~10 22억 8,000~23억 3,000만원)와 비슷하나 재건축 기대와 소형 평형 편차로 2회 유찰돼 3차 최저가 13억 8,880만원(64%)입니다. 인근 3개월 매각가율 91.16% 기준 예상분석가 18억 6,620만원 대비 약 4억 2,600만원 저렴하고(22.8%↓), 실거래 48㎡ 대비 38~40% 낮습니다.</p>
+        <div class="re-warn"><b>주의</b><p>목동신시가지 재건축 단지로 조합(정비사업) 관련 사실조회 회신서가 첨부돼 있습니다 — 조합원 지위 승계 가능 여부(투기과열지구·도정법 제39조의2 금융기관 예외 등)와 추가 분담금을 조합·양천구청에 반드시 확인하세요. 상속으로 소유자가 다수라 매각 지분 범위 확인이 필요하고, 토지거래허가구역·개발행위허가제한구역 표기, 20층 중 2층 하자, 등기부·매각물건명세서 원문 미열람을 입찰 전에 확인하세요.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="38">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="38">📍 지도에서 보기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
+      <article class="re-card" data-estate="39" data-lat="37.4875855" data-lng="126.9068918" data-title="동작상떼빌" data-name="서울 동작구 신대방동 동작상떼빌 101동 9층 906호" data-min="88960" data-margin="31" data-risk="주의" data-tags="조건부 임차인점유 명도 토지거래허가" data-addr="서울 동작구 신대방동 719 (동작상떼빌 101동)" data-case="2026타경100495 · 서울중앙지법 경매10계 임의경매" data-date="2027-01-20(수) 10:00 · 3차(2회 유찰)" data-market="132050" data-market-label="예상분석가" data-real="91187" data-warn="임차인 이갑근 보증금 2억 5,000만 대항 없음(전액배당 소멸 예상) · 전유부분 전부 점유 → 명도 필요 · 미납관리비 인수 가능 · 토지거래허가구역(2025-10-20~2026-12-31) 확인 · 등기부·명세서 원문 미열람">
+        <div class="top">
+          <div class="nm"><b>서울 동작구 신대방동 동작상떼빌 101동 9층 906호</b><span>전용 128.61㎡(38.90평) · 2006년 · 22층 중 9층 · 545세대 · 신대방동</span></div>
+          <span class="re-badge warn">조건부</span>
+        </div>
+        <div class="re-price">
+          <div><span class="k">감정가</span><span class="v">13억 9,000만</span></div>
+          <div><span class="k">최저입찰가</span><span class="v hi">8억 8,960만</span></div>
+          <div><span class="k">예상분석가</span><span class="v">13억 2,050만</span></div>
+        </div>
+        <div class="re-kv">
+          <div><span class="k">사건</span><span class="v">2026타경100495 <small>서울중앙지법 · 임의경매</small></span></div>
+          <div><span class="k">매각기일</span><span class="v">2027-01-20(수) 10:00 <small>3차 · 2회 유찰</small></span></div>
+          <div><span class="k">실매입</span><span class="v">9억 1,187만 <small>취득세 2.2%·명도·법무 포함</small></span></div>
+          <div><span class="k">안전마진</span><span class="v">4억 863만 <small>31% (실거래 13억 6,500~13억 9,000만 대비 34~35%↓)</small></span></div>
+          <div><span class="k">권리</span><span class="v">주의 <small>임차인 점유(대항 없음·전액배당 예상) → 명도 필요 · 미납관리비 인수 가능</small></span></div>
+        </div>
+        <p class="re-why"><b>왜 싼가</b> 감정가 13억 9,000만원이 실거래(2026.05~06 13억 6,500~13억 9,000만원)와 비슷하나 임차인 점유·명도 부담으로 2회 유찰돼 3차 최저가 8억 8,960만원(64%)입니다. 인근 9개월 2건 기준 예상분석가 13억 2,050만원 대비 약 4억 900만원 저렴하고(30.9%↓), 실거래 대비 34~35% 낮습니다.</p>
+        <div class="re-warn"><b>주의</b><p>임차인 이갑근(보증금 2억 5,000만원)은 대항력이 없어(전입 2018-01-24·확정 2018-02-26, 소멸기준일 2018-01-18 이후) 보증금은 전액 배당으로 소멸 예상이지만 전유부분 전부를 점유하고 있어 명도 협의가 필요합니다. 배우자 김미영도 대항력 없음. 미납관리비 인수 가능, 토지거래허가구역(2025-10-20~2026-12-31) 해제·적용 여부, 22층 중 9층 하자, 등기부·등본·매각물건명세서 원문은 입찰 전에 직접 확인하세요.</p></div>
+        <div class="re-cta2">
+          <button type="button" data-preset="39">이 값으로 계산하기</button>
+          <button type="button" class="re-mapbtn" data-map-go="39">📍 지도에서 보기</button>
+          <a href="https://www.courtauction.go.kr/" target="_blank" rel="noopener">대법원 경매정보</a>
+        </div>
+      </article>
+
       <!-- REALESTATE_END -->
 
       <div class="re-sub"><h3>② 실매입가 · 분담금 계산기</h3><span class="c">입력 즉시 계산</span></div>      <p class="re-note">경매는 '실매입가·안전마진', 재건축은 '총투자금·예상 차익'으로 나눠 계산합니다</p>
@@ -2384,7 +2635,6 @@
             <button class="re-preset" type="button" data-preset="22">종로 대아파크빌 401</button>
             <button class="re-preset" type="button" data-preset="23">강서 그랜드아이파크 1202</button>
             <button class="re-preset" type="button" data-preset="24">강남 삼성브르넨 1201</button>
-            <button class="re-preset" type="button" data-preset="25">평택 동부아파트 102</button>
             <button class="re-preset" type="button" data-preset="26">곤지암 쌍용 105-103</button>
             <button class="re-preset" type="button" data-preset="27">성남자이 107-604</button>
             <button class="re-preset" type="button" data-preset="28">청담브르넨 502</button>
@@ -2392,6 +2642,13 @@
             <button class="re-preset" type="button" data-preset="30">시흥 삼호가든 1901</button>
             <button class="re-preset" type="button" data-preset="31">오남1청구 105-403</button>
             <button class="re-preset" type="button" data-preset="32">의왕 해링턴5 202</button>
+            <button class="re-preset" type="button" data-preset="33">고양 덕이 태영 702</button>
+            <button class="re-preset" type="button" data-preset="34">파주 동광모닝스카이 1001</button>
+            <button class="re-preset" type="button" data-preset="35">이천 현대5차 403</button>
+            <button class="re-preset" type="button" data-preset="36">동두천 지행역휴먼빌 803</button>
+            <button class="re-preset" type="button" data-preset="37">의정부 시민아파트 1404</button>
+            <button class="re-preset" type="button" data-preset="38">목동신시가지 611-206</button>
+            <button class="re-preset" type="button" data-preset="39">동작상떼빌 101-906</button>
           </div>
           <div class="re-form">
             <div class="re-row"><label for="reBid">최저입찰가<small>만원 단위 · 예상 입찰가로 바꿔도 됩니다</small></label><div class="re-in"><input id="reBid" type="number" inputmode="numeric" step="1" min="0" value="340480"><span>만원</span></div></div>
@@ -2486,7 +2743,7 @@
         <a class="re-link" href="https://www.reb.or.kr/" target="_blank" rel="noopener"><b>부동산원 청약홈</b><span>분양가·청약 경쟁률</span></a>
       </div>
 
-      <p class="re-fine" style="margin-top:14px">※ 이 탭은 정보 제공용입니다. 매물 수치는 2026-12-16~21 조사 시점(스피드옥션 요약 · 네이버부동산 호가/실거래) 기준이고, 등기부등본·매각물건명세서 원문 열람은 하지 않았습니다. 입찰·계약 판단과 책임은 본인에게 있습니다.</p>
+      <p class="re-fine" style="margin-top:14px">※ 이 탭은 정보 제공용입니다. 매물 수치는 2027-01-02 새벽 조사(스피드옥션 요약 · 실거래·인근 통계) 기준이고, 등기부등본·매각물건명세서 원문 열람은 하지 않았습니다. 입찰·계약 판단과 책임은 본인에게 있습니다.</p>
     </section>
 
     </div><!-- /panes -->
@@ -2685,7 +2942,7 @@
       cards.forEach(function (c, i) { c._ord = i; });
       return {
         name: 'deals', sec: sec, list: list, cards: cards,
-        st: { deal: 'all', group: 'all', sort: 'default', expanded: false }
+        st: { deal: 'all', group: 'all', price: 'all', sort: 'default', expanded: false }
       };
     }
 
@@ -2695,7 +2952,8 @@
         var deals = (c.getAttribute('data-deal') || '').split(' ');
         var groups = (c.getAttribute('data-group') || '').split(' ');
         return (st.deal === 'all' || deals.indexOf(st.deal) >= 0) &&
-               (st.group === 'all' || groups.indexOf(st.group) >= 0);
+               (st.group === 'all' || groups.indexOf(st.group) >= 0) &&
+               (st.price !== 'price50' || priceOf(c) >= 50000);
       });
       if (st.sort === 'discount') vis.sort(function (a, b) { return (pctOf(b) - pctOf(a)) || (priceOf(a) - priceOf(b)); });
       else if (st.sort === 'price') vis.sort(function (a, b) { return (priceOf(a) - priceOf(b)) || (pctOf(b) - pctOf(a)); });
@@ -2883,6 +3141,7 @@
           s.textContent = deals.cards.filter(function (c) {
             if (f === 'all') return true;
             if (key === 'deal') return (c.getAttribute('data-deal') || '').split(' ').indexOf(f) >= 0;
+            if (key === 'price') return (parseInt(String((qs('.price', c) || {}).textContent || '').replace(/[^0-9]/g, ''), 10) || 0) >= 50000;
             return (c.getAttribute('data-group') || '').split(' ').indexOf(f) >= 0;
           }).length;
         });
@@ -3296,14 +3555,20 @@
       '22': { bid: 44224, tax: '1.1', clean: 200, fee: 0, market: 65500, label: '종로 대아파크빌 401' },
       '23': { bid: 80000, tax: '1.1', clean: 200, fee: 0, market: 121250, label: '강서 그랜드아이파크 1202' },
       '24': { bid: 209280, tax: '1.1', clean: 200, fee: 0, market: 271410, label: '강남 삼성브르넨 1201' },
-      '25': { bid: 11809, tax: '1.1', clean: 200, fee: 82, market: 18557, label: '평택 동부아파트 102' },
       '26': { bid: 20580, tax: '1.1', clean: 200, fee: 0, market: 30660, label: '곤지암 쌍용 105-103' },
       '27': { bid: 47460, tax: '1.1', clean: 200, fee: 0, market: 56952, label: '성남자이 107-604' },
       '28': { bid: 334848, tax: '1.1', clean: 200, fee: 0, market: 588600, label: '청담브르넨 502' },
       '29': { bid: 36946, tax: '1.1', clean: 200, fee: 118, market: 66352, label: '양지 e편한세상 1202' },
       '30': { bid: 25774, tax: '1.1', clean: 200, fee: 0, market: 41028, label: '시흥 삼호가든 1901' },
       '31': { bid: 17885, tax: '1.1', clean: 200, fee: 757, market: 32120, label: '오남1청구 105-403' },
-      '32': { bid: 80640, tax: '1.1', clean: 200, fee: 0, market: 108360, label: '의왕 해링턴5 202' }
+      '32': { bid: 80640, tax: '1.1', clean: 200, fee: 0, market: 108360, label: '의왕 해링턴5 202' },
+      '33': { bid: 18179, tax: '1.1', clean: 200, fee: 0, market: 26712, label: '고양 덕이 태영 702' },
+      '34': { bid: 9849, tax: '1.1', clean: 200, fee: 0, market: 12864, label: '파주 동광모닝스카이 1001' },
+      '35': { bid: 8722, tax: '1.1', clean: 200, fee: 0, market: 12460, label: '이천 현대5차 403' },
+      '36': { bid: 23520, tax: '1.1', clean: 200, fee: 0, market: 33600, label: '동두천 지행역휴먼빌 803' },
+      '37': { bid: 13328, tax: '1.1', clean: 200, fee: 0, market: 22848, label: '의정부 시민아파트 1404' },
+      '38': { bid: 138880, tax: '3.5', clean: 200, fee: 0, market: 186620, label: '목동신시가지 611-206' },
+      '39': { bid: 88960, tax: '2.2', clean: 200, fee: 0, market: 132050, label: '동작상떼빌 101-906' }
     };
 
     /* ---------- 경매 마진 ---------- */
@@ -4845,7 +5110,7 @@
       ckJump(id, 'ck-index');
     });
     window.CHECKLIST_SEED = null;
-    fetch('data/checklist-seed.json?v=270101-pm').then(function(r){ return r.json(); }).then(function(d){ window.CHECKLIST_SEED = d; renderChecklist(); });
+    fetch('data/checklist-seed.json?v=270102-am').then(function(r){ return r.json(); }).then(function(d){ window.CHECKLIST_SEED = d; renderChecklist(); });
   })();
 </script>
 
@@ -4878,6 +5143,13 @@
       }).join('');
       var cnt = document.getElementById('arCount'); if (cnt) cnt.textContent = items.length + '편';
       var sec = document.getElementById('archive'); if (sec) sec.hidden = items.length === 0;
+      /* 2027-01-02 모바일 기본 접기: 요약 1줄 + '오늘 카드뉴스 N편 보기' 토글 (카드는 DOM에 그대로 렌더) */
+      try {
+        var todayAr = items.filter(function(it){ return /^오늘/.test(it.badge || ''); });
+        var tglT = document.getElementById('arToggleT'), tglS = document.getElementById('arToggleS');
+        if (tglT) tglT.textContent = todayAr.length ? ('오늘 카드뉴스 ' + todayAr.length + '편 보기') : ('이번 주 카드뉴스 ' + items.length + '편 보기');
+        if (tglS) tglS.textContent = (todayAr.length ? todayAr : items).map(function(it){ return String(it.title || '').split(':')[0].split(' — ')[0]; }).slice(0, 3).join(' · ');
+      } catch (err) {}
       /* 2026-12-29: 헤더 statbar '오늘 카드뉴스 N편' 칩 — 오늘 게시/예정 항목 수로 표시 */
       try {
         var now = new Date();
@@ -4894,8 +5166,18 @@
         }
       } catch (err) {}
     }
+    var arSec = document.getElementById('archive');
+    var arBtn = document.getElementById('arToggle');
+    function setArOpen(open) {
+      if (!arSec || !arBtn) return;
+      arSec.classList.toggle('ar-open', !!open);
+      arBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    if (arBtn) arBtn.addEventListener('click', function () { setArOpen(!arSec.classList.contains('ar-open')); });
+    if (location.hash === '#archive') setArOpen(true);
+    window.addEventListener('hashchange', function () { if (location.hash === '#archive') setArOpen(true); });
     window.ARCHIVE_SEED = null;
-    fetch('data/archive-seed.json?v=270101-pm').then(function(r){ return r.json(); }).then(function(d){ window.ARCHIVE_SEED = d; renderArchive(); }).catch(function(){});
+    fetch('data/archive-seed.json?v=270102-am').then(function(r){ return r.json(); }).then(function(d){ window.ARCHIVE_SEED = d; renderArchive(); }).catch(function(){});
     document.addEventListener('click', function (e) {
       var nc = e.target && e.target.closest ? e.target.closest('#sbNewsChip') : null;
       if (nc) {
@@ -4903,6 +5185,7 @@
         if (typeof window.activateMain === 'function') window.activateMain('deals', 'statbar');
         try { history.replaceState(null, '', location.pathname + location.search + '#archive'); } catch (err) {}
         if (typeof gtag === 'function') gtag('event', 'tap_news', { via: 'statbar', count: parseInt(nc.getAttribute('data-news-count') || '0', 10), campaign: CAMP });
+        setArOpen(true);
         var target = document.getElementById('archive') || document.querySelector('#arRow .ar-item');
         if (target && target.scrollIntoView) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         return;
